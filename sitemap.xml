@@ -80,14 +80,14 @@
     </url>
     <url>
         <loc>https://scottzhu.com/</loc>
+        <lastmod>2026-12-28T00:00:00-08:00</lastmod>
+    </url>
+    <url>
+        <loc>https://scottzhu.com/blog/</loc>
         <lastmod>2015-03-01T12:41:37+07:00</lastmod>
     </url>
     <url>
         <loc>https://scottzhu.com/page1/</loc>
         <lastmod>2014-01-24T00:30:38+07:00</lastmod>
-    </url>
-    <url>
-        <loc>https://scottzhu.com/robots.txt</loc>
-        <lastmod>2014-01-22T22:27:36+07:00</lastmod>
     </url>
 </urlset>
