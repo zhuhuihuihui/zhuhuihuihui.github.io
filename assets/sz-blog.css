@@ -1,0 +1,52 @@
+/* Old Octopress blog (2013–2015) restyled with the shared scottzhu.com look. Needs /assets/sz.css first. */
+body.sz-blog{margin:0;padding:0;background:var(--sz-bg);color:var(--sz-ink);font:17px/1.7 var(--sz-font);-webkit-font-smoothing:antialiased}
+.sz-blog *,.sz-blog *::before,.sz-blog *::after{box-sizing:border-box}
+.sz-blog .navbar,.sz-blog .footer-page,.sz-blog #disqus_thread,.sz-blog .sharing{display:none!important}
+.sz-blog a{color:var(--sz-link);text-decoration:none}.sz-blog a:hover{text-decoration:underline}
+.sz-blog .container,.sz-blog #main{max-width:760px!important;width:auto!important;margin:0 auto!important;padding:0 24px!important;float:none!important}
+.sz-blog #main{padding:36px 24px 40px!important}
+.sz-blog .row-fluid,.sz-blog .row{margin:0!important;width:auto!important}
+.sz-blog [class*="span"]{float:none!important;width:auto!important;margin-left:0!important;min-height:0!important}
+.sz-blog .row-fluid:after,.sz-blog .row-fluid:before{display:none}
+.sz-blog .jumbotron{background:none!important;padding:0!important;margin:0 0 8px!important;border:0!important;text-align:left!important;font:800 42px/1.1 var(--sz-display)!important;color:var(--sz-ink)!important;letter-spacing:-.02em;text-shadow:none!important}
+.sz-blog .jumbotron h5,.sz-blog .jumbotron time{font:500 14px/1.6 var(--sz-font)!important;color:var(--sz-mute)!important;letter-spacing:0;margin:12px 0 0!important}
+.sz-blog h1,.sz-blog h2,.sz-blog h3,.sz-blog h4{font-family:var(--sz-display)!important;color:var(--sz-ink)!important;letter-spacing:-.015em;text-shadow:none!important}
+.sz-blog h1{font-size:30px!important;line-height:1.2!important;margin:40px 0 10px!important}
+.sz-blog h2{font-size:24px!important;line-height:1.25!important;margin:36px 0 10px!important}
+.sz-blog h3{font-size:19px!important;margin:28px 0 8px!important}
+.sz-blog p,.sz-blog li{color:var(--sz-ink2)!important;font-size:17px!important;line-height:1.7!important}
+.sz-blog article.hentry,.sz-blog #content > div > article{padding-bottom:32px;margin-bottom:32px;border-bottom:1px solid var(--sz-line)}
+.sz-blog img{max-width:100%;height:auto;border-radius:12px}
+.sz-blog blockquote{margin:20px 0!important;padding:6px 0 6px 18px!important;border-left:3px solid var(--sz-line)!important;background:none!important}
+.sz-blog blockquote p{font-style:normal!important;font-size:17px!important}
+.sz-blog code{font:14.5px ui-monospace,SFMono-Regular,Menlo,monospace!important;background:var(--sz-bg2)!important;border:1px solid var(--sz-line)!important;border-radius:6px!important;padding:1px 6px!important;color:var(--sz-ink)!important}
+.sz-blog figure.code,.sz-blog pre{background:#16191e!important;border:1px solid #272c34!important;border-radius:14px!important;margin:20px 0!important;padding:0!important;overflow:auto;box-shadow:var(--sz-shadow)}
+.sz-blog figure.code figcaption{display:none}
+.sz-blog figure.code table{border:0!important;margin:0!important;background:none!important;width:100%}
+.sz-blog figure.code td{padding:14px 12px!important;border:0!important;vertical-align:top;background:none!important}
+.sz-blog figure.code pre{border:0!important;box-shadow:none!important;margin:0!important;background:none!important;padding:0!important}
+.sz-blog figure.code code,.sz-blog pre code{background:none!important;border:0!important;padding:0!important;color:#e6e9ed!important;font-size:14px!important;line-height:1.6!important;white-space:pre}
+.sz-blog figure.code .gutter{width:1%;color:#5d6570!important;border-right:1px solid #272c34!important;user-select:none}
+.sz-blog figure.code .line-number{color:#5d6570!important}
+.sz-blog .highlight span{color:#e6e9ed!important;background:none!important}
+.sz-blog .highlight .k,.sz-blog .highlight .kt,.sz-blog .highlight .kd,.sz-blog .highlight .kr,.sz-blog .highlight .kc{color:#ff7ab2!important}
+.sz-blog .highlight .nc,.sz-blog .highlight .nf,.sz-blog .highlight .nl{color:#6bdfff!important}
+.sz-blog .highlight .s,.sz-blog .highlight .s1,.sz-blog .highlight .s2,.sz-blog .highlight .sc{color:#fc8a7d!important}
+.sz-blog .highlight .c,.sz-blog .highlight .c1,.sz-blog .highlight .cm,.sz-blog .highlight .cp{color:#7f8c98!important}
+.sz-blog .highlight .mi,.sz-blog .highlight .mf,.sz-blog .highlight .m{color:#d9c97c!important}
+.sz-blog .highlight .line-number{color:#5d6570!important}
+.sz-blog #blog-archives h1{font-size:22px!important;margin:32px 0 8px!important}
+.sz-blog #blog-archives .date-time{font:500 14px var(--sz-font)!important;color:var(--sz-mute)!important;margin:16px 0 0!important}
+.sz-blog #blog-archives article h1{font-size:19px!important;margin:4px 0!important}
+.sz-blog footer.archive,.sz-blog .categories{font-size:14px;color:var(--sz-mute)}
+.sz-blog .pagination,.sz-blog .pager{margin:28px 0}
+.sz-blog .btn{display:inline-block;background:var(--sz-card)!important;color:var(--sz-ink)!important;border:1px solid var(--sz-line)!important;border-radius:999px!important;padding:8px 16px!important;box-shadow:none!important;text-shadow:none!important;font:600 14px var(--sz-font)!important}
+.sz-blog .sz-old{max-width:760px;margin:24px auto 0;padding:0 24px}
+.sz-blog .sz-old p{margin:0!important;padding:12px 16px;border-radius:14px;background:var(--sz-bg2);border:1px solid var(--sz-line);font-size:15px!important;color:var(--sz-ink2)!important}
+.sz-blog .sz-foot{max-width:760px;margin:40px auto 0;padding:24px 24px 56px;border-top:1px solid var(--sz-line);color:var(--sz-mute);font-size:14px}
+.sz-blog .sz-foot a{color:var(--sz-mute);text-decoration:underline}
+@media (max-width:640px){.sz-blog .jumbotron{font-size:32px!important}.sz-blog #main{padding:24px 18px 32px!important}}
+.sz-blog #blog-archives *,.sz-blog hr{border-color:var(--sz-line)!important}
+.sz-blog .highlight,.sz-blog figure.code div,.sz-blog figure.code td,.sz-blog figure.code tr{background:#16191e!important}
+.sz-blog blockquote p,.sz-blog blockquote{font-family:var(--sz-font)!important;font-style:normal!important}
+.sz-blog blockquote::before,.sz-blog blockquote::after,.sz-blog blockquote p::before,.sz-blog blockquote p::after{content:none!important;display:none!important}
