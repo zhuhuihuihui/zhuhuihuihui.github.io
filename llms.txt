@@ -1,0 +1,172 @@
+# Scott Zhu Apps
+
+> Small, single-purpose iPhone apps made by Scott Zhu, an independent iOS developer. Every app is free to download or a one-time price: there are no subscriptions and no accounts, the apps run on the device and work offline, microphone audio is analysed live and never recorded, and no photos, audio or personal content are uploaded. Each app has a landing page, guides and, for some, a free in-browser tool on scottzhu.com, and is downloaded from the Apple App Store.
+
+- Developer on the App Store: https://apps.apple.com/us/developer/id1037626265
+- All apps: https://scottzhu.com/apps.html
+- Full facts and FAQs in one file: https://scottzhu.com/llms-full.txt
+
+## Tacto: Metronome & Tuner
+
+Metronome with a haptic (vibrating) beat on iPhone and Apple Watch, plus a chromatic tuner.
+
+- Price: Free; Tacto Pro $4.99 one-time. No subscription. One banner ad in the free version; Pro removes it.
+- Platforms: iPhone (iOS 26+), Apple Watch (watchOS 26+)
+- Status: On the App Store
+- [Landing page](https://scottzhu.com/tacto-site/)
+- [App Store](https://apps.apple.com/app/id6824395822?ct=web-llms)
+- [How to Practice with a Metronome: A Step-by-Step Method](https://scottzhu.com/tacto-site/how-to-practice-with-a-metronome.html)
+- [How to Tune a Guitar: String Notes and Frequencies](https://scottzhu.com/tacto-site/how-to-tune-a-guitar.html)
+- [Online Metronome: Free Click With Tap Tempo | Tacto](https://scottzhu.com/tacto-site/online-metronome.html)
+- [Online Tuner: Free Chromatic Tuner With Mic | Tacto](https://scottzhu.com/tacto-site/online-tuner.html)
+
+## Cadenza: Ear Training
+
+Ear training for intervals, chords and scales, with sing-back and a live pitch meter.
+
+- Price: Free; Cadenza Pro $4.99 one-time. No subscription. One banner ad in the free version; Pro removes it.
+- Platforms: iPhone (iOS 26+)
+- Status: On the App Store
+- [Landing page](https://scottzhu.com/cadenza-site/)
+- [App Store](https://apps.apple.com/app/id6832108145?ct=web-llms)
+- [How to Hear Major, Minor, Diminished & Augmented Chords](https://scottzhu.com/cadenza-site/how-to-hear-major-minor-chords.html)
+- [How to Recognize Intervals by Ear (With Song Examples)](https://scottzhu.com/cadenza-site/how-to-recognize-intervals-by-ear.html)
+- [Interval Ear Training: Free Online Interval Quiz | Cadenza](https://scottzhu.com/cadenza-site/interval-ear-training.html)
+
+## Sinescope: Spectrum Analyzer
+
+Real-time spectrum analyzer (FFT), 1/3-octave RTA and tone generator, 20 Hz to 20 kHz.
+
+- Price: Free; Sinescope Pro $4.99 one-time. No subscription. One banner ad in the free version; Pro removes it.
+- Platforms: iPhone (iOS 26+)
+- Status: On the App Store
+- [Landing page](https://scottzhu.com/sinescope-site/)
+- [App Store](https://apps.apple.com/app/id6835342928?ct=web-llms)
+- [How to Find Room Modes with a Frequency Sweep](https://scottzhu.com/sinescope-site/how-to-find-room-modes.html)
+- [How to Test Speakers with Pink Noise and an RTA](https://scottzhu.com/sinescope-site/pink-noise-speaker-test.html)
+
+## Earshot: Decibel & Noise Meter
+
+Decibel meter with A, C and Z weighting and a NIOSH or OSHA daily noise dose; readings are approximate.
+
+- Price: Free; Earshot Pro $4.99 one-time. No subscription. One banner ad in the free version; Pro removes it.
+- Platforms: iPhone (iOS 26+)
+- Status: On the App Store
+- [Landing page](https://scottzhu.com/earshot-site/)
+- [App Store](https://apps.apple.com/app/id6830517847?ct=web-llms)
+- [How Loud Is Too Loud? Decibel Chart and Safe Times](https://scottzhu.com/earshot-site/how-loud-is-too-loud-decibel-chart.html)
+- [How to Measure and Log Neighbor Noise in Decibels](https://scottzhu.com/earshot-site/how-to-measure-neighbor-noise.html)
+
+## Luxmark: Light Meter
+
+Reflected and spot light meter for film and manual cameras, with reciprocity failure correction and ND filters.
+
+- Price: Free; Luxmark Pro $3.99 one-time. No subscription. One banner ad in the free version; Pro removes it.
+- Platforms: iPhone (iOS 26+)
+- Status: On the App Store
+- [Landing page](https://scottzhu.com/luxmark-site/)
+- [App Store](https://apps.apple.com/app/id6837139467?ct=web-llms)
+- [Exposure Calculator: EV, Aperture, Shutter and ISO](https://scottzhu.com/luxmark-site/exposure-calculator.html)
+- [ND Filter Calculator: ND8, ND64, ND1000 Shutter Times](https://scottzhu.com/luxmark-site/nd-filter-calculator.html)
+- [Reciprocity Calculator for Ilford, Kodak and Fuji Film](https://scottzhu.com/luxmark-site/reciprocity-calculator.html)
+- [Reciprocity Failure Calculator and Charts for Film](https://scottzhu.com/luxmark-site/reciprocity-failure-calculator.html)
+- [Sunny 16 Rule: Chart and Examples for Film Photography](https://scottzhu.com/luxmark-site/sunny-16-rule.html)
+
+## Collodion: Tintype Camera
+
+Wet-plate (tintype) camera with a blue-sensitive response like an 1850s collodion plate.
+
+- Price: $2.99 paid app; no in-app purchases. No subscription. No ads.
+- Platforms: iPhone (iOS 17+)
+- Status: On the App Store
+- [Landing page](https://scottzhu.com/collodion-site/)
+- [App Store](https://apps.apple.com/app/id6816583525?ct=web-llms)
+- [Tintype Photo Effect: Free Online Tintype Filter](https://scottzhu.com/collodion-site/tintype-photo-effect.html)
+- [Tintype vs Ambrotype vs Daguerreotype: How to Tell](https://scottzhu.com/collodion-site/tintype-vs-ambrotype-vs-daguerreotype.html)
+- [Why Tintype Lips Look Black (and Skies Look White)](https://scottzhu.com/collodion-site/why-tintype-lips-look-black.html)
+
+## Trueangle: Protractor & Level
+
+Protractor, inclinometer and bubble level reading angles to 0.1 degree, slope percent and roof pitch.
+
+- Price: Free; Trueangle Pro $3.99 one-time. No subscription. No ads.
+- Platforms: iPhone (iOS 26+)
+- Status: On the App Store
+- [Landing page](https://scottzhu.com/trueangle-site/)
+- [App Store](https://apps.apple.com/app/id6838468040?ct=web-llms)
+- [Roof Pitch Chart: Pitch per 12 to Degrees and Percent](https://scottzhu.com/trueangle-site/roof-pitch-chart.html)
+- [Slope Percent to Degrees: Conversion Table and Formula](https://scottzhu.com/trueangle-site/slope-percent-to-degrees.html)
+
+## Gaussmark: Metal Detector
+
+Magnetometer metal detector for iron, steel and magnets (e.g. drywall screws in studs); cannot detect gold, silver or depth.
+
+- Price: Free; Gaussmark Pro $3.99 one-time. No subscription. No ads.
+- Platforms: iPhone (iOS 26+)
+- Status: On the App Store
+- [Landing page](https://scottzhu.com/gaussmark-site/)
+- [App Store](https://apps.apple.com/app/id6841320707?ct=web-llms)
+- [Can Your iPhone Detect Gold? What Phone Metal Detectors Find](https://scottzhu.com/gaussmark-site/can-a-phone-detect-gold.html)
+- [How to Find a Stud With Your Phone (Magnetic Method)](https://scottzhu.com/gaussmark-site/how-to-find-a-stud-with-your-phone.html)
+
+## Scrimp: Budget Meal Planner
+
+Plans seven cheap dinners for a weekly food budget and writes the grocery list by aisle.
+
+- Price: Free (3 weekly plans); Scrimp Unlimited $4.99 one-time. No subscription. One banner ad in the free version; Unlimited removes it.
+- Platforms: iPhone (iOS 26+)
+- Status: On the App Store
+- [Landing page](https://scottzhu.com/scrimp-site/)
+- [App Store](https://apps.apple.com/app/id6819533583?ct=web-llms)
+- [15 Cheap Dinner Ideas Under $1 a Plate (Costed Recipes)](https://scottzhu.com/scrimp-site/cheap-dinner-ideas.html)
+
+## Buzzerline: Basketball Score
+
+Basketball scoreboard with game clock, fouls, bonus, timeouts, possession and a horn.
+
+- Price: Free; Buzzerline Pro $2.99 one-time. No subscription. No ads.
+- Platforms: iPhone and iPad (iOS 26+)
+- Status: On the App Store
+- [Landing page](https://scottzhu.com/buzzerline-site/)
+- [App Store](https://apps.apple.com/app/id6847015451?ct=web-llms)
+- [Basketball Shot Clock Rules: 24, 30 and 35 Seconds](https://scottzhu.com/buzzerline-site/basketball-shot-clock-rules.html)
+- [How to Keep Score at a Basketball Game](https://scottzhu.com/buzzerline-site/how-to-keep-score-basketball.html)
+
+## Parcall: Shot Timer
+
+Shot timer and par timer for dry fire and range practice: random start beep, splits and total.
+
+- Price: Free; Parcall Pro $2.99 one-time. No subscription. No ads.
+- Platforms: iPhone and iPad (iOS 26+)
+- Status: On the App Store
+- [Landing page](https://scottzhu.com/parcall-site/)
+- [App Store](https://apps.apple.com/app/id6851587361?ct=web-llms)
+- [The Bill Drill: How to Run It and Par Times](https://scottzhu.com/parcall-site/bill-drill.html)
+- [How to Use a Shot Timer: Start Beep, Par Time and Splits](https://scottzhu.com/parcall-site/how-to-use-a-shot-timer.html)
+
+## Clockfall: Chess Clock
+
+Chess clock with 15 time controls, Fischer increment, Bronstein and simple delay, plus a board game timer.
+
+- Price: Free; Clockfall Pro $2.99 one-time. No subscription. No ads.
+- Platforms: iPhone and iPad (iOS 26+)
+- Status: Submitted to App Store review (Dec 2026); the App Store link works once approved
+- [Landing page](https://scottzhu.com/clockfall-site/)
+- [App Store](https://apps.apple.com/app/id6848892904?ct=web-llms)
+- [Chess Time Controls Explained: Blitz, Rapid, Increment](https://scottzhu.com/clockfall-site/chess-time-controls.html)
+- [How to Use a Chess Clock: Rules and Etiquette](https://scottzhu.com/clockfall-site/how-to-use-a-chess-clock.html)
+- [Online Chess Clock: Free Timer with Increment](https://scottzhu.com/clockfall-site/online-chess-clock.html)
+
+## Ditline: Morse Code
+
+Learn Morse code with the Koch method, send with a straight key or paddles, and decode Morse from the mic.
+
+- Price: Free; Ditline Pro $2.99 one-time. No subscription. No ads.
+- Platforms: iPhone and iPad (iOS 26+)
+- Status: Submitted to App Store review (Dec 2026); the App Store link works once approved
+- [Landing page](https://scottzhu.com/ditline-site/)
+- [App Store](https://apps.apple.com/app/id6852920084?ct=web-llms)
+- [The Koch Method: How to Learn Morse Code](https://scottzhu.com/ditline-site/koch-method.html)
+- [Morse Code Chart: Alphabet, Numbers and Prosigns](https://scottzhu.com/ditline-site/morse-code-chart.html)
+- [Morse Code Trainer: Free Koch Method Lessons Online](https://scottzhu.com/ditline-site/morse-code-trainer.html)
+- [Morse Code Translator: Text to Morse with Sound](https://scottzhu.com/ditline-site/morse-code-translator.html)
