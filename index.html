@@ -1,1459 +1,332 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="msvalidate.01" content="891D7C443F99934530A3D456C7E8DF8F">
+<meta name="google-site-verification" content="zXd9LYglIzcfK3bLBcu75H22ffumKMCyFtuBvo2U9ns">
+<title>Scott Zhu: I make small, useful iPhone apps</title>
+<meta name="description" content="Scott Zhu is an independent iOS developer who makes small iPhone apps: a metronome you can feel, a light meter for film cameras, a chess clock and more. Pay once, no accounts.">
+<link rel="canonical" href="https://scottzhu.com/">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="profile"><meta property="og:site_name" content="Scott Zhu">
+<meta property="og:title" content="Scott Zhu: I make small, useful iPhone apps"><meta property="og:description" content="A metronome you can feel, a light meter for film cameras, a level that reads roof pitch. Small iPhone apps, pay once, no accounts.">
+<meta property="og:url" content="https://scottzhu.com/"><meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/favicon.png">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt">
+<link rel="alternate" type="application/atom+xml" href="/atom.xml" title="Old blog (2013–2015)">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[
+{"@type":"Person","@id":"https://scottzhu.com/#scott","name":"Scott Zhu","alternateName":"建慧 朱","url":"https://scottzhu.com/","jobTitle":"Independent iOS developer","email":"mailto:zhuhuihuihui@gmail.com","knowsAbout":["iOS app development","SwiftUI","Apple Watch apps","App Store Optimization","App localization","Privacy-first product analytics","In-app purchases"],"sameAs":["https://apps.apple.com/us/developer/id1037626265"]},
+{"@type":"WebSite","@id":"https://scottzhu.com/#site","url":"https://scottzhu.com/","name":"Scott Zhu","author":{"@id":"https://scottzhu.com/#scott"},"inLanguage":"en"},
+{"@type":"ProfilePage","@id":"https://scottzhu.com/#page","url":"https://scottzhu.com/","name":"Scott Zhu: I make small, useful iPhone apps","mainEntity":{"@id":"https://scottzhu.com/#scott"},"isPartOf":{"@id":"https://scottzhu.com/#site"},"dateModified":"2026-12-27"}
+]}</script>
+<style>
+:root{
+  --bg:#fbfbfd;--bg2:#f2f3f7;--card:#ffffff;--line:#e6e8ee;--ink:#111318;--ink2:#3d434d;--mute:#6b7280;
+  --accent:#3b5bfd;--accent2:#7b4dff;--accentInk:#fff;--warm:#ff9f2e;
+  --shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px rgba(16,24,40,.06);
+  --shadowLg:0 2px 6px rgba(16,24,40,.06),0 24px 60px rgba(16,24,40,.12);
+  --r:20px;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0c0d10;--bg2:#13151a;--card:#171a20;--line:#252932;--ink:#f1f3f6;--ink2:#c3c8d0;--mute:#8b929c;
+  --accent:#7d93ff;--accent2:#a68bff;--accentInk:#0c0d10;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);--shadowLg:0 2px 6px rgba(0,0,0,.4),0 24px 60px rgba(0,0,0,.45);
+}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Inter,system-ui,sans-serif;letter-spacing:-.022em;margin:0}
+.eyebrow{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+section{padding:96px 0}
+.sec-head{max-width:640px;margin-bottom:44px}.sec-head h2{font-size:40px;line-height:1.12}.sec-head p{color:var(--ink2);font-size:19px;margin:14px 0 0}
 
-<!DOCTYPE html>
-<!--[if IEMobile 7 ]><html class="no-js iem7"><![endif]-->
-<!--[if lt IE 9]><html class="no-js lte-ie8"><![endif]-->
-<!--[if (gt IE 8)|(gt IEMobile 7)|!(IEMobile)|!(IE)]><!--><html class="no-js" lang="en"><!--<![endif]-->
-<head>
-  <meta name="msvalidate.01" content="891D7C443F99934530A3D456C7E8DF8F" />
-  <meta name="google-site-verification" content="zXd9LYglIzcfK3bLBcu75H22ffumKMCyFtuBvo2U9ns">
-  <meta charset="utf-8">
-  <title>Hi. I'm Scott Zhu</title>
-  <meta name="author" content="Your Name">
+/* nav */
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid color-mix(in srgb,var(--line) 70%,transparent)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;color:var(--ink);letter-spacing:-.01em}.brand:hover{text-decoration:none}
+.mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#fff;font-size:14px;font-weight:800}
+nav{display:flex;gap:28px;align-items:center}nav a{color:var(--ink2);font-size:15px;font-weight:500}nav a:hover{color:var(--ink);text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 16px/1 inherit;font-family:inherit;padding:14px 22px;border-radius:999px;border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn-primary{background:var(--ink);color:var(--bg);box-shadow:var(--shadow)}
+.btn-ghost{background:var(--card);color:var(--ink);border-color:var(--line)}
+nav .btn{padding:9px 16px;font-size:14px}
 
-   
-  <meta name="description" content="">
-  
-  <meta name="keywords" content="">
+/* hero */
+.hero{padding:88px 0 72px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-30% -10% auto 40%;height:720px;background:radial-gradient(closest-side,color-mix(in srgb,var(--accent) 18%,transparent),transparent 70%),radial-gradient(closest-side at 70% 60%,color-mix(in srgb,var(--accent2) 16%,transparent),transparent 70%);z-index:-1;filter:blur(10px)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero h1{font-size:64px;line-height:1.03;font-weight:800}
+.hero h1 .grad{background:linear-gradient(120deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:21px;line-height:1.5;color:var(--ink2);margin:24px 0 32px;max-width:540px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.collage{display:grid;grid-template-columns:repeat(4,1fr);gap:30px 22px;padding:32px 28px 44px;border-radius:32px;background:color-mix(in srgb,var(--card) 70%,transparent);border:1px solid var(--line);box-shadow:var(--shadowLg)}
+.collage a{display:block;line-height:0}
+.collage img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:22.37%;box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 8px 20px rgba(16,24,40,.22);transition:transform .2s ease}
+.collage a:hover img{transform:translateY(-4px) scale(1.04)}
+.collage a:nth-child(4n+2),.collage a:nth-child(4n+4){transform:translateY(14px)}
 
-  <!-- http://t.co/dKP3o1e -->
-  <meta name="HandheldFriendly" content="True">
-  <meta name="MobileOptimized" content="320">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+/* stats */
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--card)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:30px 24px;border-left:1px solid var(--line)}.stat:first-child{border-left:0}
+.stat b{display:block;font-size:36px;font-weight:800;letter-spacing:-.03em;line-height:1.1}
+.stat span{color:var(--mute);font-size:15px}
 
-  
-  <link rel="canonical" href="http://zhuhuihuihui.github.io">
-  <link href="/favicon.png" rel="icon">
-  <link href='http://fonts.googleapis.com/css?family=Quicksand:300,400' rel='stylesheet' type='text/css'>
-  <link href='http://fonts.googleapis.com/css?family=Open+Sans:400,300' rel='stylesheet' type='text/css'>
-  <link href="/stylesheets/screen.css" media="screen, projection" rel="stylesheet" type="text/css">
-  <link href="/atom.xml" rel="alternate" title="Hi. I'm Scott Zhu" type="application/atom+xml">
-  <script src="/js/jquery.js"></script>
-  <script src="/js/bootstrap-collapse.js"></script>
-  <script src="/js/modernizr-2.0.js"></script>
-  <script src="/js/octopress.js" type="text/javascript"></script>
-  <script src="/js/application.js"></script>
-  <!--Fonts from Google"s Web font directory at http://google.com/webfonts -->
-<link href="http://fonts.googleapis.com/css?family=PT+Serif:regular,italic,bold,bolditalic" rel="stylesheet" type="text/css">
-<link href="http://fonts.googleapis.com/css?family=PT+Sans:regular,italic,bold,bolditalic" rel="stylesheet" type="text/css">
+/* app cards */
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadowLg)}
+.card::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;background:var(--tint);opacity:.10}
+.card .top{display:flex;gap:16px;align-items:center;margin-bottom:18px}
+.card img{width:60px;height:60px;object-fit:cover;border-radius:22.37%;box-shadow:0 4px 12px rgba(16,24,40,.14)}
+.card h3{font-size:22px}.card .tag{color:var(--mute);font-size:15px;margin-top:2px}
+.card p{color:var(--ink2);margin:0 0 20px;flex:1}
+.card .go{font-weight:600;font-size:15px}
+.allapps{margin-top:28px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:20px 24px;border-radius:var(--r);background:var(--bg2);border:1px solid var(--line)}
+.allapps .row{display:flex;gap:8px;flex-wrap:wrap}.allapps .row img{width:36px;height:36px;border-radius:22.37%;object-fit:cover}
+.allapps a.btn{padding:11px 18px;font-size:15px}
 
-  
-  <script type="text/javascript">
-    var _gaq = _gaq || [];
-    _gaq.push(['_setAccount', 'UA-47454587-1']);
-    _gaq.push(['_trackPageview']);
+/* morse */
+.try{background:var(--bg2)}
+.try .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.demo{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:var(--shadowLg)}
+.demo label{display:block;font-size:14px;font-weight:600;color:var(--mute);margin-bottom:8px}
+.demo .field{display:flex;gap:10px}
+.demo input{flex:1;font:500 20px/1 inherit;font-family:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px 16px;min-height:54px}
+.demo .btn-primary{padding:0 22px;min-height:54px;border-radius:14px}
+.signal{display:flex;flex-wrap:wrap;align-items:center;gap:6px 6px;min-height:92px;margin-top:22px;padding:18px;border-radius:16px;background:var(--bg);border:1px dashed var(--line)}
+.signal .d,.signal .h{display:inline-block;height:12px;border-radius:6px;background:var(--ink2);opacity:.35;transition:opacity .08s,background .08s,transform .08s}
+.signal .d{width:12px}.signal .h{width:34px}
+.signal .gap{width:14px}.signal .word{width:100%;height:4px}
+.signal .on{opacity:1;background:var(--warm);transform:scaleY(1.25)}
+.demo .letters{margin-top:14px;font:15px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--mute);word-break:break-word}
+.toollinks{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{display:inline-block;padding:9px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink);font-size:15px;font-weight:500}.chip:hover{border-color:var(--accent);text-decoration:none}
 
-    (function() {
-      var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
-      ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
-      var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
-    })();
-  </script>
+/* beliefs */
+.beliefs{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.belief{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;box-shadow:var(--shadow)}
+.belief .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent);margin-bottom:18px}
+.belief h3{font-size:18px;margin-bottom:8px}.belief p{margin:0;color:var(--ink2);font-size:15.5px}
 
+/* process */
+.process{background:var(--bg2)}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px 22px;position:relative}
+.step::before{counter-increment:s;content:"0" counter(s);display:block;font-weight:800;font-size:14px;letter-spacing:.05em;color:var(--accent);margin-bottom:14px}
+.step h3{font-size:17px;margin-bottom:8px;line-height:1.3}.step p{margin:0;color:var(--ink2);font-size:15px}
 
-</head>
+/* now */
+.now{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px;box-shadow:var(--shadow)}
+.now .date{font-weight:700;font-size:14px;color:var(--warm);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;padding:6px 12px;border-radius:999px;background:color-mix(in srgb,var(--warm) 14%,transparent)}
+.now p{margin:0;color:var(--ink2);font-size:18px}
 
-<body   >
-  <div class="navbar navbar-inverse navbar-static-top">
-  	<div class="navbar-inner">
-  	  <div class="container">
-        <a class="btn btn-navbar" data-toggle="collapse" data-target=".navbar-responsive-collapse">
-          <span class="fui-menu-24"></span>
-        </a>
-  	  	<div class="nav-collapse collapse navbar-responsive-collapse" style="height:0;">
-  	      <ul class="nav">
-    
-        <li class="active"><a href="/index.html">Home</a></li>
-    
-        <li ><a href="/blog/archives/index.html">Archives</a></li>
-    
-        <li ><a href="/about-me.html">About Me</a></li>
-    
-</ul>
+/* contact */
+.contact{padding:24px 0 110px}
+.band{border-radius:32px;padding:64px 56px;color:#fff;background:radial-gradient(120% 140% at 0% 0%,#4f6bff 0%,#5a3df0 55%,#2b1d8f 100%);box-shadow:var(--shadowLg);display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center;position:relative;overflow:hidden}
+.band::after{content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.08)}
+.band h2{font-size:40px;line-height:1.12}.band p{color:rgba(255,255,255,.86);font-size:18px;margin:16px 0 0}
+.band .side{position:relative;z-index:1;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.band .btn{background:#fff;color:#1f1b4d}.band small{color:rgba(255,255,255,.75);font-size:14px}
+.band .side a.mail{color:#fff;font-weight:600}
 
-<ul class="nav pull-right">
-    
-    <li><a href="http://github.com/zhuhuihuihui" title="Github Profile"><i class="icon-github-sign social-navbar"></i></a></li>
-    
-    
-    
-    <li><a href="http://linkedin.com/in/zhuhuihuihui" title="Linkedin Profile"><i class="icon-linkedin-sign social-navbar"></i></a></li>
-    
-    
-    <li><a href="http://twitter.com/zhujianhui" title="Twitter Profile"><i class="icon-twitter-sign social-navbar"></i></a></li>
-    
-    
-    
-    
+footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer a{color:var(--mute)}footer nav{gap:20px}footer nav a{font-size:14px;color:var(--mute)}
 
-    
-</ul>
+@media (max-width:980px){
+  .hero .wrap,.try .wrap,.band{grid-template-columns:1fr}
+  .hero h1{font-size:50px}.collage{max-width:480px}
+  .beliefs{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}
+  .stats .wrap{grid-template-columns:repeat(2,1fr)}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media (max-width:640px){
+  section{padding:68px 0}.hero{padding:48px 0 56px}.hero h1{font-size:40px}.hero p.lead{font-size:18px}
+  .sec-head h2,.band h2{font-size:30px}
+  nav .hide-s{display:none}nav{gap:16px}
+  .cards,.beliefs,.steps{grid-template-columns:1fr}
+  .collage{grid-template-columns:repeat(4,1fr);gap:12px;padding:18px;border-radius:24px}
+  .stat{padding:22px 16px}.stat b{font-size:28px}
+  .band{padding:40px 26px;border-radius:24px}.now{grid-template-columns:1fr;gap:14px;padding:24px}
+  .demo .field{flex-direction:column}.demo .btn-primary{justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head><body>
 
-  	    </div>
-  	  </div>
-  	</div>
-  </div>
-  <div class="container" id="main">
-      <div class="row-fluid">
-        <div id="content">
-          <div class="jumbotron">
-  <div class="container">
-    
-      Hi. I&#8217;m Scott Zhu
-    
-    <h3 class="tagline">
-      
-        iOS & Android Developer. Geek. Dreamer.
-      
-    </h3>
-  </div>
-</div>
+<header><div class="wrap">
+  <a class="brand" href="/"><span class="mark">SZ</span>Scott Zhu</a>
+  <nav aria-label="Main">
+    <a class="hide-s" href="#apps">Apps</a>
+    <a class="hide-s" href="#try">Free tools</a>
+    <a class="hide-s" href="#how">How I build</a>
+    <a class="btn btn-primary" href="#hello">Say hello</a>
+  </nav>
+</div></header>
 
-
-<div class="blog-index">
-  
-  
-  
-    <article>
-      
-
-  <div class="row-fluid">
-    <div class="span2 post-meta">
-	  <h5 class="date-time">
-
-
-
-
-
-
-
-
-  
-
-
-<i class="icon-calendar-empty"></i> <time datetime="2015-03-01T12:40:30+07:00" pubdate data-updated="true">Mar 1<span>st</span>, 2015</time></h5>
-          <div class="row-fluid">
-          
-          <a href="http://zhuhuihuihui.github.io/blog/2015/03/01/layout-margin-comes-with-ios8/#disqus_thread">Comments </a> <span class="fui-bubble-16"></span>
-          
-          </div>
-          
-          <div class="row-fluid">
-          
-          <a href="/blog/categories/ios/"><span class="badge">iOS</span></a>
-          
-          </div>
-          
-    </div>
-    <div class="span10 post-container">
-      <h1 class="link"><a href="/blog/2015/03/01/layout-margin-comes-with-ios8/">Layout margin comes with iOS8</a></h1>
-      <blockquote><p>Setting your constraints relative to margin in a xib file or storyboard <strong>DOES NOT</strong> make your app crash on iOS7, and it <strong>DOES NOT</strong> make a UI difference on your iOS7 device neither, as long as you don&rsquo;t touch the <code>UIView.layoutMargins</code> and <code>UIView.preservesSuperviewLayoutMargins</code> properties in your code.</p></blockquote>
-
-<h3>What is Margins in iOS8</h3>
-
-<p>Layout margins represent padding around the <strong>interior</strong> of a <code>UIView</code> that the layout system can use when laying out subviews &ndash; to ensure that a gap is left between the edge of a view and a subview. In this respect it is very much like the padding property associated with blocks in CSS.</p>
-
-<p><img src="https://dl.dropboxusercontent.com/s/8y3tavoeoritz19/Screen%20Shot%202558-02-23%20at%204.04.17%20PM.png?dl=0" alt="enter image description here" /></p>
-
-<p>By default, a <code>UIView</code> has layout margins of 8 points on each side, and this can not be changed in Interface Builder, but by setting the <code>UIView.layoutMargins</code> property in the code which is only available on iOS8. I think iOS7 has its way to detect if you&rsquo;ve set your constraints relative to margins or not, and it simply gives the constraints that related to margins extra 8 points space. However you can not change it because there&rsquo;s no such property in iOS7.</p>
-
-<blockquote><p>You can get IB to display the margins with <strong>Editor > Canvas > Show Layout Rectangles:</strong>
-<img src="https://dl.dropboxusercontent.com/s/yahgyf9jnumbovl/show_layout_rectangles.png?dl=0" alt="enter image description here" /></p></blockquote>
-
-<p>Margins itself doesn&rsquo;t affect the contents of your view at all. Every <code>UIView</code> come with its margins by default, it&rsquo;s still there even if you don&rsquo;t use it, not affecting anything. It only comes into use when you&rsquo;re setting up a constraint that is related to margins.  It&rsquo;s only used to help you layout your view and subview.</p>
-
-<h3>How to use Margins</h3>
-
-<p>The only way to get margins involved in IB is to check the <strong>Relative to margin</strong> item while setting up your constraints. This is another way of declaring <em>Use my margins instead of my edges while laying out me.</em></p>
-
-<p><img src="https://dl.dropboxusercontent.com/s/jea4s3m8zey4q6l/Screen%20Shot%202558-02-23%20at%204.57.25%20PM.png?dl=0" alt="enter image description here" /></p>
-
-<p>Let&rsquo;s take a look at four different ways of setting up a leading constraint between a view and its subview. In this case of the constraint, the first item is subview&rsquo;s leading and the second item is superview&rsquo;s leading. While the leading is just a concept here, but mark and unmark the <strong>Relative to margin</strong>  of each item, you can actually select the left edge or left margin as your leading here to use as your leading to layout your views.</p>
-
-<ol>
-<li>First item(uncheck), second item(check). In this case, we&rsquo;re declaring that subview&rsquo;s left edge should align to superview&rsquo;s left margin(as what is shown in the image).<img src="https://dl.dropboxusercontent.com/s/r1bnsky2mahq9mw/Screen%20Shot%202558-02-23%20at%205.13.32%20PM.png?dl=0" alt="enter image description here" /></li>
-<li>First item(uncheck), second item(uncheck), both using edge not margin. In this case, we&rsquo;re declaring that subview&rsquo;s left edge should align to superview&rsquo;s left edge. <img src="https://dl.dropboxusercontent.com/s/ncj55zl5mz78r4z/Screen%20Shot%202558-02-23%20at%205.18.30%20PM.png?dl=0" alt="enter image description here" /></li>
-<li>First item(check), second item(uncheck). In this case, we&rsquo;re declaring that subview&rsquo;s left margin should align to superview&rsquo;s left edge. This kind of layout actually has made the subview overlap the superview.<img src="https://dl.dropboxusercontent.com/s/cc6a8gaxnz18cbu/Screen%20Shot%202558-02-23%20at%205.23.36%20PM.png?dl=0" alt="enter image description here" /></li>
-<li>First item(check), second item(check).  This actually has a same effect as case 2, since both subview and superview has a same default margin. We&rsquo;re declaring that subview&rsquo;s left margin should align to superview&rsquo;s left margin. <img src="https://dl.dropboxusercontent.com/s/ncj55zl5mz78r4z/Screen%20Shot%202558-02-23%20at%205.18.30%20PM.png?dl=0" alt="enter image description here" /></li>
-</ol>
-
-
-<h3>What is good with Margins</h3>
-
-<p>This new feature comes with iOS8 doesn&rsquo;t have a big impact on our way of developing UI if we&rsquo;re not using the margins. But using it correctly can facilitates out development a bit in the case if we have many subviews displayed in a superview, and all the subviews share a same leading, top,&hellip; space to the superview. Because in this case, if we set all constraints with a fixed spacing, once there comes a change on the spacing we have to update the constraints one by one. However if margins were used, we can just reset the margin of the superview by just single line of code like,</p>
-
-<figure class='code'><div class="highlight"><table><tr><td class="gutter"><pre class="line-numbers"><span class='line-number'>1</span>
-</pre></td><td class='code'><pre><code class=''><span class='line'>self.rootView.layoutMargins = UIEdgeInsetsMake(0, 50, 0, 0);</span></code></pre></td></tr></table></div></figure>
-
-
-<p>However, this is only available on iOS8.</p>
-
-<p>In the following case, all subviews&#8217; left edges are aligned to superview&rsquo;s left margin. Thus, changing superview&rsquo;s left margin can affect all subviews at the same time.</p>
-
-<p><img src="https://dl.dropboxusercontent.com/s/ggmjfujf1vm9by0/Screen%20Shot%202558-02-23%20at%205.47.24%20PM.png?dl=0" alt="enter image description here" /></p>
-
-      
-      
+<main>
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">Independent iOS developer</span>
+    <h1>Small iPhone apps that do <span class="grad">one job really well.</span></h1>
+    <p class="lead">Hi, I'm Scott. I make a metronome you can feel, a light meter for old film cameras, a level that reads roof pitch, and ten more. Free to try, pay once, no account.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#apps">See the apps</a>
+      <a class="btn btn-ghost" href="#hello">Work with me</a>
     </div>
   </div>
+  <div class="collage" aria-label="App icons">
+    <a href="/tacto-site/"><img src="/assets/icons/tacto.png" alt="Tacto" width="144" height="144"></a>
+    <a href="/luxmark-site/"><img src="/assets/icons/luxmark.png" alt="Luxmark" width="144" height="144"></a>
+    <a href="/collodion-site/"><img src="/assets/icons/collodion.png" alt="Collodion" width="144" height="144"></a>
+    <a href="/gaussmark-site/"><img src="/assets/icons/gaussmark.png" alt="Gaussmark" width="144" height="144"></a>
+    <a href="/cadenza-site/"><img src="/assets/icons/cadenza.png" alt="Cadenza" width="144" height="144"></a>
+    <a href="/sinescope-site/"><img src="/assets/icons/sinescope.png" alt="Sinescope" width="144" height="144"></a>
+    <a href="/earshot-site/"><img src="/assets/icons/earshot.png" alt="Earshot" width="144" height="144"></a>
+    <a href="/trueangle-site/"><img src="/assets/icons/trueangle.png" alt="Trueangle" width="144" height="144"></a>
+    <a href="/scrimp-site/"><img src="/assets/icons/scrimp.png" alt="Scrimp" width="144" height="144"></a>
+    <a href="/buzzerline-site/"><img src="/assets/icons/buzzerline.png" alt="Buzzerline" width="144" height="144"></a>
+    <a href="/parcall-site/"><img src="/assets/icons/parcall.png" alt="Parcall" width="144" height="144"></a>
+    <a href="/clockfall-site/"><img src="/assets/icons/clockfall.png" alt="Clockfall" width="144" height="144"></a>
+  </div>
+</div></section>
 
+<div class="stats"><div class="wrap">
+  <div class="stat"><b>13</b><span>iPhone apps</span></div>
+  <div class="stat"><b>8</b><span>languages each</span></div>
+  <div class="stat"><b>20</b><span>free web tools</span></div>
+  <div class="stat"><b>0</b><span>subscriptions</span></div>
+</div></div>
 
+<section id="apps"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">The apps</span><h2>Made for musicians, photographers, DIYers and players.</h2><p>Each one starts from a real problem and stays small enough to be the best at it.</p></div>
+  <div class="cards">
+    <a class="card" href="/tacto-site/" style="--tint:#ffb020;color:inherit;text-decoration:none">
+      <div class="top"><img src="/assets/icons/tacto.png" alt="" width="60" height="60"><div><h3>Tacto</h3><div class="tag">Metronome &amp; tuner</div></div></div>
+      <p>A click gets lost when the band is loud. Tacto plays the beat as a vibration you can feel, on your iPhone or on your wrist with Apple Watch.</p>
+      <span class="go">Learn more →</span></a>
+    <a class="card" href="/luxmark-site/" style="--tint:#3ccf6e;color:inherit;text-decoration:none">
+      <div class="top"><img src="/assets/icons/luxmark.png" alt="" width="60" height="60"><div><h3>Luxmark</h3><div class="tag">Light meter for film</div></div></div>
+      <p>Plenty of good old cameras have a meter that died decades ago. Luxmark reads the light, gives you aperture and shutter speed, and corrects long exposures with film makers' published data.</p>
+      <span class="go">Learn more →</span></a>
+    <a class="card" href="/collodion-site/" style="--tint:#c9a46a;color:inherit;text-decoration:none">
+      <div class="top"><img src="/assets/icons/collodion.png" alt="" width="60" height="60"><div><h3>Collodion</h3><div class="tag">1850s tintype camera</div></div></div>
+      <p>Tintypes look the way they do because the plates only saw blue light. Collodion copies that, so blue skies wash out to white and reds go nearly black.</p>
+      <span class="go">Learn more →</span></a>
+    <a class="card" href="/gaussmark-site/" style="--tint:#ff5a4e;color:inherit;text-decoration:none">
+      <div class="top"><img src="/assets/icons/gaussmark.png" alt="" width="60" height="60"><div><h3>Gaussmark</h3><div class="tag">An honest metal detector</div></div></div>
+      <p>A phone can't find gold, whatever the ads say. Gaussmark uses the magnetometer to find what it really can: iron, steel and magnets, like the screws in a wall stud.</p>
+      <span class="go">Learn more →</span></a>
+  </div>
+  <div class="allapps">
+    <div class="row" aria-hidden="true"><img src="/assets/icons/cadenza.png" alt="" width="36" height="36"><img src="/assets/icons/sinescope.png" alt="" width="36" height="36"><img src="/assets/icons/earshot.png" alt="" width="36" height="36"><img src="/assets/icons/trueangle.png" alt="" width="36" height="36"><img src="/assets/icons/scrimp.png" alt="" width="36" height="36"><img src="/assets/icons/buzzerline.png" alt="" width="36" height="36"><img src="/assets/icons/parcall.png" alt="" width="36" height="36"><img src="/assets/icons/clockfall.png" alt="" width="36" height="36"><img src="/assets/icons/ditline.png" alt="" width="36" height="36"></div>
+    <a class="btn btn-primary" href="/apps.html">All 13 apps →</a>
+  </div>
+</div></section>
 
-    </article>
-    
-    <hr>
-    
-  
-  
-    <article>
-      
-
-  <div class="row-fluid">
-    <div class="span2 post-meta">
-	  <h5 class="date-time">
-
-
-
-
-
-
-
-
-  
-
-
-<i class="icon-calendar-empty"></i> <time datetime="2015-02-14T00:23:59+07:00" pubdate data-updated="true">Feb 14<span>th</span>, 2015</time></h5>
-          <div class="row-fluid">
-          
-          <a href="http://zhuhuihuihui.github.io/blog/2015/02/14/attach-stars-to-the-end-of-a-uilabel/#disqus_thread">Comments </a> <span class="fui-bubble-16"></span>
-          
-          </div>
-          
-          <div class="row-fluid">
-          
-          <a href="/blog/categories/ios/"><span class="badge">iOS</span></a>
-          
-          </div>
-          
-    </div>
-    <div class="span10 post-container">
-      <h1 class="link"><a href="/blog/2015/02/14/attach-stars-to-the-end-of-a-uilabel/">Attach Stars to The End of a UILabel</a></h1>
-      <p>In the past few days, I came across with a problem that when dealing with <code>UILabel</code>, which it&rsquo;s content itself is a <code>NSString</code>. I need to</p>
-
-<ul>
-<li>Attach some images (<em>In my case, some stars</em>) right by the end of the text in the <code>UILabel</code></li>
-<li>When there isn&rsquo;t enough space in the end of the text for displaying the images, it <strong>auto wraps</strong> to the <strong>next line</strong>.  Just like how UILabel deals with words wapping.</li>
-<li>Attach it at whichever place in the text as I want</li>
-</ul>
-
-
-<p>Here is how the effect looks like when it&rsquo;s done.</p>
-
-<ul>
-<li>When there is enough space in the end, <img src="https://dl.dropboxusercontent.com/s/z1ia03z30sb2dzf/enough%20space.png?dl=0" alt="enter image description here" /></li>
-<li>When there is no enough space in the end, <img src="https://dl.dropboxusercontent.com/s/8kv5kp7hspo5k0y/no%20enough%20space.png?dl=0" alt="enter image description here" /></li>
-</ul>
-
-
-<p>So my way here to tackle this issue, is to use <code>NSTextAttachment</code>. <code>NSTextAttachment</code> takes a <code>UIImage</code> as argument , the <code>NSTextAttachment</code> itself then can be attached to an empty <code>NSAttributedString</code> by calling:</p>
-
-<figure class='code'><figcaption><span></span></figcaption><div class="highlight"><table><tr><td class="gutter"><pre class="line-numbers"><span class='line-number'>1</span>
-</pre></td><td class='code'><pre><code class='objectivec'><span class='line'><span class="p">[</span><span class="n">NSAttributedString</span> <span class="nl">attributedStringWithAttachment:</span><span class="n">starViewAsAttachment</span><span class="p">];</span>
-</span></code></pre></td></tr></table></div></figure>
-
-
-<p>Now you got a <code>NSAttributedString</code> with the image you want just like a normal word in it. To insert it anywhere in a text, you just play with it like a normal String.</p>
-
-<p>Here is my complete code, here I only attaching the image to the end of the text. However this technique can be apply to any place inside a text.</p>
-
-<figure class='code'><figcaption><span></span></figcaption><div class="highlight"><table><tr><td class="gutter"><pre class="line-numbers"><span class='line-number'>1</span>
-<span class='line-number'>2</span>
-<span class='line-number'>3</span>
-<span class='line-number'>4</span>
-<span class='line-number'>5</span>
-<span class='line-number'>6</span>
-<span class='line-number'>7</span>
-<span class='line-number'>8</span>
-<span class='line-number'>9</span>
-<span class='line-number'>10</span>
-<span class='line-number'>11</span>
-</pre></td><td class='code'><pre><code class='objectivec'><span class='line'><span class="n">NSTextAttachment</span> <span class="o">*</span><span class="n">starViewAsAttachment</span> <span class="o">=</span> <span class="p">[[</span><span class="n">NSTextAttachment</span> <span class="n">alloc</span><span class="p">]</span> <span class="n">init</span><span class="p">];</span>
-</span><span class='line'>    <span class="n">starViewAsAttachment</span><span class="p">.</span><span class="n">image</span> <span class="o">=</span> <span class="p">[</span><span class="n">UIImage</span> <span class="nl">imageNamed:</span><span class="s">@&quot;Your image&quot;</span><span class="p">];</span>
-</span><span class='line'>    <span class="n">NSAttributedString</span> <span class="o">*</span><span class="n">attachmentString</span> <span class="o">=</span> <span class="p">[</span><span class="n">NSAttributedString</span> <span class="nl">attributedStringWithAttachment:</span><span class="n">starViewAsAttachment</span><span class="p">];</span>
-</span><span class='line'>    <span class="n">NSMutableAttributedString</span> <span class="o">*</span><span class="n">hotelName</span><span class="o">=</span> <span class="p">[[</span><span class="n">NSMutableAttributedString</span> <span class="n">alloc</span><span class="p">]</span> <span class="nl">initWithString:</span> <span class="n">viewModel</span><span class="p">.</span><span class="n">hotelDisplayName</span><span class="p">];</span>
-</span><span class='line'>    <span class="cm">/** </span>
-</span><span class='line'><span class="cm">     * Here I&#39;m adding a space after NSTextAttachment just to make sure that</span>
-</span><span class='line'><span class="cm">     * the NSTextAttachment will auto change to next line like normal text does.</span>
-</span><span class='line'><span class="cm">     * Otherwise the NSTextAttachment does not move to the new line.</span>
-</span><span class='line'><span class="cm">     */</span>
-</span><span class='line'>    <span class="p">[</span><span class="n">hotelName</span> <span class="nl">appendAttributedString:</span> <span class="p">[[</span><span class="n">NSAttributedString</span> <span class="n">alloc</span><span class="p">]</span> <span class="nl">initWithString:</span><span class="s">@&quot; &quot;</span><span class="p">]];</span>
-</span><span class='line'>    <span class="n">self</span><span class="p">.</span><span class="n">myUILabel</span><span class="p">.</span><span class="n">attributedText</span> <span class="o">=</span> <span class="n">hotelName</span><span class="p">;</span>
-</span></code></pre></td></tr></table></div></figure>
-
-
-<h4>A Little Bit More</h4>
-
-<p>Notice that in my case, Stars are one component but not individual separated elements. That being said, no matter how many stars it has, either 3 stars, 4 stars or 4.5 stars, it&rsquo;s all just one image. The reason that I made it in one image is not that we can&rsquo;t use multiple <code>NSTextAttachment</code> in a text, but if we do, each <code>NSTextAttachment</code> will be treated as different words. Therefor it may results in situation that the stars might be separated into two different lines when the space is not enough. But that&rsquo;s not what we want, we want all stars in the same line, either at the <strong>current line</strong> if there&rsquo;s enough space or <strong>next line</strong> if there&rsquo;s no enough space.</p>
-
-<p>While as we all know, the raw image for it will only include one star, and it&rsquo;s suppose for us to use to build multiple stars. And the following is how I build this component based on a single image. The component itself is a subclass of UIView. And you got to find yourself a way to turn a <code>UIView</code> into a <code>UIImage</code>, it&rsquo;s not hard.</p>
-
-<figure class='code'><figcaption><span></span></figcaption><div class="highlight"><table><tr><td class="gutter"><pre class="line-numbers"><span class='line-number'>1</span>
-<span class='line-number'>2</span>
-<span class='line-number'>3</span>
-<span class='line-number'>4</span>
-<span class='line-number'>5</span>
-<span class='line-number'>6</span>
-<span class='line-number'>7</span>
-<span class='line-number'>8</span>
-<span class='line-number'>9</span>
-<span class='line-number'>10</span>
-<span class='line-number'>11</span>
-<span class='line-number'>12</span>
-<span class='line-number'>13</span>
-<span class='line-number'>14</span>
-<span class='line-number'>15</span>
-<span class='line-number'>16</span>
-<span class='line-number'>17</span>
-<span class='line-number'>18</span>
-<span class='line-number'>19</span>
-<span class='line-number'>20</span>
-<span class='line-number'>21</span>
-</pre></td><td class='code'><pre><code class='objectivec'><span class='line'><span class="k">-</span> <span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="nf">buildViewBasedOnStarNumber</span> <span class="p">{</span>
-</span><span class='line'>    <span class="n">NSUInteger</span> <span class="n">starCount</span> <span class="o">=</span> <span class="p">[</span><span class="n">self</span><span class="p">.</span><span class="n">starNumber</span> <span class="n">integerValue</span><span class="p">];</span>
-</span><span class='line'>    <span class="kt">BOOL</span> <span class="n">isHalfStar</span> <span class="o">=</span> <span class="p">([</span><span class="n">self</span><span class="p">.</span><span class="n">starNumber</span> <span class="n">floatValue</span><span class="p">]</span> <span class="o">-</span> <span class="n">starCount</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="o">?</span> <span class="n">YES</span> <span class="o">:</span> <span class="n">NO</span><span class="p">;</span>
-</span><span class='line'>
-</span><span class='line'>    <span class="n">UIImageView</span> <span class="o">*</span><span class="n">star1</span> <span class="o">=</span> <span class="p">[[</span><span class="n">UIImageView</span> <span class="n">alloc</span><span class="p">]</span> <span class="nl">initWithImage:</span><span class="p">[</span><span class="n">UIImage</span> <span class="nl">imageNamed:</span> <span class="s">@&quot;ic_star&quot;</span><span class="p">]];</span>
-</span><span class='line'>    <span class="n">CGFloat</span> <span class="n">starWidth</span> <span class="o">=</span> <span class="n">CGRectGetWidth</span><span class="p">(</span><span class="n">star1</span><span class="p">.</span><span class="n">bounds</span><span class="p">);</span>
-</span><span class='line'>    <span class="n">CGFloat</span> <span class="n">starHeight</span> <span class="o">=</span> <span class="n">CGRectGetHeight</span><span class="p">(</span><span class="n">star1</span><span class="p">.</span><span class="n">bounds</span><span class="p">);</span>
-</span><span class='line'>    <span class="p">[</span><span class="n">self</span> <span class="nl">setFrame:</span><span class="n">CGRectMake</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">starWidth</span> <span class="o">*</span> <span class="p">(</span><span class="n">isHalfStar</span> <span class="o">?</span> <span class="n">starCount</span> <span class="o">+</span> <span class="mi">1</span> <span class="o">:</span> <span class="n">starCount</span><span class="p">),</span> <span class="n">starHeight</span><span class="p">)];</span>
-</span><span class='line'>
-</span><span class='line'>    <span class="k">for</span> <span class="p">(</span><span class="kt">int</span> <span class="n">n</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">n</span> <span class="o">&lt;</span> <span class="n">starCount</span><span class="p">;</span> <span class="n">n</span><span class="o">++</span><span class="p">)</span> <span class="p">{</span>
-</span><span class='line'>        <span class="n">UIImageView</span> <span class="o">*</span><span class="n">star</span> <span class="o">=</span> <span class="p">[[</span><span class="n">UIImageView</span> <span class="n">alloc</span><span class="p">]</span> <span class="nl">initWithImage:</span><span class="p">[</span><span class="n">UIImage</span> <span class="nl">imageNamed:</span> <span class="s">@&quot;ic_star&quot;</span><span class="p">]];</span>
-</span><span class='line'>        <span class="p">[</span><span class="n">star</span> <span class="nl">setFrame:</span><span class="n">CGRectMake</span><span class="p">(</span><span class="n">starWidth</span> <span class="o">*</span> <span class="n">n</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">starWidth</span><span class="p">,</span> <span class="n">starHeight</span><span class="p">)];</span>
-</span><span class='line'>        <span class="p">[</span><span class="n">self</span> <span class="nl">addSubview:</span><span class="n">star</span><span class="p">];</span>
-</span><span class='line'>    <span class="p">}</span>
-</span><span class='line'>
-</span><span class='line'>    <span class="k">if</span> <span class="p">(</span><span class="n">isHalfStar</span><span class="p">)</span> <span class="p">{</span>
-</span><span class='line'>        <span class="n">UIImageView</span> <span class="o">*</span><span class="n">halfStar</span> <span class="o">=</span> <span class="p">[[</span><span class="n">UIImageView</span> <span class="n">alloc</span><span class="p">]</span> <span class="nl">initWithImage:</span><span class="p">[</span><span class="n">UIImage</span> <span class="nl">imageNamed:</span> <span class="s">@&quot;ic_star_half&quot;</span><span class="p">]];</span>
-</span><span class='line'>        <span class="p">[</span><span class="n">halfStar</span> <span class="nl">setFrame:</span><span class="n">CGRectMake</span><span class="p">(</span><span class="n">starWidth</span> <span class="o">*</span> <span class="n">starCount</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">starWidth</span><span class="p">,</span> <span class="n">starHeight</span><span class="p">)];</span>
-</span><span class='line'>        <span class="p">[</span><span class="n">self</span> <span class="nl">addSubview:</span><span class="n">halfStar</span><span class="p">];</span>
-</span><span class='line'>    <span class="p">}</span>
-</span><span class='line'><span class="p">}</span>
-</span></code></pre></td></tr></table></div></figure>
-
-
-
-
-      
-      
+<section class="try" id="try"><div class="wrap">
+  <div>
+    <span class="eyebrow">Try one here</span>
+    <h2 style="font-size:40px;line-height:1.12">Hear your name in Morse code.</h2>
+    <p style="color:var(--ink2);font-size:19px;margin:16px 0 0">Most of the apps have a small free version that runs right in the browser. This one is from Ditline, the Morse code app.</p>
+    <div class="toollinks">
+      <a class="chip" href="/tacto-site/online-tuner.html">Guitar tuner</a>
+      <a class="chip" href="/luxmark-site/exposure-calculator.html">Exposure calculator</a>
+      <a class="chip" href="/trueangle-site/roof-pitch-calculator.html">Roof pitch</a>
+      <a class="chip" href="/clockfall-site/online-chess-clock.html">Chess clock</a>
+      <a class="chip" href="/apps.html">+16 more</a>
     </div>
   </div>
-
-
-
-    </article>
-    
-    <hr>
-    
-  
-  
-    <article>
-      
-
-  <div class="row-fluid">
-    <div class="span2 post-meta">
-	  <h5 class="date-time">
-
-
-
-
-
-
-
-
-  
-
-
-<i class="icon-calendar-empty"></i> <time datetime="2014-08-20T13:44:27+07:00" pubdate data-updated="true">Aug 20<span>th</span>, 2014</time></h5>
-          <div class="row-fluid">
-          
-          <a href="http://zhuhuihuihui.github.io/blog/2014/08/20/anagrams/#disqus_thread">Comments </a> <span class="fui-bubble-16"></span>
-          
-          </div>
-          
-          <div class="row-fluid">
-          
-          <a href="/blog/categories/algorithm/"><span class="badge">Algorithm</span></a>
-          
-          </div>
-          
+  <div class="demo">
+    <label for="mtext">Type a word</label>
+    <div class="field">
+      <input id="mtext" type="text" value="Hello" maxlength="24" autocomplete="off" spellcheck="false">
+      <button type="button" class="btn btn-primary" id="mplay">▶&nbsp; Play</button>
     </div>
-    <div class="span10 post-container">
-      <h1 class="link"><a href="/blog/2014/08/20/anagrams/">Anagrams</a></h1>
-      <h2>Description</h2>
+    <div class="signal" id="msig" aria-hidden="true"></div>
+    <div class="letters" id="mout" aria-live="polite"></div>
+  </div>
+</div></section>
 
-<p>Write a method to decide if two strings are anagrams or not.</p>
+<section id="beliefs"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">What I believe</span><h2>Tools you can trust, at a price you pay once.</h2></div>
+  <div class="beliefs">
+    <div class="belief"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div><h3>Pay once</h3><p>No subscriptions. A tool you bought should stay yours.</p></div>
+    <div class="belief"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/><path d="M3 3l18 18"/></svg></div><h3>No accounts</h3><p>Nothing to sign up for, and every app works offline.</p></div>
+    <div class="belief"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10 11h4v4h-4z"/><path d="M11 11V9.5a1 1 0 0 1 2 0V11"/></svg></div><h3>Your stuff stays put</h3><p>Photos, recordings and readings are never uploaded. Some apps count anonymous usage, which you can switch off.</p></div>
+    <div class="belief"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div><h3>Honest limits</h3><p>If an app can't do something, its page says so plainly. A few free versions show a small ad; Pro removes it.</p></div>
+  </div>
+</div></section>
 
-<hr />
+<section class="process" id="how"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">How I build</span><h2>Ten-plus years of iOS, turned into a routine.</h2><p>Making these apps on my own has become a process I trust from first idea to the App Store and beyond.</p></div>
+  <div class="steps">
+    <div class="step"><h3>Check demand first</h3><p>How many people search for it, and how good are today's apps? Most ideas stop here.</p></div>
+    <div class="step"><h3>Build the small version that wins</h3><p>SwiftUI and native frameworks, tested on real devices, only what the niche cares about.</p></div>
+    <div class="step"><h3>Ship in 8 languages</h3><p>English, German, Spanish, French, Japanese, Korean and both Chinese scripts.</p></div>
+    <div class="step"><h3>Measure, change one thing</h3><p>Anonymous counts and App Store page tests. Keep what works, undo what doesn't.</p></div>
+    <div class="step"><h3>Give it a home on the web</h3><p>A page that answers real questions, plus a free tool that does part of the job.</p></div>
+  </div>
+  <div class="now" style="margin-top:36px">
+    <span class="date">Now · Dec 2026</span>
+    <p>Two new apps are in App Review: <a href="/clockfall-site/">Clockfall</a>, a chess clock with proper increment and delay, and <a href="/ditline-site/">Ditline</a>, for learning Morse code by ear. I'm also translating every app's website into the 8 languages the apps already speak.</p>
+  </div>
+</div></section>
 
-<h2>Tips:</h2>
-
-<ul>
-<li>Confirm is it only about one word, or the string could be like a  sentence with multiple spaces.</li>
-<li>The occurrence of certain character in anagrams is same.</li>
-<li>One method is judge it by comparing the occurrence of each character in two strings.</li>
-<li>Another option could be sort both strings first, then compare the two sorted string, anagrams will be the same after being sorted.</li>
-</ul>
-
-
-<h2>Pseudo-code</h2>
-
-<figure class='code'><figcaption><span></span></figcaption><div class="highlight"><table><tr><td class="gutter"><pre class="line-numbers"><span class='line-number'>1</span>
-<span class='line-number'>2</span>
-<span class='line-number'>3</span>
-<span class='line-number'>4</span>
-<span class='line-number'>5</span>
-<span class='line-number'>6</span>
-<span class='line-number'>7</span>
-<span class='line-number'>8</span>
-<span class='line-number'>9</span>
-<span class='line-number'>10</span>
-<span class='line-number'>11</span>
-<span class='line-number'>12</span>
-<span class='line-number'>13</span>
-<span class='line-number'>14</span>
-<span class='line-number'>15</span>
-<span class='line-number'>16</span>
-</pre></td><td class='code'><pre><code class='objectivec'><span class='line'><span class="n">open</span> <span class="n">up</span> <span class="n">a</span> <span class="n">fixed</span> <span class="n">sized</span> <span class="n">array</span><span class="p">,</span> <span class="n">representing</span> <span class="n">the</span> <span class="n">occurrence</span> <span class="n">of</span> <span class="n">each</span> <span class="n">character</span>
-</span><span class='line'><span class="k">for</span><span class="p">(</span><span class="n">each</span> <span class="n">character</span> <span class="k">in</span> <span class="n">string1</span><span class="p">)</span>
-</span><span class='line'><span class="p">{</span>
-</span><span class='line'>  <span class="n">array</span><span class="p">[</span><span class="n">character</span><span class="p">]</span><span class="o">++</span><span class="p">;</span><span class="c1">//count the occurrence</span>
-</span><span class='line'><span class="p">}</span>
-</span><span class='line'><span class="k">for</span><span class="p">(</span><span class="n">each</span> <span class="n">character</span> <span class="k">in</span> <span class="n">string2</span><span class="p">)</span>
-</span><span class='line'><span class="p">{</span>
-</span><span class='line'>  <span class="n">array</span><span class="p">[</span><span class="n">character</span><span class="p">]</span><span class="o">--</span><span class="p">;</span><span class="c1">//count the occurrence</span>
-</span><span class='line'><span class="p">}</span>
-</span><span class='line'><span class="k">for</span><span class="p">(</span><span class="n">array</span><span class="p">)</span>
-</span><span class='line'><span class="p">{</span>
-</span><span class='line'>  <span class="k">if</span> <span class="n">all</span> <span class="n">items</span> <span class="o">==</span> <span class="mi">0</span><span class="p">;</span>
-</span><span class='line'>      <span class="k">return</span> <span class="n">YES</span><span class="p">;</span>
-</span><span class='line'>  <span class="k">else</span>
-</span><span class='line'>      <span class="k">return</span> <span class="n">NO</span><span class="p">;</span>
-</span><span class='line'><span class="p">}</span>
-</span></code></pre></td></tr></table></div></figure>
-
-
-<h2>My Objective-C Solution</h2>
-
-<figure class='code'><figcaption><span></span></figcaption><div class="highlight"><table><tr><td class="gutter"><pre class="line-numbers"><span class='line-number'>1</span>
-<span class='line-number'>2</span>
-<span class='line-number'>3</span>
-<span class='line-number'>4</span>
-<span class='line-number'>5</span>
-<span class='line-number'>6</span>
-<span class='line-number'>7</span>
-<span class='line-number'>8</span>
-<span class='line-number'>9</span>
-<span class='line-number'>10</span>
-<span class='line-number'>11</span>
-<span class='line-number'>12</span>
-<span class='line-number'>13</span>
-<span class='line-number'>14</span>
-<span class='line-number'>15</span>
-<span class='line-number'>16</span>
-<span class='line-number'>17</span>
-<span class='line-number'>18</span>
-<span class='line-number'>19</span>
-<span class='line-number'>20</span>
-<span class='line-number'>21</span>
-<span class='line-number'>22</span>
-<span class='line-number'>23</span>
-<span class='line-number'>24</span>
-<span class='line-number'>25</span>
-<span class='line-number'>26</span>
-<span class='line-number'>27</span>
-<span class='line-number'>28</span>
-<span class='line-number'>29</span>
-</pre></td><td class='code'><pre><code class='objectivec'><span class='line'><span class="cm">/**</span>
-</span><span class='line'><span class="cm"> Time complexity: O(2n)</span>
-</span><span class='line'><span class="cm"> Space: O(256)</span>
-</span><span class='line'><span class="cm"> */</span>
-</span><span class='line'><span class="k">-</span> <span class="p">(</span><span class="kt">BOOL</span><span class="p">)</span> <span class="nf">isAnagram1_4:</span><span class="p">(</span><span class="n">NSString</span> <span class="o">*</span><span class="p">)</span><span class="nv">s1</span>
-</span><span class='line'>           <span class="nf">withString:</span><span class="p">(</span><span class="n">NSString</span> <span class="o">*</span><span class="p">)</span><span class="nv">s2</span>
-</span><span class='line'><span class="p">{</span>
-</span><span class='line'>    <span class="k">if</span> <span class="p">(</span><span class="nb">nil</span> <span class="o">==</span> <span class="n">s1</span> <span class="o">||</span> <span class="nb">nil</span> <span class="o">==</span> <span class="n">s2</span> <span class="o">||</span> <span class="p">[</span><span class="n">s1</span> <span class="n">length</span><span class="p">]</span> <span class="o">!=</span> <span class="p">[</span><span class="n">s2</span> <span class="n">length</span><span class="p">]</span> <span class="o">||</span> <span class="p">[</span><span class="n">s1</span> <span class="nl">isEqualToString:</span><span class="n">s2</span><span class="p">])</span> <span class="k">return</span> <span class="n">NO</span><span class="p">;</span>
-</span><span class='line'>
-</span><span class='line'>    <span class="kt">int</span> <span class="n">assic</span><span class="p">[</span><span class="mi">256</span><span class="p">];</span>
-</span><span class='line'>    <span class="n">memset</span><span class="p">(</span><span class="n">assic</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="k">sizeof</span><span class="p">(</span><span class="n">assic</span><span class="p">));</span>
-</span><span class='line'>
-</span><span class='line'>    <span class="k">for</span> <span class="p">(</span><span class="kt">int</span> <span class="n">n</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">n</span> <span class="o">&lt;</span> <span class="p">[</span><span class="n">s1</span> <span class="n">length</span><span class="p">];</span> <span class="n">n</span><span class="o">++</span><span class="p">)</span>
-</span><span class='line'>    <span class="p">{</span>
-</span><span class='line'>        <span class="n">assic</span><span class="p">[[</span><span class="n">s1</span> <span class="nl">characterAtIndex:</span><span class="n">n</span><span class="p">]]</span><span class="o">++</span><span class="p">;</span>
-</span><span class='line'>    <span class="p">}</span>
-</span><span class='line'>
-</span><span class='line'>    <span class="k">for</span> <span class="p">(</span><span class="kt">int</span> <span class="n">m</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">m</span> <span class="o">&lt;</span> <span class="p">[</span><span class="n">s2</span> <span class="n">length</span><span class="p">];</span> <span class="n">m</span><span class="o">++</span><span class="p">)</span>
-</span><span class='line'>    <span class="p">{</span>
-</span><span class='line'>        <span class="n">assic</span><span class="p">[[</span><span class="n">s2</span> <span class="nl">characterAtIndex:</span><span class="n">m</span><span class="p">]]</span><span class="o">--</span><span class="p">;</span>
-</span><span class='line'>    <span class="p">}</span>
-</span><span class='line'>
-</span><span class='line'>    <span class="k">for</span> <span class="p">(</span><span class="kt">int</span> <span class="n">loop</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">loop</span> <span class="o">&lt;</span> <span class="mi">256</span><span class="p">;</span> <span class="n">loop</span> <span class="o">++</span><span class="p">)</span>
-</span><span class='line'>    <span class="p">{</span>
-</span><span class='line'>        <span class="k">if</span> <span class="p">(</span><span class="n">assic</span><span class="p">[</span><span class="n">loop</span><span class="p">]</span> <span class="o">!=</span> <span class="mi">0</span><span class="p">)</span>
-</span><span class='line'>            <span class="k">return</span> <span class="n">NO</span><span class="p">;</span>
-</span><span class='line'>    <span class="p">}</span>
-</span><span class='line'>    <span class="k">return</span> <span class="n">YES</span><span class="p">;</span>
-</span><span class='line'><span class="p">}</span>
-</span></code></pre></td></tr></table></div></figure>
-
-
-<h2>My Objective-C Solution 2</h2>
-
-<figure class='code'><figcaption><span></span></figcaption><div class="highlight"><table><tr><td class="gutter"><pre class="line-numbers"><span class='line-number'>1</span>
-<span class='line-number'>2</span>
-<span class='line-number'>3</span>
-<span class='line-number'>4</span>
-<span class='line-number'>5</span>
-<span class='line-number'>6</span>
-<span class='line-number'>7</span>
-<span class='line-number'>8</span>
-<span class='line-number'>9</span>
-<span class='line-number'>10</span>
-<span class='line-number'>11</span>
-<span class='line-number'>12</span>
-<span class='line-number'>13</span>
-<span class='line-number'>14</span>
-<span class='line-number'>15</span>
-<span class='line-number'>16</span>
-<span class='line-number'>17</span>
-<span class='line-number'>18</span>
-<span class='line-number'>19</span>
-<span class='line-number'>20</span>
-<span class='line-number'>21</span>
-<span class='line-number'>22</span>
-<span class='line-number'>23</span>
-<span class='line-number'>24</span>
-</pre></td><td class='code'><pre><code class='objectivec'><span class='line'><span class="cm">/**</span>
-</span><span class='line'><span class="cm"> Time complexity: O(2nlogn)</span>
-</span><span class='line'><span class="cm"> Space: O(2n)</span>
-</span><span class='line'><span class="cm"> */</span>
-</span><span class='line'><span class="k">-</span> <span class="p">(</span><span class="kt">BOOL</span><span class="p">)</span> <span class="nf">isAnagram1_4_2:</span><span class="p">(</span><span class="n">NSString</span> <span class="o">*</span><span class="p">)</span><span class="nv">s1</span>
-</span><span class='line'>             <span class="nf">withString:</span><span class="p">(</span><span class="n">NSString</span> <span class="o">*</span><span class="p">)</span><span class="nv">s2</span>
-</span><span class='line'><span class="p">{</span>
-</span><span class='line'>    <span class="k">if</span> <span class="p">(</span><span class="nb">nil</span> <span class="o">==</span> <span class="n">s1</span> <span class="o">||</span> <span class="nb">nil</span> <span class="o">==</span> <span class="n">s2</span> <span class="o">||</span> <span class="p">[</span><span class="n">s1</span> <span class="n">length</span><span class="p">]</span> <span class="o">!=</span> <span class="p">[</span><span class="n">s2</span> <span class="n">length</span><span class="p">]</span> <span class="o">||</span> <span class="p">[</span><span class="n">s1</span> <span class="nl">isEqualToString:</span><span class="n">s2</span><span class="p">])</span> <span class="k">return</span> <span class="n">NO</span><span class="p">;</span>
-</span><span class='line'>
-</span><span class='line'>    <span class="kt">char</span> <span class="n">string1</span><span class="p">[[</span><span class="n">s1</span> <span class="n">length</span><span class="p">]</span> <span class="o">+</span> <span class="mi">1</span><span class="p">];</span>
-</span><span class='line'>    <span class="n">memccpy</span><span class="p">(</span><span class="n">string1</span><span class="p">,</span> <span class="p">[</span><span class="n">s1</span> <span class="n">UTF8String</span><span class="p">],</span> <span class="k">sizeof</span><span class="p">(</span><span class="kt">char</span><span class="p">),</span> <span class="p">[</span><span class="n">s1</span> <span class="n">length</span><span class="p">]</span> <span class="o">+</span> <span class="mi">1</span><span class="p">);</span>
-</span><span class='line'>    <span class="kt">char</span> <span class="n">string2</span><span class="p">[[</span><span class="n">s2</span> <span class="n">length</span><span class="p">]</span> <span class="o">+</span> <span class="mi">1</span><span class="p">];</span>
-</span><span class='line'>    <span class="n">memccpy</span><span class="p">(</span><span class="n">string2</span><span class="p">,</span> <span class="p">[</span><span class="n">s2</span> <span class="n">UTF8String</span><span class="p">],</span> <span class="k">sizeof</span><span class="p">(</span><span class="kt">char</span><span class="p">),</span> <span class="p">[</span><span class="n">s2</span> <span class="n">length</span><span class="p">]</span> <span class="o">+</span> <span class="mi">1</span><span class="p">);</span>
-</span><span class='line'>
-</span><span class='line'>    <span class="n">sort</span><span class="p">(</span><span class="o">&amp;</span><span class="n">string1</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="o">&amp;</span><span class="n">string1</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">+</span> <span class="p">[</span><span class="n">s1</span> <span class="n">length</span><span class="p">]);</span>
-</span><span class='line'>    <span class="n">sort</span><span class="p">(</span><span class="o">&amp;</span><span class="n">string2</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="o">&amp;</span><span class="n">string2</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">+</span> <span class="p">[</span><span class="n">s2</span> <span class="n">length</span><span class="p">]);</span>
-</span><span class='line'>
-</span><span class='line'>    <span class="n">printf</span><span class="p">(</span><span class="s">&quot;string1 sorted = %s </span><span class="se">\n</span><span class="s">&quot;</span><span class="p">,</span> <span class="n">string1</span><span class="p">);</span>
-</span><span class='line'>    <span class="n">printf</span><span class="p">(</span><span class="s">&quot;string2 sorted = %s </span><span class="se">\n</span><span class="s">&quot;</span><span class="p">,</span> <span class="n">string2</span><span class="p">);</span>
-</span><span class='line'>
-</span><span class='line'>
-</span><span class='line'>
-</span><span class='line'>    <span class="k">return</span> <span class="n">strcmp</span><span class="p">(</span><span class="n">string1</span><span class="p">,</span> <span class="n">string2</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span><span class="p">;</span>
-</span><span class='line'><span class="p">}</span>
-</span></code></pre></td></tr></table></div></figure>
-
-
-<h2>Test the Solution</h2>
-
-<figure class='code'><figcaption><span></span></figcaption><div class="highlight"><table><tr><td class="gutter"><pre class="line-numbers"><span class='line-number'>1</span>
-<span class='line-number'>2</span>
-<span class='line-number'>3</span>
-<span class='line-number'>4</span>
-<span class='line-number'>5</span>
-<span class='line-number'>6</span>
-<span class='line-number'>7</span>
-<span class='line-number'>8</span>
-<span class='line-number'>9</span>
-<span class='line-number'>10</span>
-<span class='line-number'>11</span>
-<span class='line-number'>12</span>
-<span class='line-number'>13</span>
-<span class='line-number'>14</span>
-<span class='line-number'>15</span>
-<span class='line-number'>16</span>
-</pre></td><td class='code'><pre><code class='objectivec'><span class='line'><span class="k">-</span> <span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="nf">viewDidLoad</span>
-</span><span class='line'><span class="p">{</span>
-</span><span class='line'>    <span class="p">[</span><span class="n">super</span> <span class="n">viewDidLoad</span><span class="p">];</span>
-</span><span class='line'>
-</span><span class='line'>    <span class="n">NSString</span> <span class="o">*</span><span class="n">s1</span> <span class="o">=</span> <span class="s">@&quot;abcde&quot;</span><span class="p">;</span>
-</span><span class='line'>    <span class="n">NSString</span> <span class="o">*</span><span class="n">s2</span> <span class="o">=</span> <span class="s">@&quot;ecbda&quot;</span><span class="p">;</span>
-</span><span class='line'>    <span class="n">NSString</span> <span class="o">*</span><span class="n">s3</span> <span class="o">=</span> <span class="s">@&quot;sdfdf&quot;</span><span class="p">;</span>
-</span><span class='line'>    <span class="n">NSString</span> <span class="o">*</span><span class="n">s4</span> <span class="o">=</span> <span class="s">@&quot;abababc&quot;</span><span class="p">;</span>
-</span><span class='line'>    <span class="n">NSString</span> <span class="o">*</span><span class="n">s5</span> <span class="o">=</span> <span class="s">@&quot;ccccc&quot;</span><span class="p">;</span>
-</span><span class='line'>
-</span><span class='line'>    <span class="n">NSLog</span><span class="p">(</span><span class="s">@&quot;ret = %d&quot;</span><span class="p">,</span> <span class="p">[</span><span class="n">self</span> <span class="nl">isAnagram1_4:</span><span class="n">s1</span> <span class="nl">withString:</span><span class="n">s2</span><span class="p">]);</span>
-</span><span class='line'>    <span class="n">NSLog</span><span class="p">(</span><span class="s">@&quot;ret = %d&quot;</span><span class="p">,</span> <span class="p">[</span><span class="n">self</span> <span class="nl">isAnagram1_4:</span><span class="n">s2</span> <span class="nl">withString:</span><span class="n">s3</span><span class="p">]);</span>
-</span><span class='line'>    <span class="n">NSLog</span><span class="p">(</span><span class="s">@&quot;ret = %d&quot;</span><span class="p">,</span> <span class="p">[</span><span class="n">self</span> <span class="nl">isAnagram1_4:</span><span class="n">s3</span> <span class="nl">withString:</span><span class="n">s4</span><span class="p">]);</span>
-</span><span class='line'>    <span class="n">NSLog</span><span class="p">(</span><span class="s">@&quot;ret = %d&quot;</span><span class="p">,</span> <span class="p">[</span><span class="n">self</span> <span class="nl">isAnagram1_4:</span><span class="n">s4</span> <span class="nl">withString:</span><span class="n">s5</span><span class="p">]);</span>
-</span><span class='line'>
-</span><span class='line'><span class="p">}</span>
-</span></code></pre></td></tr></table></div></figure>
-
-
-      
-      
+<section class="contact" id="hello"><div class="wrap">
+  <div class="band">
+    <div style="position:relative;z-index:1">
+      <h2>Building an iPhone app?</h2>
+      <p>If you're planning one, or you have one in the store that isn't finding its people, I'm glad to help: building it with you, or a second pair of eyes on the product, the App Store page and the pricing. I take on a small number of projects at a time.</p>
+      <p>Or just write to say an app helped you. That's my favourite kind of email.</p>
+    </div>
+    <div class="side">
+      <a class="btn" href="mailto:zhuhuihuihui@gmail.com">Say hello →</a>
+      <a class="mail" href="mailto:zhuhuihuihui@gmail.com">zhuhuihuihui@gmail.com</a>
     </div>
   </div>
-
-
-
-    </article>
-    
-    <hr>
-    
-  
-  
-    <article>
-      
-
-  <div class="row-fluid">
-    <div class="span2 post-meta">
-	  <h5 class="date-time">
-
-
-
-
-
-
-
-
-  
-
-
-<i class="icon-calendar-empty"></i> <time datetime="2014-08-19T09:24:10+07:00" pubdate data-updated="true">Aug 19<span>th</span>, 2014</time></h5>
-          <div class="row-fluid">
-          
-          <a href="http://zhuhuihuihui.github.io/blog/2014/08/19/remove-the-duplicate-characters/#disqus_thread">Comments </a> <span class="fui-bubble-16"></span>
-          
-          </div>
-          
-          <div class="row-fluid">
-          
-          <a href="/blog/categories/algorithm/"><span class="badge">Algorithm</span></a>
-          
-          </div>
-          
-    </div>
-    <div class="span10 post-container">
-      <h1 class="link"><a href="/blog/2014/08/19/remove-the-duplicate-characters/">Remove the duplicate characters</a></h1>
-      <h2>Description</h2>
-
-<p>Design an algorithm and write code to remove the duplicate characters in a string without using any additional buffer. NOTE: One or two additional variables are fine. An extra copy of the array is not.    <strong>FOLLOW UP</strong>  Write the test cases for this method.</p>
-
-<hr />
-
-<h2>Tips:</h2>
-
-<ul>
-<li>Confirm how to order the string after removed the duplicates. Exp. <code>"accffcfa"</code> could be either <code>"acf"</code> or <code>"cfa"</code> after removing duplicates</li>
-<li>Confirm if an array with fixed size is allow to use, or no array is allowed at all.</li>
-<li>If a fixed sized array is allowed, we can use it to count the occurrence of the characters.</li>
-<li>Use <code>[NSString stringByReplacingOccurrencesOfString]</code> to replace the duplicated characters with &ldquo;&rdquo;, it has the same effect with delete function.</li>
-</ul>
-
-
-<h2>Pseudo-code</h2>
-
-<figure class='code'><figcaption><span></span></figcaption><div class="highlight"><table><tr><td class="gutter"><pre class="line-numbers"><span class='line-number'>1</span>
-<span class='line-number'>2</span>
-<span class='line-number'>3</span>
-<span class='line-number'>4</span>
-</pre></td><td class='code'><pre><code class='objectivec'><span class='line'><span class="k">for</span><span class="p">(</span><span class="n">from</span> <span class="mi">0</span> <span class="n">to</span> <span class="p">(</span><span class="n">n</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span> <span class="n">of</span> <span class="n">the</span> <span class="n">string</span><span class="p">)</span>
-</span><span class='line'><span class="p">{</span>
-</span><span class='line'>  <span class="n">apply</span> <span class="n">replacing</span> <span class="n">the</span> <span class="n">current</span> <span class="n">character</span> <span class="n">with</span> <span class="s">&quot;&quot;</span> <span class="n">to</span> <span class="n">the</span> <span class="n">rest</span> <span class="n">of</span> <span class="n">the</span> <span class="n">string</span><span class="p">;</span>
-</span><span class='line'><span class="p">}</span>
-</span></code></pre></td></tr></table></div></figure>
-
-
-<h2>My Objective-C Solution</h2>
-
-<figure class='code'><figcaption><span></span></figcaption><div class="highlight"><table><tr><td class="gutter"><pre class="line-numbers"><span class='line-number'>1</span>
-<span class='line-number'>2</span>
-<span class='line-number'>3</span>
-<span class='line-number'>4</span>
-<span class='line-number'>5</span>
-<span class='line-number'>6</span>
-<span class='line-number'>7</span>
-<span class='line-number'>8</span>
-<span class='line-number'>9</span>
-<span class='line-number'>10</span>
-<span class='line-number'>11</span>
-<span class='line-number'>12</span>
-<span class='line-number'>13</span>
-<span class='line-number'>14</span>
-<span class='line-number'>15</span>
-<span class='line-number'>16</span>
-</pre></td><td class='code'><pre><code class='objectivec'><span class='line'><span class="cm">/**</span>
-</span><span class='line'><span class="cm"> Time complexity: O(n)</span>
-</span><span class='line'><span class="cm"> Space: O(1)</span>
-</span><span class='line'><span class="cm"> */</span>
-</span><span class='line'><span class="k">-</span> <span class="p">(</span><span class="n">NSString</span> <span class="o">*</span><span class="p">)</span> <span class="nf">removeDuplicate1_3:</span><span class="p">(</span><span class="n">NSString</span> <span class="o">*</span><span class="p">)</span><span class="nv">s</span>
-</span><span class='line'><span class="p">{</span>
-</span><span class='line'>    <span class="k">if</span> <span class="p">(</span><span class="nb">nil</span> <span class="o">==</span> <span class="n">s</span> <span class="o">||</span> <span class="p">[</span><span class="n">s</span> <span class="n">length</span><span class="p">]</span> <span class="o">&lt;</span> <span class="mi">2</span><span class="p">)</span> <span class="k">return</span> <span class="n">s</span><span class="p">;</span>
-</span><span class='line'>    <span class="k">for</span> <span class="p">(</span><span class="n">NSUInteger</span> <span class="n">n</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">n</span> <span class="o">&lt;</span> <span class="p">[</span><span class="n">s</span> <span class="n">length</span><span class="p">]</span> <span class="o">-</span> <span class="mi">1</span><span class="p">;</span> <span class="n">n</span> <span class="o">++</span><span class="p">)</span>
-</span><span class='line'>    <span class="p">{</span>
-</span><span class='line'>        <span class="n">s</span> <span class="o">=</span> <span class="p">[</span><span class="n">s</span> <span class="nl">stringByReplacingOccurrencesOfString:</span><span class="p">[</span><span class="n">s</span> <span class="nl">substringWithRange:</span><span class="n">NSMakeRange</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="mi">1</span><span class="p">)]</span>
-</span><span class='line'>                                         <span class="nl">withString:</span><span class="s">@&quot;&quot;</span>
-</span><span class='line'>                                            <span class="nl">options:</span><span class="mi">0</span>
-</span><span class='line'>                                              <span class="nl">range:</span><span class="n">NSMakeRange</span><span class="p">(</span><span class="n">n</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="p">[</span><span class="n">s</span> <span class="n">length</span><span class="p">]</span> <span class="o">-</span> <span class="n">n</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)];</span>
-</span><span class='line'>    <span class="p">}</span>
-</span><span class='line'>    <span class="k">return</span> <span class="n">s</span><span class="p">;</span>
-</span><span class='line'><span class="p">}</span>
-</span></code></pre></td></tr></table></div></figure>
-
-
-<h2>My Objective-C Solution 2</h2>
-
-<p>This solution requires an additional fixed size array.</p>
-
-<figure class='code'><figcaption><span></span></figcaption><div class="highlight"><table><tr><td class="gutter"><pre class="line-numbers"><span class='line-number'>1</span>
-<span class='line-number'>2</span>
-<span class='line-number'>3</span>
-<span class='line-number'>4</span>
-<span class='line-number'>5</span>
-<span class='line-number'>6</span>
-<span class='line-number'>7</span>
-<span class='line-number'>8</span>
-<span class='line-number'>9</span>
-<span class='line-number'>10</span>
-<span class='line-number'>11</span>
-<span class='line-number'>12</span>
-<span class='line-number'>13</span>
-<span class='line-number'>14</span>
-<span class='line-number'>15</span>
-<span class='line-number'>16</span>
-<span class='line-number'>17</span>
-<span class='line-number'>18</span>
-<span class='line-number'>19</span>
-<span class='line-number'>20</span>
-<span class='line-number'>21</span>
-<span class='line-number'>22</span>
-<span class='line-number'>23</span>
-<span class='line-number'>24</span>
-<span class='line-number'>25</span>
-<span class='line-number'>26</span>
-<span class='line-number'>27</span>
-<span class='line-number'>28</span>
-<span class='line-number'>29</span>
-<span class='line-number'>30</span>
-<span class='line-number'>31</span>
-<span class='line-number'>32</span>
-<span class='line-number'>33</span>
-<span class='line-number'>34</span>
-<span class='line-number'>35</span>
-</pre></td><td class='code'><pre><code class='objectivec'><span class='line'><span class="cm">/**</span>
-</span><span class='line'><span class="cm"> Time complexity: O(n)</span>
-</span><span class='line'><span class="cm"> Space: O(256)</span>
-</span><span class='line'><span class="cm"> */</span>
-</span><span class='line'><span class="k">-</span> <span class="p">(</span><span class="n">NSString</span> <span class="o">*</span><span class="p">)</span> <span class="nf">removeDuplicate1_3_2:</span><span class="p">(</span><span class="n">NSString</span> <span class="o">*</span><span class="p">)</span><span class="nv">s</span>
-</span><span class='line'><span class="p">{</span>
-</span><span class='line'>    <span class="k">if</span> <span class="p">(</span><span class="nb">nil</span> <span class="o">==</span> <span class="n">s</span> <span class="o">||</span> <span class="p">[</span><span class="n">s</span> <span class="n">length</span><span class="p">]</span> <span class="o">&lt;</span> <span class="mi">2</span><span class="p">)</span> <span class="k">return</span> <span class="n">s</span><span class="p">;</span>
-</span><span class='line'>
-</span><span class='line'>    <span class="n">NSMutableArray</span> <span class="o">*</span><span class="n">array</span> <span class="o">=</span> <span class="p">[</span><span class="n">NSMutableArray</span> <span class="n">array</span><span class="p">];</span>
-</span><span class='line'>
-</span><span class='line'>    <span class="n">NSUInteger</span> <span class="n">i</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span>
-</span><span class='line'>
-</span><span class='line'>    <span class="k">while</span> <span class="p">(</span><span class="n">i</span> <span class="o">&lt;</span> <span class="mi">256</span><span class="p">)</span>
-</span><span class='line'>    <span class="p">{</span>
-</span><span class='line'>        <span class="p">[</span><span class="n">array</span> <span class="nl">addObject:</span><span class="p">[</span><span class="n">NSNumber</span> <span class="nl">numberWithBool:</span><span class="n">NO</span><span class="p">]];</span>
-</span><span class='line'>        <span class="n">i</span><span class="o">++</span><span class="p">;</span>
-</span><span class='line'>    <span class="p">}</span>
-</span><span class='line'>
-</span><span class='line'>    <span class="k">for</span> <span class="p">(</span><span class="n">NSUInteger</span> <span class="n">n</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">n</span> <span class="o">&lt;</span> <span class="p">[</span><span class="n">s</span> <span class="n">length</span><span class="p">];</span> <span class="n">n</span> <span class="o">++</span><span class="p">)</span>
-</span><span class='line'>    <span class="p">{</span>
-</span><span class='line'>        <span class="kt">BOOL</span> <span class="n">hasAppeared</span> <span class="o">=</span> <span class="p">[[</span><span class="n">array</span> <span class="nl">objectAtIndex:</span> <span class="p">(</span><span class="n">NSUInteger</span><span class="p">)[</span><span class="n">s</span> <span class="nl">characterAtIndex:</span><span class="n">n</span><span class="p">]]</span> <span class="n">boolValue</span><span class="p">];</span>
-</span><span class='line'>        <span class="k">if</span> <span class="p">(</span><span class="n">hasAppeared</span><span class="p">)</span>
-</span><span class='line'>        <span class="p">{</span>
-</span><span class='line'>            <span class="n">s</span> <span class="o">=</span> <span class="p">[</span><span class="n">s</span> <span class="nl">stringByReplacingCharactersInRange:</span><span class="n">NSMakeRange</span><span class="p">(</span><span class="n">n</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
-</span><span class='line'>                                           <span class="nl">withString:</span><span class="s">@&quot;&quot;</span><span class="p">];</span>
-</span><span class='line'>            <span class="n">n</span><span class="o">--</span><span class="p">;</span>
-</span><span class='line'>        <span class="p">}</span>
-</span><span class='line'>        <span class="k">else</span>
-</span><span class='line'>        <span class="p">{</span>
-</span><span class='line'>            <span class="p">[</span><span class="n">array</span> <span class="nl">replaceObjectAtIndex:</span><span class="p">(</span><span class="n">NSUInteger</span><span class="p">)[</span><span class="n">s</span> <span class="nl">characterAtIndex:</span><span class="n">n</span><span class="p">]</span>
-</span><span class='line'>                             <span class="nl">withObject:</span><span class="p">[</span><span class="n">NSNumber</span> <span class="nl">numberWithBool:</span><span class="n">YES</span><span class="p">]];</span>
-</span><span class='line'>        <span class="p">}</span>
-</span><span class='line'>    <span class="p">}</span>
-</span><span class='line'>    <span class="k">return</span> <span class="n">s</span><span class="p">;</span>
-</span><span class='line'><span class="p">}</span>
-</span></code></pre></td></tr></table></div></figure>
-
-
-<h2>Test the Solution</h2>
-
-<figure class='code'><figcaption><span></span></figcaption><div class="highlight"><table><tr><td class="gutter"><pre class="line-numbers"><span class='line-number'>1</span>
-<span class='line-number'>2</span>
-<span class='line-number'>3</span>
-<span class='line-number'>4</span>
-<span class='line-number'>5</span>
-<span class='line-number'>6</span>
-<span class='line-number'>7</span>
-<span class='line-number'>8</span>
-<span class='line-number'>9</span>
-<span class='line-number'>10</span>
-<span class='line-number'>11</span>
-<span class='line-number'>12</span>
-<span class='line-number'>13</span>
-<span class='line-number'>14</span>
-<span class='line-number'>15</span>
-<span class='line-number'>16</span>
-<span class='line-number'>17</span>
-</pre></td><td class='code'><pre><code class='objectivec'><span class='line'><span class="k">-</span> <span class="p">(</span><span class="kt">void</span><span class="p">)</span><span class="nf">viewDidLoad</span>
-</span><span class='line'><span class="p">{</span>
-</span><span class='line'>    <span class="p">[</span><span class="n">super</span> <span class="n">viewDidLoad</span><span class="p">];</span>
-</span><span class='line'>
-</span><span class='line'>    <span class="n">NSString</span> <span class="o">*</span><span class="n">s1</span> <span class="o">=</span> <span class="s">@&quot;abcde&quot;</span><span class="p">;</span>
-</span><span class='line'>    <span class="n">NSString</span> <span class="o">*</span><span class="n">s2</span> <span class="o">=</span> <span class="s">@&quot;aaabbb&quot;</span><span class="p">;</span>
-</span><span class='line'>    <span class="n">NSString</span> <span class="o">*</span><span class="n">s3</span> <span class="o">=</span> <span class="s">@&quot;&quot;</span><span class="p">;</span>
-</span><span class='line'>    <span class="n">NSString</span> <span class="o">*</span><span class="n">s4</span> <span class="o">=</span> <span class="s">@&quot;abababc&quot;</span><span class="p">;</span>
-</span><span class='line'>    <span class="n">NSString</span> <span class="o">*</span><span class="n">s5</span> <span class="o">=</span> <span class="s">@&quot;ccccc&quot;</span><span class="p">;</span>
-</span><span class='line'>
-</span><span class='line'>    <span class="n">NSLog</span><span class="p">(</span><span class="s">@&quot;%@&quot;</span><span class="p">,</span> <span class="p">[</span><span class="n">self</span> <span class="nl">removeDuplicate1_3:</span><span class="n">s1</span><span class="p">]);</span>
-</span><span class='line'>    <span class="n">NSLog</span><span class="p">(</span><span class="s">@&quot;%@&quot;</span><span class="p">,</span> <span class="p">[</span><span class="n">self</span> <span class="nl">removeDuplicate1_3:</span><span class="n">s2</span><span class="p">]);</span>
-</span><span class='line'>    <span class="n">NSLog</span><span class="p">(</span><span class="s">@&quot;%@&quot;</span><span class="p">,</span> <span class="p">[</span><span class="n">self</span> <span class="nl">removeDuplicate1_3:</span><span class="n">s3</span><span class="p">]);</span>
-</span><span class='line'>    <span class="n">NSLog</span><span class="p">(</span><span class="s">@&quot;%@&quot;</span><span class="p">,</span> <span class="p">[</span><span class="n">self</span> <span class="nl">removeDuplicate1_3:</span><span class="n">s4</span><span class="p">]);</span>
-</span><span class='line'>    <span class="n">NSLog</span><span class="p">(</span><span class="s">@&quot;%@&quot;</span><span class="p">,</span> <span class="p">[</span><span class="n">self</span> <span class="nl">removeDuplicate1_3:</span><span class="n">s5</span><span class="p">]);</span>
-</span><span class='line'>
-</span><span class='line'><span class="p">}</span>
-</span></code></pre></td></tr></table></div></figure>
-
-
-      
-      
-    </div>
-  </div>
-
-
-
-    </article>
-    
-    <hr>
-    
-  
-  
-    <article>
-      
-
-  <div class="row-fluid">
-    <div class="span2 post-meta">
-	  <h5 class="date-time">
-
-
-
-
-
-
-
-
-  
-
-
-<i class="icon-calendar-empty"></i> <time datetime="2014-08-14T09:25:18+07:00" pubdate data-updated="true">Aug 14<span>th</span>, 2014</time></h5>
-          <div class="row-fluid">
-          
-          <a href="http://zhuhuihuihui.github.io/blog/2014/08/14/reverse-a-c-style-string/#disqus_thread">Comments </a> <span class="fui-bubble-16"></span>
-          
-          </div>
-          
-          <div class="row-fluid">
-          
-          <a href="/blog/categories/algorithm/"><span class="badge">Algorithm</span></a>
-          
-          </div>
-          
-    </div>
-    <div class="span10 post-container">
-      <h1 class="link"><a href="/blog/2014/08/14/reverse-a-c-style-string/">Reverse a C-Style String</a></h1>
-      <h2>Description</h2>
-
-<p>Write code to reverse a C-Style String. (C-String means that “abcd” is represented as five characters, including the null character.)</p>
-
-<hr />
-
-<h2>Tips:</h2>
-
-<p>A C-Style String will always have a null character at the end of the string which you can not see, but it&rsquo;s actually there. So in the case of &ldquo;abcd&rdquo;, <code>strlen()</code> will return <strong>4</strong>, which indicates the length of the string itself, while <code>sizeof()</code> will return <strong>5</strong>, the extra one space is for the <code>\0</code> known as null character.</p>
-
-<h2>Pseudo-code</h2>
-
-<figure class='code'><figcaption><span></span></figcaption><div class="highlight"><table><tr><td class="gutter"><pre class="line-numbers"><span class='line-number'>1</span>
-<span class='line-number'>2</span>
-<span class='line-number'>3</span>
-<span class='line-number'>4</span>
-</pre></td><td class='code'><pre><code class='cpp'><span class='line'><span class="k">for</span><span class="p">(</span><span class="n">from</span> <span class="mi">0</span> <span class="n">to</span> <span class="n">the</span> <span class="n">middle</span> <span class="n">position</span> <span class="n">of</span> <span class="n">the</span> <span class="n">string</span><span class="p">)</span>
-</span><span class='line'><span class="p">{</span>
-</span><span class='line'>  <span class="k">switch</span> <span class="n">the</span> <span class="n">current</span> <span class="n">character</span> <span class="n">with</span> <span class="n">the</span> <span class="n">corresponding</span> <span class="n">character</span> <span class="n">at</span> <span class="n">the</span> <span class="n">other</span> <span class="n">side</span> <span class="n">of</span> <span class="n">the</span> <span class="n">string</span><span class="p">;</span>
-</span><span class='line'><span class="p">}</span>
-</span></code></pre></td></tr></table></div></figure>
-
-
-<h2>My C++ Solution</h2>
-
-<figure class='code'><figcaption><span></span></figcaption><div class="highlight"><table><tr><td class="gutter"><pre class="line-numbers"><span class='line-number'>1</span>
-<span class='line-number'>2</span>
-<span class='line-number'>3</span>
-<span class='line-number'>4</span>
-<span class='line-number'>5</span>
-<span class='line-number'>6</span>
-<span class='line-number'>7</span>
-<span class='line-number'>8</span>
-<span class='line-number'>9</span>
-<span class='line-number'>10</span>
-<span class='line-number'>11</span>
-<span class='line-number'>12</span>
-<span class='line-number'>13</span>
-<span class='line-number'>14</span>
-<span class='line-number'>15</span>
-</pre></td><td class='code'><pre><code class='cpp'><span class='line'><span class="cm">/**</span>
-</span><span class='line'><span class="cm"> Time complexity: O(n/2)</span>
-</span><span class='line'><span class="cm"> Space: O(1)</span>
-</span><span class='line'><span class="cm">*/</span>
-</span><span class='line'><span class="kt">void</span> <span class="n">reverse</span><span class="p">(</span><span class="kt">char</span> <span class="o">*</span><span class="n">s</span><span class="p">)</span>
-</span><span class='line'><span class="p">{</span>
-</span><span class='line'>    <span class="k">if</span> <span class="p">(</span><span class="nb">NULL</span> <span class="o">==</span> <span class="n">s</span><span class="p">)</span> <span class="k">return</span><span class="p">;</span>
-</span><span class='line'>    <span class="n">size_t</span> <span class="n">len</span> <span class="o">=</span> <span class="n">strlen</span><span class="p">(</span><span class="n">s</span><span class="p">);</span>
-</span><span class='line'>    <span class="k">for</span> <span class="p">(</span><span class="kt">int</span> <span class="n">n</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">n</span> <span class="o">&lt;</span> <span class="n">len</span> <span class="o">/</span> <span class="mi">2</span><span class="p">;</span> <span class="n">n</span><span class="o">++</span><span class="p">)</span>
-</span><span class='line'>    <span class="p">{</span>
-</span><span class='line'>        <span class="kt">char</span> <span class="n">temp</span> <span class="o">=</span> <span class="n">s</span><span class="p">[</span><span class="n">len</span> <span class="o">-</span> <span class="n">n</span> <span class="o">-</span> <span class="mi">1</span><span class="p">];</span>
-</span><span class='line'>        <span class="n">s</span><span class="p">[</span><span class="n">len</span> <span class="o">-</span> <span class="n">n</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="n">s</span><span class="p">[</span><span class="n">n</span><span class="p">];</span>
-</span><span class='line'>        <span class="n">s</span><span class="p">[</span><span class="n">n</span><span class="p">]</span> <span class="o">=</span> <span class="n">temp</span><span class="p">;</span>
-</span><span class='line'>    <span class="p">}</span>
-</span><span class='line'><span class="p">}</span>
-</span></code></pre></td></tr></table></div></figure>
-
-
-<h2>My Objective-C Solution</h2>
-
-<h2>Test the Solution</h2>
-
-<figure class='code'><figcaption><span></span></figcaption><div class="highlight"><table><tr><td class="gutter"><pre class="line-numbers"><span class='line-number'>1</span>
-<span class='line-number'>2</span>
-<span class='line-number'>3</span>
-<span class='line-number'>4</span>
-<span class='line-number'>5</span>
-<span class='line-number'>6</span>
-<span class='line-number'>7</span>
-</pre></td><td class='code'><pre><code class='cpp'><span class='line'><span class="kt">int</span> <span class="n">main</span><span class="p">()</span>
-</span><span class='line'><span class="p">{</span>
-</span><span class='line'>    <span class="kt">char</span> <span class="n">s</span><span class="p">[]</span> <span class="o">=</span> <span class="s">&quot;switch the current character with the corresponding character at the other side of the string&quot;</span><span class="p">;</span>
-</span><span class='line'>    <span class="n">reverse</span><span class="p">(</span><span class="n">s</span><span class="p">);</span>
-</span><span class='line'>    <span class="n">cout</span><span class="o">&lt;&lt;</span><span class="n">s</span><span class="o">&lt;&lt;</span><span class="n">endl</span><span class="p">;</span>
-</span><span class='line'>    <span class="k">return</span> <span class="mi">0</span><span class="p">;</span>
-</span><span class='line'><span class="p">}</span>
-</span></code></pre></td></tr></table></div></figure>
-
-
-      
-      
-    </div>
-  </div>
-
-
-
-    </article>
-    
-    <hr>
-    
-  
-  
-    <article>
-      
-
-  <div class="row-fluid">
-    <div class="span2 post-meta">
-	  <h5 class="date-time">
-
-
-
-
-
-
-
-
-  
-
-
-<i class="icon-calendar-empty"></i> <time datetime="2014-08-13T22:31:34+07:00" pubdate data-updated="true">Aug 13<span>th</span>, 2014</time></h5>
-          <div class="row-fluid">
-          
-          <a href="http://zhuhuihuihui.github.io/blog/2014/08/13/if-a-string-has-all-unique-characters/#disqus_thread">Comments </a> <span class="fui-bubble-16"></span>
-          
-          </div>
-          
-          <div class="row-fluid">
-          
-          <a href="/blog/categories/algorithm/"><span class="badge">Algorithm</span></a>
-          
-          </div>
-          
-    </div>
-    <div class="span10 post-container">
-      <h1 class="link"><a href="/blog/2014/08/13/if-a-string-has-all-unique-characters/">If a string has all unique characters</a></h1>
-      <h2>Description</h2>
-
-<p>Implement an algorithm to determine if a string has all unique characters. What if you can not use additional data structures?</p>
-
-<hr />
-
-<h2>Tips:</h2>
-
-<p>To address a more suitable solution, we should really confirm the scope of set, where those characters come from. Is it <strong>ASCII</strong> characters? or simply 26 letters? We probably will have different solution for these cases.</p>
-
-<p>Suppose we have a set of <strong>ASCII</strong> characters. Then we could declare a boolean array of size 256. Each element in this array represents the appearing status of a specific character in the <strong>ASCII</strong> list. All of the elements are initially set to <code>false</code> which indicate that the character at corresponding position never appeared before, while <code>true</code> indicate that the character has appeared before.</p>
-
-<h2>Pseudo-code</h2>
-
-<figure class='code'><figcaption><span></span></figcaption><div class="highlight"><table><tr><td class="gutter"><pre class="line-numbers"><span class='line-number'>1</span>
-<span class='line-number'>2</span>
-<span class='line-number'>3</span>
-<span class='line-number'>4</span>
-<span class='line-number'>5</span>
-<span class='line-number'>6</span>
-<span class='line-number'>7</span>
-<span class='line-number'>8</span>
-<span class='line-number'>9</span>
-<span class='line-number'>10</span>
-<span class='line-number'>11</span>
-<span class='line-number'>12</span>
-<span class='line-number'>13</span>
-</pre></td><td class='code'><pre><code class='cpp'><span class='line'><span class="n">declare</span> <span class="n">a</span> <span class="n">boolean</span> <span class="n">array</span> <span class="n">of</span> <span class="n">size</span> <span class="mi">256</span>
-</span><span class='line'><span class="k">for</span><span class="p">(</span><span class="kt">char</span> <span class="n">n</span> <span class="n">in</span> <span class="n">the</span> <span class="n">string</span><span class="p">)</span>
-</span><span class='line'><span class="p">{</span>
-</span><span class='line'>  <span class="k">if</span><span class="p">(</span> <span class="n">n</span><span class="err">’</span><span class="n">s</span> <span class="n">corresponding</span> <span class="n">element</span> <span class="n">in</span> <span class="n">boolean</span> <span class="n">array</span> <span class="o">==</span> <span class="kc">true</span><span class="p">)</span>
-</span><span class='line'>  <span class="c1">//means it already appeared before</span>
-</span><span class='line'>  <span class="p">{</span>
-</span><span class='line'>      <span class="k">return</span> <span class="kc">false</span><span class="p">;</span>
-</span><span class='line'>  <span class="p">}</span>
-</span><span class='line'>  <span class="k">else</span>
-</span><span class='line'>  <span class="p">{</span>
-</span><span class='line'>      <span class="n">set</span> <span class="n">it</span> <span class="n">to</span> <span class="kc">true</span><span class="p">,</span> <span class="n">and</span> <span class="k">continue</span><span class="p">;</span>
-</span><span class='line'>  <span class="p">}</span>
-</span><span class='line'><span class="p">}</span>
-</span></code></pre></td></tr></table></div></figure>
-
-
-<h2>My C++ Solution</h2>
-
-<figure class='code'><figcaption><span></span></figcaption><div class="highlight"><table><tr><td class="gutter"><pre class="line-numbers"><span class='line-number'>1</span>
-<span class='line-number'>2</span>
-<span class='line-number'>3</span>
-<span class='line-number'>4</span>
-<span class='line-number'>5</span>
-<span class='line-number'>6</span>
-<span class='line-number'>7</span>
-<span class='line-number'>8</span>
-<span class='line-number'>9</span>
-<span class='line-number'>10</span>
-<span class='line-number'>11</span>
-<span class='line-number'>12</span>
-<span class='line-number'>13</span>
-<span class='line-number'>14</span>
-</pre></td><td class='code'><pre><code class='cpp'><span class='line'><span class="kt">bool</span> <span class="n">isUnique</span><span class="p">(</span><span class="n">string</span> <span class="n">s</span><span class="p">)</span>
-</span><span class='line'><span class="p">{</span>
-</span><span class='line'>    <span class="kt">bool</span> <span class="n">characterPool</span><span class="p">[</span><span class="mi">256</span><span class="p">];</span>
-</span><span class='line'>    <span class="n">memset</span><span class="p">(</span><span class="n">characterPool</span><span class="p">,</span> <span class="kc">false</span><span class="p">,</span> <span class="k">sizeof</span><span class="p">(</span><span class="n">characterPool</span><span class="p">));</span>
-</span><span class='line'>    <span class="n">size_t</span> <span class="n">len</span> <span class="o">=</span> <span class="n">s</span><span class="p">.</span><span class="n">length</span><span class="p">();</span>
-</span><span class='line'>    <span class="k">for</span> <span class="p">(</span><span class="kt">int</span> <span class="n">n</span> <span class="o">=</span> <span class="mi">0</span><span class="p">;</span> <span class="n">n</span> <span class="o">&lt;</span> <span class="n">len</span><span class="p">;</span> <span class="n">n</span><span class="o">++</span><span class="p">)</span>
-</span><span class='line'>    <span class="p">{</span>
-</span><span class='line'>        <span class="kt">int</span> <span class="n">index</span> <span class="o">=</span> <span class="p">(</span><span class="kt">int</span><span class="p">)</span><span class="n">s</span><span class="p">[</span><span class="n">n</span><span class="p">];</span>
-</span><span class='line'>        <span class="k">if</span> <span class="p">(</span><span class="n">characterPool</span><span class="p">[</span><span class="n">index</span><span class="p">]</span> <span class="o">==</span> <span class="kc">true</span><span class="p">)</span> <span class="k">return</span> <span class="kc">false</span><span class="p">;</span>
-</span><span class='line'>        <span class="k">else</span>
-</span><span class='line'>            <span class="n">characterPool</span><span class="p">[</span><span class="n">index</span><span class="p">]</span> <span class="o">=</span> <span class="kc">true</span><span class="p">;</span>
-</span><span class='line'>    <span class="p">}</span>
-</span><span class='line'>    <span class="k">return</span> <span class="kc">true</span><span class="p">;</span>
-</span><span class='line'><span class="p">}</span>
-</span></code></pre></td></tr></table></div></figure>
-
-
-<h2>My Objective-C Solution</h2>
-
-<h2>Test the Solution</h2>
-
-<figure class='code'><figcaption><span></span></figcaption><div class="highlight"><table><tr><td class="gutter"><pre class="line-numbers"><span class='line-number'>1</span>
-<span class='line-number'>2</span>
-<span class='line-number'>3</span>
-<span class='line-number'>4</span>
-<span class='line-number'>5</span>
-<span class='line-number'>6</span>
-<span class='line-number'>7</span>
-</pre></td><td class='code'><pre><code class='cpp'><span class='line'><span class="kt">int</span> <span class="n">main</span><span class="p">()</span>
-</span><span class='line'><span class="p">{</span>
-</span><span class='line'>    <span class="n">string</span> <span class="n">s1</span> <span class="o">=</span> <span class="s">&quot;ss&quot;</span><span class="p">;</span>
-</span><span class='line'>    <span class="n">string</span> <span class="n">s2</span> <span class="o">=</span> <span class="s">&quot;abcdefghijklmnopqrstuvwxyzABCD1234567890&quot;</span><span class="p">;</span>
-</span><span class='line'>    <span class="n">cout</span> <span class="o">&lt;&lt;</span> <span class="n">isUnique</span><span class="p">(</span><span class="n">s1</span><span class="p">)</span> <span class="o">&lt;&lt;</span> <span class="s">&quot; &quot;</span> <span class="o">&lt;&lt;</span> <span class="n">isUnique</span><span class="p">(</span><span class="n">s2</span><span class="p">)</span> <span class="o">&lt;&lt;</span> <span class="n">endl</span><span class="p">;</span>
-</span><span class='line'>    <span class="k">return</span> <span class="mi">0</span><span class="p">;</span>
-</span><span class='line'><span class="p">}</span>
-</span></code></pre></td></tr></table></div></figure>
-
-
-
-
-      
-      
-    </div>
-  </div>
-
-
-
-    </article>
-    
-    <hr>
-    
-  
-  
-    <article>
-      
-
-  <div class="row-fluid">
-    <div class="span2 post-meta">
-	  <h5 class="date-time">
-
-
-
-
-
-
-
-
-  
-
-
-<i class="icon-calendar-empty"></i> <time datetime="2014-07-26T17:12:35+07:00" pubdate data-updated="true">Jul 26<span>th</span>, 2014</time></h5>
-          <div class="row-fluid">
-          
-          <a href="http://zhuhuihuihui.github.io/blog/2014/07/26/understand-assetslibrary-dot-framework/#disqus_thread">Comments </a> <span class="fui-bubble-16"></span>
-          
-          </div>
-          
-          <div class="row-fluid">
-          
-          </div>
-          
-    </div>
-    <div class="span10 post-container">
-      <h1 class="link"><a href="/blog/2014/07/26/understand-assetslibrary-dot-framework/">Understand AssetsLibrary.framework</a></h1>
-      <p>The <code>AssetsLibrary.framework</code>, mainly, allows you to manipulate all objects inside the <strong>Photo.app</strong>. Specifically, you can obtain photos and videos from it, as well as add additional photo or video into it, create groups, search inside the library.</p>
-
-<p>It simply has five different classes,</p>
-
-<figure class='code'><figcaption><span></span></figcaption><div class="highlight"><table><tr><td class="gutter"><pre class="line-numbers"><span class='line-number'>1</span>
-<span class='line-number'>2</span>
-<span class='line-number'>3</span>
-<span class='line-number'>4</span>
-<span class='line-number'>5</span>
-</pre></td><td class='code'><pre><code class='objectivec'><span class='line'><span class="err">`</span><span class="n">ALAsset</span>
-</span><span class='line'><span class="n">ALAssetRepresentation</span>
-</span><span class='line'><span class="n">ALAssetsFilter</span>
-</span><span class='line'><span class="n">ALAssetsGroup</span>
-</span><span class='line'><span class="n">ALAssetsLibrary</span>
-</span></code></pre></td></tr></table></div></figure>
-
-
-<p>`each of which represent different object in the <strong>Photo.app</strong>, I’ll help you to understand these classes and the relations between them in the following article.</p>
-
-      
-      
-    </div>
-  </div>
-
-
-
-    </article>
-    
-    <hr>
-    
-  
-  
-    <article>
-      
-
-  <div class="row-fluid">
-    <div class="span2 post-meta">
-	  <h5 class="date-time">
-
-
-
-
-
-
-
-
-  
-
-
-<i class="icon-calendar-empty"></i> <time datetime="2014-07-24T17:52:58+07:00" pubdate data-updated="true">Jul 24<span>th</span>, 2014</time></h5>
-          <div class="row-fluid">
-          
-          <a href="http://zhuhuihuihui.github.io/blog/2014/07/24/link-a-xcode-project-to-github-repo/#disqus_thread">Comments </a> <span class="fui-bubble-16"></span>
-          
-          </div>
-          
-          <div class="row-fluid">
-          
-          <a href="/blog/categories/xcode/"><span class="badge">Xcode</span></a>
-          
-          <a href="/blog/categories/ios/"><span class="badge">iOS</span></a>
-          
-          </div>
-          
-    </div>
-    <div class="span10 post-container">
-      <h1 class="link"><a href="/blog/2014/07/24/link-a-xcode-project-to-github-repo/">Manage Xcode project using Github</a></h1>
-      <p>Use <a href="github.com">Github</a> to source control your Xcode project is really cool and rather convenient. Many of you may have tried to upload or link your current Xcode project to Github, but found it’s annoying because you always got some slight problems that stopped you from reaching there.</p>
-
-<p>Here, i’d like to tell you a really simple way to quickly upload  your current project, or a new project, to Github and start to source control it immediately.</p>
-
-<p>Few things that should be prepared before start:</p>
-
-<ul>
-<li>A Github account</li>
-<li>Github app for Mac, <a href="https://mac.github.com">download</a> the latest version.</li>
-<li>A Xcode project that you’d like to push onto Github</li>
-</ul>
-
-
-<p>Okay, now if you’re ready, let’s start.</p>
-
-<h2>Step 1, Create a new repository where you wanna push your project to.</h2>
-
-<p>Here i’ve create a new repo called <strong>MyXcodeProject</strong>
-<img src="https://dl.dropboxusercontent.com/s/wqlezx8mv34t2xn/Create%20Project%20on%20Github.png" alt="" /></p>
-
-<p>Once it has been successfully created, you shall see your new repo like this
-<img src="https://dl.dropboxusercontent.com/s/8id6wdkl5f877mf/successfully%20created%20repo.png" alt="" /></p>
-
-<h2>Step 2, Open <a href="https://mac.github.com">Github for Mac</a> Client, find and download the project that you just create.</h2>
-
-<p>Open the Client, select <code>File -&gt; New Repository</code>  or simply press <code>command + N</code>, find the project that we just created under  <strong>Clone</strong> tap.
-<img src="https://dl.dropboxusercontent.com/s/ww0rv8k7piqln6h/find%20the%20repo%20just%20create.png" alt="" /></p>
-
-<p>Press the <strong>Clone MyXcodeProject</strong> button, choose whatever directory that you want to put this project, <strong>/Desktop</strong> for example. Once it’s successfully cloned, you shall see something like this.
-<img src="https://dl.dropboxusercontent.com/s/jwwjw9fer9a1oh3/successfully%20downloaded%20the%20repo.png" alt="" /></p>
-
-<h2>Step 3, Move your own project into the <strong>MyXcodeProject</strong> folder that you just cloned.</h2>
-
-<p>At this stage, you should have an almost empty folder that you just cloned from the Github server.
-<img src="https://dl.dropboxusercontent.com/s/6ju9sv4nbiv1pya/empty%20cloned%20folder.png" alt="" /></p>
-
-<p>Also, you need to have your own project that you want to push onto github. It could be any projects, either a new project or a old project that you’ve been developed for years.</p>
-
-<p>I just created a new project called <strong>MyXcodeProjectDemo</strong>, and i want it managed by Github under source control.
-<img src="https://dl.dropboxusercontent.com/s/iw7mwucuz08sscb/your%20own%20project.png" alt="" /></p>
-
-<p>Now, move all files and folders under your <strong>MyXcodeProjectDemo</strong> project into the previous cloned folder, like this.
-<img src="https://dl.dropboxusercontent.com/s/p1mqwfeql1wph8w/Move%20into%20new%20folder.png" alt="" /></p>
-
-<h2>Step 4, In the Github for Mac client, commit all changes that you’ve just made.</h2>
-
-<p>Open up you Github client for Mac, click on the <strong>MyXcodeProject</strong> tab on the very left side. You could see quit a lot changes here, Woooooo.
-<img src="https://dl.dropboxusercontent.com/s/9rmgz6p344fwjjv/commit%20changes.png" alt="" /></p>
-
-<p>Press the Commit&amp;Sync button. Once it’s be been successfully committed and synced, open <a href="https://github.com">Github</a> page, find the corresponding  repository page, you should see the whole project should have been uploaded.
-Before you go to the next step, please <strong>copy the link of your repo</strong>, you can do this by clicking the place where my arrow pointing to in the image.</p>
-
-<p><img src="https://dl.dropboxusercontent.com/s/12oc8iyhwixuvhb/uploaded%20page.png" alt="" /></p>
-
-<h2>Step 5, Open Xcode, check out the project from your Github repo</h2>
-
-<p>Close Github client for Mac, delete all the files and folders you created before, including <strong>MyXcodeProject</strong> and <strong>MyXcodeProjectDemo</strong>. Yes, you don’t need them any more, it’s all being managed by Github already!</p>
-
-<p>Open the Xcode application, select <code>Check out an existing project</code>.
-In the next page, you’ll be able to select on a repo to check out, or in this case, you should <strong>paste</strong> the link of your repo into the textfield.</p>
-
-<p><img src="https://dl.dropboxusercontent.com/s/848mc6fu1r6lwmi/check%20out.png" alt="" /></p>
-
-<p>Select a proper location that you’d like to put your project for  long term.</p>
-
-<h2><strong>Once it’s finished, you’ll have the project ready for you to develop with source control by Github enabled. Try to make your first modification on the source code, then commit&amp;push it to Github &ndash; <em>in Xcode select <code>Source Control -&gt; commit</code> or press <code>shift + command + C</code>, and make sure you’ve checked the <code>push to remote</code> in the following window </em></strong>.</h2>
-
-<p><img src="https://dl.dropboxusercontent.com/s/nkrdq6aus7u2wnk/commit.png" alt="" /></p>
-
-      
-      
-    </div>
-  </div>
-
-
-
-    </article>
-    
-    <hr>
-    
-  
-  
-    <article>
-      
-
-  <div class="row-fluid">
-    <div class="span2 post-meta">
-	  <h5 class="date-time">
-
-
-
-
-
-
-
-
-  
-
-
-<i class="icon-calendar-empty"></i> <time datetime="2014-07-22T21:33:56+07:00" pubdate data-updated="true">Jul 22<span>nd</span>, 2014</time></h5>
-          <div class="row-fluid">
-          
-          <a href="http://zhuhuihuihui.github.io/blog/2014/07/22/ios7-auto-layout/#disqus_thread">Comments </a> <span class="fui-bubble-16"></span>
-          
-          </div>
-          
-          <div class="row-fluid">
-          
-          <a href="/blog/categories/ios/"><span class="badge">iOS</span></a>
-          
-          </div>
-          
-    </div>
-    <div class="span10 post-container">
-      <h1 class="link"><a href="/blog/2014/07/22/ios7-auto-layout/">iOS7 Auto Layout</a></h1>
-      <p>If you don’t supply any constraints at all, Xcode <strong>automatically</strong> assigns a set of default constraints, known as the automatic constraints. <em>It does this at compile time when your app is built, not at design time.</em></p>
-
-<p>Xcode only creates automatic constraints if you did not set any constraints of your own. As soon as you add a single constraint, you tell Xcode that you’re now taking responsibility for this view. Xcode will no longer make any automatic constraints and expects you to add any other constraints this view needs.</p>
-
-<p>When it comes to Auto Layout, <strong>orange is bad</strong>. Interface Builder drew two orange boxes: The <code>dashed box</code> displays the view’s frame according to Auto Layout. The <code>solid orange box</code> is the view’s frame according to how you placed it in the scene.</p>
-
-<p><img src="http://cdn2.raywenderlich.com/wp-content/uploads/2013/09/Constraints-button-top-right.png" title="dashed box &amp; solid orange box" alt="" /></p>
-
-      
-      
-    </div>
-  </div>
-
-
-
-    </article>
-    
-    <hr>
-    
-  
-  
-    <article>
-      
-
-  <div class="row-fluid">
-    <div class="span2 post-meta">
-	  <h5 class="date-time">
-
-
-
-
-
-
-
-
-  
-
-
-<i class="icon-calendar-empty"></i> <time datetime="2014-04-07T22:41:40+07:00" pubdate data-updated="true">Apr 7<span>th</span>, 2014</time></h5>
-          <div class="row-fluid">
-          
-          <a href="http://zhuhuihuihui.github.io/blog/2014/04/07/heading-to-the-united-states/#disqus_thread">Comments </a> <span class="fui-bubble-16"></span>
-          
-          </div>
-          
-          <div class="row-fluid">
-          
-          </div>
-          
-    </div>
-    <div class="span10 post-container">
-      <h1 class="link"><a href="/blog/2014/04/07/heading-to-the-united-states/">Heading to the United States</a></h1>
-      <p>It took my such damn long time to make this final decision. I should have being in the US if i could made the decision earlier. It&rsquo;s been really tough for me in the past 8 months. A lot things happened to me, well frankly speaking, actually that&rsquo;s just one thing. My girlfriend left me and went to US. My life got totally lost after we broke up. I couldn&rsquo;t focus on my work or whatever i should do really. I can&rsquo;t even find the meaning to stay in this country anymore. I don&rsquo;t know what to do, feeling like helpless, lost in the middle of this huge country. I lose initiative to do anything.</p>
-
-<p>I have waste a lot of time. I know i need to move on, i just can hardly find a way. I&rsquo;ve tried everything to get out from the deeply lose of last relationship, but always turns out to be failed. I just can not control my mind.</p>
-
-<p>..</p>
-
-      
-      
-    </div>
-  </div>
-
-
-
-    </article>
-    
-  
-  <div class="pagination">
-    
-    <a class="prev" href="/blog/page/2/">&larr; Older</a>
-    
-
-    
-  </div>
-</div>
-
-
-        </div>
-      </div>
-      <div class="row-fluid">
-        <footer class="footer-page" role="contentinfo">
-          <p>
-  Copyright &copy; 2015 - Your Name -
-  <span class="credit">Powered by <a href="http://octopress.org">Octopress</a></span> - Theme by <a href="http://alexgaribay.com">Alex Garibay</a>
-    ><p><a href="https://www.upyun.com/index.html" target="_blank"><img src="http://lisiyun.qiniudn.com/90x45.png"></a></p>
-</p>
-
-
-        </footer>
-      </div>
-  </div>
-  
-
-<script type="text/javascript">
-      var disqus_shortname = 'zhuhuihuihui';
-      
-        
-        var disqus_script = 'count.js';
-      
-    (function () {
-      var dsq = document.createElement('script'); dsq.type = 'text/javascript'; dsq.async = true;
-      dsq.src = 'http://' + disqus_shortname + '.disqus.com/' + disqus_script;
-      (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(dsq);
-    }());
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>© 2026 Scott Zhu (App Store developer name: 建慧 朱)</span>
+  <nav aria-label="Footer"><a href="/apps.html">All apps</a><a href="https://apps.apple.com/us/developer/id1037626265">App Store</a><a href="/blog/">Old blog, 2013–2015</a></nav>
+</div></footer>
+
+<script>
+(function(){
+  var M={a:".-",b:"-...",c:"-.-.",d:"-..",e:".",f:"..-.",g:"--.",h:"....",i:"..",j:".---",k:"-.-",l:".-..",m:"--",n:"-.",o:"---",p:".--.",q:"--.-",r:".-.",s:"...",t:"-",u:"..-",v:"...-",w:".--",x:"-..-",y:"-.--",z:"--..","0":"-----","1":".----","2":"..---","3":"...--","4":"....-","5":".....","6":"-....","7":"--...","8":"---..","9":"----."};
+  var inp=document.getElementById("mtext"),out=document.getElementById("mout"),sig=document.getElementById("msig"),btn=document.getElementById("mplay"),ctx=null,timers=[];
+  function words(){return inp.value.toLowerCase().split(/\s+/).map(function(w){return w.split("").filter(function(c){return M[c]})}).filter(function(w){return w.length})}
+  function render(){
+    sig.innerHTML="";var ws=words(),txt=[];
+    ws.forEach(function(w,wi){
+      if(wi){var br=document.createElement("span");br.className="word";sig.appendChild(br)}
+      w.forEach(function(c,ci){
+        if(ci){var g=document.createElement("span");g.className="gap";sig.appendChild(g)}
+        M[c].split("").forEach(function(s){var e=document.createElement("span");e.className=s==="."?"d":"h";sig.appendChild(e)});
+      });
+      txt.push(w.map(function(c){return c.toUpperCase()+" "+M[c].replace(/\./g,"·").replace(/-/g,"–")}).join("   "));
+    });
+    out.textContent=txt.join("   /   ");
+  }
+  function play(){
+    timers.forEach(clearTimeout);timers=[];
+    var els=[].slice.call(sig.querySelectorAll(".d,.h,.gap,.word"));if(!els.length)return;
+    ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();
+    var u=0.075,t0=ctx.currentTime+0.06,t=t0,o=ctx.createOscillator(),g=ctx.createGain();
+    o.frequency.value=650;g.gain.value=0;o.connect(g);g.connect(ctx.destination);
+    els.forEach(function(e){
+      if(e.className==="gap"){t+=2*u;return}if(e.className==="word"){t+=4*u;return}
+      var d=e.className==="d"?u:3*u;
+      g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(0.22,t+0.005);g.gain.setValueAtTime(0.22,t+d-0.005);g.gain.linearRampToValueAtTime(0,t+d);
+      var on=(t-ctx.currentTime)*1000,off=on+d*1000;
+      timers.push(setTimeout(function(){e.classList.add("on")},on),setTimeout(function(){e.classList.remove("on")},off));
+      t+=d+u;
+    });
+    o.start();o.stop(t+0.1);
+  }
+  inp.addEventListener("input",render);btn.addEventListener("click",play);
+  inp.addEventListener("keydown",function(e){if(e.key==="Enter")play()});render();
+})();
 </script>
-
-
-
-<div id="fb-root"></div>
-<script>(function(d, s, id) {
-  var js, fjs = d.getElementsByTagName(s)[0];
-  if (d.getElementById(id)) {return;}
-  js = d.createElement(s); js.id = id; js.async = true;
-  js.src = "//connect.facebook.net/en_US/all.js#appId=212934732101925&xfbml=1";
-  fjs.parentNode.insertBefore(js, fjs);
-}(document, 'script', 'facebook-jssdk'));</script>
-
-
-
-
-
-  <script type="text/javascript">
-    (function(){
-      var twitterWidgets = document.createElement('script');
-      twitterWidgets.type = 'text/javascript';
-      twitterWidgets.async = true;
-      twitterWidgets.src = 'http://platform.twitter.com/widgets.js';
-      document.getElementsByTagName('head')[0].appendChild(twitterWidgets);
-    })();
-  </script>
-
-
-
-
-
-</body>
-</html>
+</body></html>
