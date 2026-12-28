@@ -1,6 +1,6 @@
 # Scott Zhu Apps
 
-> Small, single-purpose iPhone apps made by Scott Zhu, an independent iOS developer. Every app is free to download or a one-time price: there are no subscriptions and no accounts, the apps run on the device and work offline, microphone audio is analysed live and never recorded, and no photos, audio or personal content are uploaded. Each app has a landing page, guides and, for some, a free in-browser tool on scottzhu.com, and is downloaded from the Apple App Store.
+> Small, single-purpose iPhone apps made by Scott Zhu (App Store developer name: 建慧 朱), an independent iOS developer. Every app is free to download or a one-time price: there are no subscriptions and no accounts, the apps run on the device and work offline, microphone audio is analysed live and never recorded, and no photos, audio or personal content are uploaded. Each app has a landing page, guides and, for some, a free in-browser tool on scottzhu.com, and is downloaded from the Apple App Store.
 
 - Developer on the App Store: https://apps.apple.com/us/developer/id1037626265
 - All apps: https://scottzhu.com/apps.html
