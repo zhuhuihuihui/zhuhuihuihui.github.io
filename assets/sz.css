@@ -27,7 +27,9 @@ body.sz[data-app=collodion]{--sz-accent:#d8b66e}body.sz[data-app=trueangle]{--sz
 body.sz[data-app=ditline]{--sz-accent:#73b8ff}body.sz[data-app=clockfall]{--sz-accent:#ffb833}body.sz[data-app=buzzerline]{--sz-accent:#ff9a4d}
 body.sz[data-app=parcall]{--sz-accent:#5ce066}}
 
-html{-webkit-text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;scrollbar-gutter:stable}
+/* hide the page body until sz.js has laid it out (head script adds sz-wait, with a 2 s fallback) */
+.sz-wait main{visibility:hidden}
 body.sz{margin:0;background:var(--sz-bg);color:var(--sz-ink);font:17px/1.65 var(--sz-font);-webkit-font-smoothing:antialiased}
 .sz *,.sz *::before,.sz *::after{box-sizing:border-box}
 .sz a{color:var(--sz-link);text-decoration:none}.sz a:hover{text-decoration:underline}
@@ -47,9 +49,9 @@ body.sz{margin:0;background:var(--sz-bg);color:var(--sz-ink);font:17px/1.65 var(
 .sz main{max-width:760px;margin:0 auto;padding:40px 24px 96px}
 .sz main > nav,.sz .sz-hero > nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 40px;padding:0}
 .sz main > nav a,.sz .sz-hero > nav a{display:inline-block;padding:7px 14px;border-radius:999px;background:var(--sz-card);border:1px solid var(--sz-line);color:var(--sz-ink2);font:500 14px/1.3 var(--sz-font);letter-spacing:0;text-transform:none}
-.sz main > nav a:first-child,.sz .sz-hero > nav a:first-child{color:var(--sz-ink);font-weight:700;border-color:color-mix(in srgb,var(--sz-accent) 45%,var(--sz-line))}
+.sz main > nav a:first-child,.sz .sz-hero > nav a:first-child{font-weight:700}
 .sz main > nav a:hover,.sz .sz-hero > nav a:hover{border-color:var(--sz-accent);color:var(--sz-ink);text-decoration:none}
-.sz main > nav a[aria-current],.sz main > nav a.on{background:var(--sz-ink);color:var(--sz-bg);border-color:var(--sz-ink)}
+.sz main > nav a[aria-current],.sz main > nav a.on,.sz .sz-hero > nav a[aria-current],.sz .sz-hero > nav a[aria-current]:hover{background:var(--sz-ink);color:var(--sz-bg);border-color:var(--sz-ink)}
 .sz .k{display:block;font:600 13px/1.4 var(--sz-font);letter-spacing:.08em;text-transform:uppercase;color:var(--sz-accent);margin:0 0 12px}
 .sz h1,.sz h2,.sz h3{font-family:var(--sz-display);color:var(--sz-ink);letter-spacing:-.02em}
 .sz h1{font-size:46px;line-height:1.08;font-weight:800;margin:0 0 20px}
@@ -104,13 +106,13 @@ body.sz{margin:0;background:var(--sz-bg);color:var(--sz-ink);font:17px/1.65 var(
 .sz-js main{max-width:none;padding:0}
 .sz-page{--w:1120px}
 .sz .sz-hero > nav,.sz-hero-in,.sz-body,.sz-page > footer,.sz-page > .cta{max-width:var(--w);margin-left:auto;margin-right:auto;padding-left:24px;padding-right:24px}
-.sz-js main .sz-hero > nav{margin:-28px auto 36px;padding-top:0;max-width:var(--w);padding-left:24px;padding-right:24px}
+.sz-js main .sz-hero > nav{margin:28px auto 36px;padding-top:0;max-width:var(--w);padding-left:24px;padding-right:24px}
 /* hero */
-.sz-hero{position:relative;overflow:hidden;padding:56px 0 72px;margin-top:0;background:
+.sz-hero{position:relative;overflow:hidden;padding:0 0 72px;margin-top:0;background:
   radial-gradient(90% 120% at 90% 0%,color-mix(in srgb,var(--sz-accent) 16%,transparent),transparent 70%),
   radial-gradient(50% 60% at 0% 100%,color-mix(in srgb,var(--sz-link2) 10%,transparent),transparent 70%);border-bottom:1px solid var(--sz-line)}
 .sz-hero-in{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-.sz-inner .sz-hero{padding:44px 0 48px}.sz-inner .sz-hero-in{grid-template-columns:1fr}.sz-inner .sz-hero-copy{max-width:780px}
+.sz-inner .sz-hero{padding-bottom:48px}.sz-inner .sz-hero-in{grid-template-columns:1fr}.sz-inner .sz-hero-copy{max-width:780px}
 .sz-appid{display:flex;align-items:center;gap:12px;margin-bottom:22px}
 .sz-appicon{width:56px;height:56px;border-radius:14px;box-shadow:var(--sz-shadow);border:1px solid var(--sz-line)}
 .sz-inner .sz-appicon{width:44px;height:44px;border-radius:11px}
@@ -190,10 +192,12 @@ body.sz{margin:0;background:var(--sz-bg);color:var(--sz-ink);font:17px/1.65 var(
 }
 @media (max-width:640px){
   .sz .sz-hero > nav,.sz-hero-in,.sz-body,.sz-page > footer{padding-left:18px;padding-right:18px}.sz-band{padding:32px 0 0}
-  .sz-hero{padding:32px 0 44px}.sz-feats{columns:1}.sz-feat{padding:22px}
+  .sz-hero{padding:0 0 44px}.sz-feats{columns:1}.sz-feat{padding:22px}
   .sz-band-in{flex-direction:column;align-items:flex-start;padding:30px 24px!important;border-radius:24px;margin:0 12px}
   .sz-sec{padding-top:40px}.sz-phone{width:min(260px,80%)}
 }
 .sz-plateframe{position:relative;width:min(360px,86%);padding:14px;border-radius:10px;background:linear-gradient(160deg,#3a2f22,#14100b);box-shadow:0 40px 80px -20px rgba(16,24,40,.5);transform:rotate(-2deg)}
 .sz .sz-plateframe .plate{display:block;width:100%;height:auto;border-radius:4px;margin:0;max-width:none}
-@media (max-width:640px){.sz-js main .sz-hero > nav{margin:-14px auto 24px}.sz .sz-lede{font-size:18px!important}.sz-hero-copy > p{font-size:16.5px}}
+@media (max-width:640px){.sz-js main .sz-hero > nav{margin:18px auto 24px}.sz .sz-lede{font-size:18px!important}.sz-hero-copy > p{font-size:16.5px}}
+/* one pill row per site; on phones it scrolls sideways instead of stacking */
+@media (max-width:640px){.sz .sz-hero > nav,.sz main > nav{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin-left:0;margin-right:0;padding-bottom:4px}.sz .sz-hero > nav::-webkit-scrollbar{display:none}.sz .sz-hero > nav a{flex:none}}

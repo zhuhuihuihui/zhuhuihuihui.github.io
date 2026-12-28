@@ -4,11 +4,23 @@
    page still reads fine with sz.css alone. */
 (function () {
   var b = document.body, main = document.querySelector('main');
+  setTimeout(function () { document.documentElement.classList.remove('sz-wait'); }, 0);
   if (!b || !main || b.classList.contains('sz-blog') || main.dataset.szDone) return;
   main.dataset.szDone = '1';
   var app = b.getAttribute('data-app') || '';
   var icon = app ? '/assets/icons/' + app + '.png' : '';
   var navEl = main.querySelector(':scope > nav');
+  // mark the pill for the page we are on (links are ./, page.html or extensionless page)
+  function norm(p) { return decodeURIComponent(p).replace(/index\.html$/, '').replace(/\.html$/, '').replace(/\/$/, '') || '/'; }
+  if (navEl) {
+    var here = norm(location.pathname), hit = null;
+    navEl.querySelectorAll('a[href]').forEach(function (a) {
+      a.removeAttribute('aria-current');
+      var u = new URL(a.getAttribute('href'), location.href);
+      if (u.origin === location.origin && norm(u.pathname) === here && !hit) hit = a;
+    });
+    if (hit) { hit.setAttribute('aria-current', 'page'); requestAnimationFrame(function () { if (navEl.scrollWidth > navEl.clientWidth) navEl.scrollLeft = hit.offsetLeft - 16; }); }
+  }
   var appName = navEl && navEl.querySelector('a') ? navEl.querySelector('a').textContent.trim() : '';
   var store = main.querySelector('a[href*="apps.apple.com"]');
   var storeHref = store ? store.getAttribute('href') : '';
@@ -178,4 +190,5 @@
   if (footer) shell.appendChild(footer);
   main.innerHTML = ''; main.appendChild(shell);
   b.classList.add('sz-js');
+  document.documentElement.classList.remove('sz-wait');
 })();
