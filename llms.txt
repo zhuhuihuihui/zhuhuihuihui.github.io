@@ -43,6 +43,9 @@ Real-time spectrum analyzer (FFT), 1/3-octave RTA and tone generator, 20 Hz to 2
 - [Landing page](https://scottzhu.com/sinescope-site/)
 - [App Store](https://apps.apple.com/app/id6835342928?ct=web-llms)
 - [How to Find Room Modes with a Frequency Sweep](https://scottzhu.com/sinescope-site/how-to-find-room-modes.html)
+- [Online Spectrum Analyzer: Free Mic FFT | Sinescope](https://scottzhu.com/sinescope-site/online-spectrum-analyzer.html)
+- [Online Tone Generator: Sine, Square & Saw Waves | Sinescope](https://scottzhu.com/sinescope-site/online-tone-generator.html)
+- [Pink Noise Generator: Free Pink & White Noise | Sinescope](https://scottzhu.com/sinescope-site/pink-noise-generator.html)
 - [How to Test Speakers with Pink Noise and an RTA](https://scottzhu.com/sinescope-site/pink-noise-speaker-test.html)
 
 ## Earshot: Decibel & Noise Meter
@@ -56,6 +59,7 @@ Decibel meter with A, C and Z weighting and a NIOSH or OSHA daily noise dose; re
 - [App Store](https://apps.apple.com/app/id6830517847?ct=web-llms)
 - [How Loud Is Too Loud? Decibel Chart and Safe Times](https://scottzhu.com/earshot-site/how-loud-is-too-loud-decibel-chart.html)
 - [How to Measure and Log Neighbor Noise in Decibels](https://scottzhu.com/earshot-site/how-to-measure-neighbor-noise.html)
+- [Online Decibel Meter: Free Approximate dB Meter | Earshot](https://scottzhu.com/earshot-site/online-decibel-meter.html)
 
 ## Luxmark: Light Meter
 
@@ -94,6 +98,8 @@ Protractor, inclinometer and bubble level reading angles to 0.1 degree, slope pe
 - Status: On the App Store
 - [Landing page](https://scottzhu.com/trueangle-site/)
 - [App Store](https://apps.apple.com/app/id6838468040?ct=web-llms)
+- [Online Protractor: Measure Angles On Screen, Free](https://scottzhu.com/trueangle-site/online-protractor.html)
+- [Roof Pitch Calculator: x/12, Degrees, Percent, Rafter](https://scottzhu.com/trueangle-site/roof-pitch-calculator.html)
 - [Roof Pitch Chart: Pitch per 12 to Degrees and Percent](https://scottzhu.com/trueangle-site/roof-pitch-chart.html)
 - [Slope Percent to Degrees: Conversion Table and Formula](https://scottzhu.com/trueangle-site/slope-percent-to-degrees.html)
 
@@ -108,6 +114,7 @@ Magnetometer metal detector for iron, steel and magnets (e.g. drywall screws in 
 - [App Store](https://apps.apple.com/app/id6841320707?ct=web-llms)
 - [Can Your iPhone Detect Gold? What Phone Metal Detectors Find](https://scottzhu.com/gaussmark-site/can-a-phone-detect-gold.html)
 - [How to Find a Stud With Your Phone (Magnetic Method)](https://scottzhu.com/gaussmark-site/how-to-find-a-stud-with-your-phone.html)
+- [Magnetic Field Converter: Gauss, Tesla, µT, mT](https://scottzhu.com/gaussmark-site/magnetic-field-unit-converter.html)
 
 ## Scrimp: Budget Meal Planner
 
@@ -119,6 +126,7 @@ Plans seven cheap dinners for a weekly food budget and writes the grocery list b
 - [Landing page](https://scottzhu.com/scrimp-site/)
 - [App Store](https://apps.apple.com/app/id6819533583?ct=web-llms)
 - [15 Cheap Dinner Ideas Under $1 a Plate (Costed Recipes)](https://scottzhu.com/scrimp-site/cheap-dinner-ideas.html)
+- [Meal Cost Calculator: Cost per Serving and per Week](https://scottzhu.com/scrimp-site/meal-cost-calculator.html)
 
 ## Buzzerline: Basketball Score
 
@@ -131,6 +139,7 @@ Basketball scoreboard with game clock, fouls, bonus, timeouts, possession and a 
 - [App Store](https://apps.apple.com/app/id6847015451?ct=web-llms)
 - [Basketball Shot Clock Rules: 24, 30 and 35 Seconds](https://scottzhu.com/buzzerline-site/basketball-shot-clock-rules.html)
 - [How to Keep Score at a Basketball Game](https://scottzhu.com/buzzerline-site/how-to-keep-score-basketball.html)
+- [Online Basketball Scoreboard with Shot Clock](https://scottzhu.com/buzzerline-site/online-basketball-scoreboard.html)
 
 ## Parcall: Shot Timer
 
@@ -143,6 +152,7 @@ Shot timer and par timer for dry fire and range practice: random start beep, spl
 - [App Store](https://apps.apple.com/app/id6851587361?ct=web-llms)
 - [The Bill Drill: How to Run It and Par Times](https://scottzhu.com/parcall-site/bill-drill.html)
 - [How to Use a Shot Timer: Start Beep, Par Time and Splits](https://scottzhu.com/parcall-site/how-to-use-a-shot-timer.html)
+- [Online Par Timer for Dry Fire: Random Start Beep](https://scottzhu.com/parcall-site/online-par-timer.html)
 
 ## Clockfall: Chess Clock
 

@@ -33,22 +33,22 @@ Metronome with a haptic (vibrating) beat on iPhone and Apple Watch, plus a chrom
 ### FAQ
 
 **Is Tacto free?**
-Yes. The metronome, haptics, Apple Watch app and chromatic tuner are free. The free version shows one banner ad. Tacto Pro is a one-time purchase that adds the speed trainer, setlist, practice log and four more sounds, and removes the ad.
+Yes, Tacto is free: the metronome, haptics, Apple Watch app and chromatic tuner cost nothing. The free version shows one banner ad. Tacto Pro is a one-time $4.99 purchase that adds the speed trainer, setlist, practice log and four more sounds, and removes the ad.
 
 **Can the metronome vibrate instead of click?**
-Yes. Tacto plays a haptic tap on every beat, stronger on the accent, timed to the sound. In pocket mode the screen turns off and the taps keep going, so you can feel the beat silently.
+Yes, Tacto's metronome can vibrate instead of click: it plays a haptic tap on every beat, stronger on the accent, timed to the sound. In pocket mode the screen turns off and the taps keep going, so you can feel the beat silently.
 
 **Does Tacto work on Apple Watch?**
 Yes. The watch taps every beat on your wrist, with a double tap on beat 1, and keeps tapping with your wrist down for up to an hour. Set the tempo with the Digital Crown. The watch app is free and does not need the iPhone while it plays.
 
 **Does it keep playing when my iPhone is locked?**
-Yes. The metronome keeps playing when the phone locks and can play alongside music from other apps.
+Yes, the Tacto metronome keeps playing when the iPhone is locked and can play alongside music from other apps.
 
 **Which instruments can the tuner tune?**
-Any instrument in chromatic mode, plus string modes for guitar (standard, drop D, half step down, open G, open D and DADGAD), 4- and 5-string bass and ukulele. A4 can be set from 415 to 466 Hz.
+Tacto's tuner tunes any instrument in chromatic mode, plus string modes for guitar (standard, drop D, half step down, open G, open D and DADGAD), 4- and 5-string bass and ukulele. A4 can be set from 415 to 466 Hz.
 
 **Does Tacto record audio?**
-No. The microphone is used only while the tuner is open, and audio never leaves your iPhone. No account is needed.
+No, Tacto does not record audio. The microphone is used only while the tuner is open, and audio never leaves your iPhone. No account is needed.
 
 ## Cadenza: Ear Training
 
@@ -79,19 +79,19 @@ Ear training for intervals, chords and scales, with sing-back and a live pitch m
 Ear training is practice at naming what you hear: the distance between two notes (an interval), the quality of a chord, or the type of a scale. It is the aural skills part of music theory, and it helps with playing by ear, transcribing, sight singing and singing in tune.
 
 **Is Cadenza free?**
-Yes. The first two levels of intervals, singing, chords and scales are free with no time limit, along with the daily mix and progress stats. The free version shows one banner ad. Cadenza Pro is a one-time purchase that opens all 9 advanced levels and removes the ad.
+Yes, Cadenza is free to use: the first two levels of intervals, singing, chords and scales are free with no time limit, along with the daily mix and progress stats. The free version shows one banner ad. Cadenza Pro is a one-time $4.99 purchase that opens all 9 advanced levels and removes the ad.
 
 **Can Cadenza help with sight singing?**
-Yes. In the singing exercise Cadenza plays a note and asks you to sing an interval above or below it. A live pitch meter shows if you are sharp or flat, and you hold the note to score. Any octave counts, so it works for every voice.
+Yes, Cadenza helps with sight singing. In its singing exercise Cadenza plays a note and asks you to sing an interval above or below it. A live pitch meter shows if you are sharp or flat, and you hold the note to score. Any octave counts, so it works for every voice.
 
 **Can ear training give me perfect pitch?**
-Cadenza trains relative pitch: hearing notes in relation to each other, which is the skill most musicians use. It does not promise perfect (absolute) pitch.
+Ear training with Cadenza builds relative pitch: hearing notes in relation to each other, which is the skill most musicians use. It does not promise perfect (absolute) pitch.
 
 **How long should I practise each day?**
-The daily mix is 10 questions from your open levels, weighted to what you miss, which takes a few minutes. Practising a little every day works better than long, rare sessions.
+Cadenza's daily mix is 10 questions from your open levels, weighted to what you miss, which takes a few minutes. Practising a little every day works better than long, rare sessions.
 
 **Does Cadenza record my voice?**
-No. The microphone is used only while you sing, and your voice is analysed on your iPhone and never recorded or sent. No account is needed.
+No, Cadenza does not record your voice. The microphone is used only while you sing, and your voice is analysed on your iPhone and never recorded or sent. No account is needed.
 
 ## Sinescope: Spectrum Analyzer
 
@@ -103,6 +103,9 @@ Real-time spectrum analyzer (FFT), 1/3-octave RTA and tone generator, 20 Hz to 2
 - [Landing page](https://scottzhu.com/sinescope-site/)
 - [App Store](https://apps.apple.com/app/id6835342928?ct=web-llms)
 - [How to Find Room Modes with a Frequency Sweep](https://scottzhu.com/sinescope-site/how-to-find-room-modes.html)
+- [Online Spectrum Analyzer: Free Mic FFT | Sinescope](https://scottzhu.com/sinescope-site/online-spectrum-analyzer.html)
+- [Online Tone Generator: Sine, Square & Saw Waves | Sinescope](https://scottzhu.com/sinescope-site/online-tone-generator.html)
+- [Pink Noise Generator: Free Pink & White Noise | Sinescope](https://scottzhu.com/sinescope-site/pink-noise-generator.html)
 - [How to Test Speakers with Pink Noise and an RTA](https://scottzhu.com/sinescope-site/pink-noise-speaker-test.html)
 
 ### Key facts
@@ -118,22 +121,22 @@ Real-time spectrum analyzer (FFT), 1/3-octave RTA and tone generator, 20 Hz to 2
 ### FAQ
 
 **Is Sinescope free?**
-Yes. The live spectrum analyzer, peak frequency with note name, and the sine, square, triangle and sawtooth tone generator are free. The free version shows one banner ad. Sinescope Pro is a one-time purchase that adds sweeps, pink and white noise, the 1/3-octave RTA, the spectrogram and export, and removes the ad. Each Pro tool can be tried 3 times for free.
+Yes, Sinescope is free to use: the live spectrum analyzer, peak frequency with note name, and the sine, square, triangle and sawtooth tone generator are free. The free version shows one banner ad. Sinescope Pro is a one-time $4.99 purchase that adds sweeps, pink and white noise, the 1/3-octave RTA, the spectrogram and export, and removes the ad. Each Pro tool can be tried 3 times for free.
 
 **What frequency range does it cover?**
-The analyzer shows 20 Hz to 20 kHz, and the tone generator and sweeps cover 20 Hz to 20 kHz. How much of that range you can measure or hear depends on your iPhone's microphone and speaker, and your ears.
+Sinescope's analyzer shows 20 Hz to 20 kHz, and the tone generator and sweeps cover 20 Hz to 20 kHz. How much of that range you can measure or hear depends on your iPhone's microphone and speaker, and your ears.
 
 **Can I use it as a speaker test or to tune a room EQ?**
-Yes. Play pink noise or a sweep through your speakers and watch the 1/3-octave RTA or the spectrum to find peaks and dips. An iPhone microphone is not a calibrated measurement microphone, so treat readings as relative: compare before and after a change.
+Yes, Sinescope works as a speaker test and room EQ aid. Play pink noise or a sweep through your speakers and watch the 1/3-octave RTA or the spectrum to find peaks and dips. An iPhone microphone is not a calibrated measurement microphone, so treat readings as relative: compare before and after a change.
 
 **Can I export the data?**
-With Pro you can export the spectrum, RTA or spectrogram as CSV, for REW or Excel, and as a picture.
+Yes, with Sinescope Pro you can export the spectrum, RTA or spectrogram as CSV, for REW or Excel, and as a picture.
 
 **Does it show the musical note?**
-Yes. Sinescope shows the strongest frequency, the nearest note, and how many cents it is off.
+Yes, Sinescope shows the musical note: the strongest frequency, the nearest note name and how many cents it is off.
 
 **Does Sinescope record audio?**
-No. The microphone is used only while the analyzer runs. Sound is analysed on the device and never recorded or sent. No account is needed.
+No, Sinescope does not record audio. The microphone is used only while the analyzer runs. Sound is analysed on the device and never recorded or sent. No account is needed.
 
 ## Earshot: Decibel & Noise Meter
 
@@ -146,6 +149,7 @@ Decibel meter with A, C and Z weighting and a NIOSH or OSHA daily noise dose; re
 - [App Store](https://apps.apple.com/app/id6830517847?ct=web-llms)
 - [How Loud Is Too Loud? Decibel Chart and Safe Times](https://scottzhu.com/earshot-site/how-loud-is-too-loud-decibel-chart.html)
 - [How to Measure and Log Neighbor Noise in Decibels](https://scottzhu.com/earshot-site/how-to-measure-neighbor-noise.html)
+- [Online Decibel Meter: Free Approximate dB Meter | Earshot](https://scottzhu.com/earshot-site/online-decibel-meter.html)
 
 ### Key facts
 
@@ -160,19 +164,19 @@ Decibel meter with A, C and Z weighting and a NIOSH or OSHA daily noise dose; re
 ### FAQ
 
 **How accurate is a decibel meter app on iPhone?**
-iPhone microphones are not certified sound level meters, so treat readings as a guide, not a legal measurement. Earshot lets you calibrate in 0.5 dB steps to match a reference meter.
+A decibel meter app on iPhone, Earshot included, gives approximate readings: iPhone microphones are not certified sound level meters, so treat readings as a guide, not a legal measurement. Earshot lets you calibrate in 0.5 dB steps to match a reference meter.
 
 **What do dBA, dBC and dBZ mean?**
-They are frequency weightings. A weighting follows how the ear hears and is used for hearing risk; C weighting counts more low-frequency sound such as bass; Z is unweighted. Earshot offers all three.
+dBA, dBC and dBZ are sound levels measured with A, C and Z frequency weighting. A weighting follows how the ear hears and is used for hearing risk; C weighting counts more low-frequency sound such as bass; Z is unweighted. Earshot offers all three.
 
 **What is a noise dose?**
-The share of a safe daily amount of noise you have had so far. Earshot uses the NIOSH limit (85 dBA for 8 hours, 3 dB exchange rate) or the OSHA limit (90 dBA for 8 hours, 5 dB exchange rate).
+A noise dose is the share of a safe daily amount of noise you have had so far. Earshot uses the NIOSH limit (85 dBA for 8 hours, 3 dB exchange rate) or the OSHA limit (90 dBA for 8 hours, 5 dB exchange rate).
 
 **Does Earshot record audio?**
-No. Audio is measured live and is never recorded, stored or sent anywhere. There is no account.
+No, Earshot does not record audio. Audio is measured live and is never recorded, stored or sent anywhere. There is no account.
 
 **Is Earshot free?**
-Yes. The meter, weightings, reference chart, daily dose and calibration are free with one banner ad. Earshot Pro is a one-time purchase that adds full session history, a weekly dose chart, CSV export and a Home Screen and Lock Screen widget, and removes the ad.
+Yes, Earshot is free to use: the meter, weightings, reference chart, daily dose and calibration are free with one banner ad. Earshot Pro is a one-time $4.99 purchase that adds full session history, a weekly dose chart, CSV export and a Home Screen and Lock Screen widget, and removes the ad.
 
 ## Luxmark: Light Meter
 
@@ -202,22 +206,22 @@ Reflected and spot light meter for film and manual cameras, with reciprocity fai
 ### FAQ
 
 **Is Luxmark a reflected or an incident light meter?**
-Reflected. It reads the light coming back from the scene through the iPhone camera, like the meter in a film camera. It does not have an incident dome.
+Luxmark is a reflected light meter. It reads the light coming back from the scene through the iPhone camera, like the meter in a film camera. It does not have an incident dome.
 
 **How accurate is an iPhone light meter app?**
-iPhone cameras differ by up to about half a stop from model to model, so check Luxmark once against the sunny 16 rule or a meter you trust, then set the calibration from −3 to +3 EV in thirds. Luxmark can also suggest the calibration from a sunlit scene.
+For an iPhone light meter app like Luxmark, accuracy depends on calibration: iPhone cameras differ by up to about half a stop from model to model, so check Luxmark once against the sunny 16 rule or a meter you trust, then set the calibration from −3 to +3 EV in thirds. Luxmark can also suggest the calibration from a sunlit scene.
 
 **Does Luxmark correct for reciprocity failure?**
-Yes, with Luxmark Pro. Pick an Ilford, Kodak or Fujifilm film stock and long exposures over the film's threshold are corrected using the manufacturer's published data.
+Yes, Luxmark corrects for reciprocity failure with Luxmark Pro. Pick an Ilford, Kodak or Fujifilm film stock and long exposures over the film's threshold are corrected using the manufacturer's published data.
 
 **Can I use it with ND filters for long exposures?**
-Yes, with Luxmark Pro. Dial in 1 to 20 stops of ND and Luxmark shows the long exposure as a bulb time, such as 2′ 08″.
+Yes, Luxmark Pro handles ND filters for long exposures. Dial in 1 to 20 stops of ND and Luxmark shows the long exposure as a bulb time, such as 2′ 08″.
 
 **Is there a subscription?**
-No. Luxmark is a free download with one small banner ad. Luxmark Pro is a one-time purchase that removes the ad and unlocks spot metering, film stocks, ND filters and the exposure log. Each Pro tool can be tried 3 times for free.
+No, Luxmark has no subscription. It is a free download with one small banner ad. Luxmark Pro is a one-time $3.99 purchase that removes the ad and unlocks spot metering, film stocks, ND filters and the exposure log. Each Pro tool can be tried 3 times for free.
 
 **Does Luxmark take or upload photos?**
-No. The camera is used only to read the light. No photo is taken, saved or sent, and there is no account.
+No, Luxmark does not take or upload photos. The camera is used only to read the light. No photo is taken, saved or sent, and there is no account.
 
 ## Collodion: Tintype Camera
 
@@ -245,22 +249,22 @@ Wet-plate (tintype) camera with a blue-sensitive response like an 1850s collodio
 ### FAQ
 
 **Is Collodion a filter or a camera?**
-Both. The plate look is live in the viewfinder, so you compose and shoot as a plate. You can also import any photo from your library and develop it as a plate.
+Collodion is both a camera and a filter. The plate look is live in the viewfinder, so you compose and shoot as a plate. You can also import any photo from your library and develop it as a plate.
 
 **Why do lips and red things look dark?**
-Real collodion plates were sensitive to blue and ultraviolet light and nearly blind to red. Collodion reproduces that spectral response, so red lips go dark, skin turns pale and blue skies burn to white.
+Lips and reds look dark in Collodion because real collodion plates were sensitive to blue and ultraviolet light and nearly blind to red. Collodion reproduces that spectral response, so red lips go dark, skin turns pale and blue skies burn to white.
 
 **What plates are included?**
-Three: Tintype, warm silver on black iron; Silver, a cool, sharp studio plate; and Ambrotype, collodion on dark glass, milky and soft.
+Collodion includes three plates: Tintype, warm silver on black iron; Silver, a cool, sharp studio plate; and Ambrotype, collodion on dark glass, milky and soft.
 
 **How much does Collodion cost?**
-$2.99 once, in the US. There is no subscription, no in-app purchase, no account and no ads.
+Collodion costs $2.99 once, in the US. There is no subscription, no in-app purchase, no account and no ads.
 
 **Do my photos leave my iPhone?**
-No. Plates are developed on the iPhone and saved to Photos at full resolution. Optional usage stats (Firebase Analytics) can be turned off in Settings.
+No, Collodion photos do not leave your iPhone. Plates are developed on the iPhone and saved to Photos at full resolution. Optional usage stats (Firebase Analytics) can be turned off in Settings.
 
 **Is there a watermark?**
-Only a small optional COLLODION mark, which you can turn off for free in Settings.
+Collodion adds only a small optional COLLODION mark, which you can turn off for free in Settings.
 
 ## Trueangle: Protractor & Level
 
@@ -271,6 +275,8 @@ Protractor, inclinometer and bubble level reading angles to 0.1 degree, slope pe
 - Status: On the App Store
 - [Landing page](https://scottzhu.com/trueangle-site/)
 - [App Store](https://apps.apple.com/app/id6838468040?ct=web-llms)
+- [Online Protractor: Measure Angles On Screen, Free](https://scottzhu.com/trueangle-site/online-protractor.html)
+- [Roof Pitch Calculator: x/12, Degrees, Percent, Rafter](https://scottzhu.com/trueangle-site/roof-pitch-calculator.html)
 - [Roof Pitch Chart: Pitch per 12 to Degrees and Percent](https://scottzhu.com/trueangle-site/roof-pitch-chart.html)
 - [Slope Percent to Degrees: Conversion Table and Formula](https://scottzhu.com/trueangle-site/slope-percent-to-degrees.html)
 
@@ -290,16 +296,16 @@ Protractor, inclinometer and bubble level reading angles to 0.1 degree, slope pe
 Trueangle shows angles to a tenth of a degree. Accuracy depends on your iPhone's motion sensor and on calibration; calibrate with the two-step end-for-end check on a flat surface for the best result.
 
 **Can Trueangle measure roof pitch?**
-Yes. Stand the iPhone on the rafter or roof edge and Trueangle shows the pitch in inches of rise per 12 of run alongside the angle and slope. With Pro, the camera protractor measures a roof line from a photo or from the ground.
+Yes, Trueangle measures roof pitch. Stand the iPhone on the rafter or roof edge and Trueangle shows the pitch in inches of rise per 12 of run alongside the angle and slope. With Pro, the camera protractor measures a roof line from a photo or from the ground.
 
 **Does it work as a bubble level?**
-Yes. Lay the iPhone flat and it switches to a two-axis bubble level with X and Y tilt.
+Yes, Trueangle works as a bubble level. Lay the iPhone flat and it switches to a two-axis bubble level with X and Y tilt.
 
 **Is Trueangle free?**
-The protractor, inclinometer, bubble level, Hold, Zero and calibration are free with no ads or time limits. Trueangle Pro adds the camera protractor and saved angles as a one-time purchase.
+Yes, Trueangle is free: the protractor, inclinometer, bubble level, Hold, Zero and calibration are free with no ads or time limits. Trueangle Pro adds the camera protractor and saved angles as a one-time $3.99 purchase.
 
 **Does the camera protractor record or upload photos?**
-No. The camera only shows the picture you measure; nothing is recorded or sent.
+No, Trueangle's camera protractor does not record or upload photos. The camera only shows the picture you measure; nothing is recorded or sent.
 
 ## Gaussmark: Metal Detector
 
@@ -312,6 +318,7 @@ Magnetometer metal detector for iron, steel and magnets (e.g. drywall screws in 
 - [App Store](https://apps.apple.com/app/id6841320707?ct=web-llms)
 - [Can Your iPhone Detect Gold? What Phone Metal Detectors Find](https://scottzhu.com/gaussmark-site/can-a-phone-detect-gold.html)
 - [How to Find a Stud With Your Phone (Magnetic Method)](https://scottzhu.com/gaussmark-site/how-to-find-a-stud-with-your-phone.html)
+- [Magnetic Field Converter: Gauss, Tesla, µT, mT](https://scottzhu.com/gaussmark-site/magnetic-field-unit-converter.html)
 
 ### Key facts
 
@@ -326,22 +333,22 @@ Magnetometer metal detector for iron, steel and magnets (e.g. drywall screws in 
 ### FAQ
 
 **Can Gaussmark detect gold or silver?**
-No. Gold, silver, copper and aluminium are not magnetic, so no iPhone app can detect them. Gaussmark finds iron, steel and magnets.
+No, Gaussmark cannot detect gold or silver. Gold, silver, copper and aluminium are not magnetic, so no iPhone app can detect them. Gaussmark finds iron, steel and magnets.
 
 **Can I use Gaussmark as a stud finder?**
-Yes, as a magnetic stud finder: it finds the steel screws and nails that hold drywall to the studs, not the wood itself.
+Yes, Gaussmark works as a magnetic stud finder: it finds the steel screws and nails that hold drywall to the studs, not the wood itself.
 
 **How far away can it detect metal?**
-A few centimetres from the top of the iPhone, depending on the size of the object. A small screw needs High sensitivity and a slow sweep. No phone can measure how deep metal is.
+Gaussmark detects metal a few centimetres from the top of the iPhone, depending on the size of the object. A small screw needs High sensitivity and a slow sweep. No phone can measure how deep metal is.
 
 **What does µT mean?**
-Microtesla, a unit of magnetic field strength. Earth's field is about 25 to 65 µT depending on where you are. Gaussmark shows how far the field moves from the zero you set.
+µT means microtesla, a unit of magnetic field strength. Earth's field is about 25 to 65 µT depending on where you are. Gaussmark shows how far the field moves from the zero you set.
 
 **Why does it say to move my phone in a figure 8?**
-The compass sensor needs calibration from time to time. Moving the iPhone slowly in a figure 8 lets iOS recalibrate it, and Gaussmark shows the hint when accuracy is low.
+Gaussmark asks for a figure 8 because the iPhone's compass sensor needs calibration from time to time. Moving the iPhone slowly in a figure 8 lets iOS recalibrate it, and Gaussmark shows the hint when accuracy is low.
 
 **Is Gaussmark free?**
-The detector, sensitivity levels, ring and vibration are free with no ads or timers. Gaussmark Pro adds detector sound and the field graph with CSV export as a one-time purchase.
+Yes, Gaussmark is free: the detector, sensitivity levels, ring and vibration are free with no ads or timers. Gaussmark Pro adds detector sound and the field graph with CSV export as a one-time $3.99 purchase.
 
 ## Scrimp: Budget Meal Planner
 
@@ -353,6 +360,7 @@ Plans seven cheap dinners for a weekly food budget and writes the grocery list b
 - [Landing page](https://scottzhu.com/scrimp-site/)
 - [App Store](https://apps.apple.com/app/id6819533583?ct=web-llms)
 - [15 Cheap Dinner Ideas Under $1 a Plate (Costed Recipes)](https://scottzhu.com/scrimp-site/cheap-dinner-ideas.html)
+- [Meal Cost Calculator: Cost per Serving and per Week](https://scottzhu.com/scrimp-site/meal-cost-calculator.html)
 
 ### Key facts
 
@@ -367,19 +375,19 @@ Plans seven cheap dinners for a weekly food budget and writes the grocery list b
 ### FAQ
 
 **Is Scrimp free?**
-Scrimp is free to download and includes three free weekly plans. Scrimp Unlimited is a one-time purchase for unlimited weeks, pantry mode and swaps, and it removes the banner ad. There is no subscription.
+Scrimp is free to download and includes three free weekly plans. Scrimp Unlimited is a one-time $4.99 purchase for unlimited weeks, pantry mode and swaps, and it removes the banner ad. There is no subscription.
 
 **How does Scrimp know what groceries cost?**
-Every ingredient has a US national-average price for a standard package size, updated with each release. Your store will differ, so treat the total as a close estimate.
+In Scrimp, every ingredient has a US national-average price for a standard package size, updated with each release. Your store will differ, so treat the total as a close estimate.
 
 **Can I plan meals around food I already have?**
-Yes. Pantry mode lets you add what you own, and the planner favors recipes that use it, which lowers the grocery total.
+Yes, Scrimp plans around food you already have. Its pantry mode lets you add what you own, and the planner favors recipes that use it, which lowers the grocery total.
 
 **Does Scrimp need an account or send my data anywhere?**
-No account is needed and your plans, preferences and pantry stay on your iPhone. The free version shows one banner ad from Google AdMob, and optional usage stats can be turned off in Settings.
+No, Scrimp needs no account, and your plans, preferences and pantry stay on your iPhone. The free version shows one banner ad from Google AdMob, and optional usage stats can be turned off in Settings.
 
 **Do I need Apple Intelligence?**
-No. With Apple Intelligence you can describe your week in plain words; without it, you set the same preferences with toggles.
+No, Scrimp does not need Apple Intelligence. With it you can describe your week in plain words; without it, you set the same preferences with toggles.
 
 **Does Scrimp plan breakfast and lunch?**
 Scrimp plans seven dinners a week. It suggests lunch ideas from the leftovers but does not plan breakfast.
@@ -395,6 +403,7 @@ Basketball scoreboard with game clock, fouls, bonus, timeouts, possession and a 
 - [App Store](https://apps.apple.com/app/id6847015451?ct=web-llms)
 - [Basketball Shot Clock Rules: 24, 30 and 35 Seconds](https://scottzhu.com/buzzerline-site/basketball-shot-clock-rules.html)
 - [How to Keep Score at a Basketball Game](https://scottzhu.com/buzzerline-site/how-to-keep-score-basketball.html)
+- [Online Basketball Scoreboard with Shot Clock](https://scottzhu.com/buzzerline-site/online-basketball-scoreboard.html)
 
 ### Key facts
 
@@ -409,22 +418,22 @@ Basketball scoreboard with game clock, fouls, bonus, timeouts, possession and a 
 ### FAQ
 
 **Is Buzzerline free?**
-Yes. The scoreboard, game clock, horn, fouls, bonus, timeouts and possession arrow are free, with no ads. Buzzerline Pro is a one-time purchase that adds the shot clock, the TV board and game log export. Each Pro tool can be tried 3 times for free.
+Yes, Buzzerline is free: the scoreboard, game clock, horn, fouls, bonus, timeouts and possession arrow are free, with no ads. Buzzerline Pro is a one-time $2.99 purchase that adds the shot clock, the TV board and game log export. Each Pro tool can be tried 3 times for free.
 
 **Does the horn work with the silent switch on?**
-Yes. The horn at zero and the manual horn play even when the iPhone's silent switch is on.
+Yes, Buzzerline's horn works with the silent switch on. The horn at zero and the manual horn play even when the iPhone's silent switch is on.
 
 **Can I show the scoreboard on a TV?**
-Yes, with Pro. The big-screen board shows a full-screen scoreboard on a TV or monitor over AirPlay or a cable, while the phone stays the controller.
+Yes, Buzzerline Pro shows the scoreboard on a TV. The big-screen board shows a full-screen scoreboard on a TV or monitor over AirPlay or a cable, while the phone stays the controller.
 
 **What game format does it use?**
-Four 10-minute quarters, 5-minute overtimes, 5 timeouts per team per game, and the bonus after 5 team fouls in a period. Quarter length can't be changed yet.
+Buzzerline uses four 10-minute quarters, 5-minute overtimes, 5 timeouts per team per game, and the bonus after 5 team fouls in a period. Quarter length can't be changed yet.
 
 **What happens if I close the app mid-game?**
-The game is saved. The clock is computed from when it started, so a running clock is still correct when you come back.
+If you close Buzzerline mid-game, the game is saved. The clock is computed from when it started, so a running clock is still correct when you come back.
 
 **Do I need an account?**
-No. There is no account and no subscription, and your games stay on your iPhone.
+No, Buzzerline needs no account and has no subscription, and your games stay on your iPhone.
 
 ## Parcall: Shot Timer
 
@@ -437,6 +446,7 @@ Shot timer and par timer for dry fire and range practice: random start beep, spl
 - [App Store](https://apps.apple.com/app/id6851587361?ct=web-llms)
 - [The Bill Drill: How to Run It and Par Times](https://scottzhu.com/parcall-site/bill-drill.html)
 - [How to Use a Shot Timer: Start Beep, Par Time and Splits](https://scottzhu.com/parcall-site/how-to-use-a-shot-timer.html)
+- [Online Par Timer for Dry Fire: Random Start Beep](https://scottzhu.com/parcall-site/online-par-timer.html)
 
 ### Key facts
 
@@ -451,22 +461,22 @@ Shot timer and par timer for dry fire and range practice: random start beep, spl
 ### FAQ
 
 **Is Parcall free?**
-Yes. The timer, start delay, par beep, splits, sensitivity meter and your last 10 strings are free, with no ads. Parcall Pro is a one-time purchase that adds full history, drills and CSV export. Drills and export can each be tried 3 times for free.
+Yes, Parcall is free: the timer, start delay, par beep, splits, sensitivity meter and your last 10 strings are free, with no ads. Parcall Pro is a one-time $2.99 purchase that adds full history, drills and CSV export. Drills and export can each be tried 3 times for free.
 
 **Does Parcall work for dry fire?**
-Yes. Use the par beep as your time limit and raise the sensitivity so the click of a dry-fire trigger press can register, then check it with Test. Many people dry fire to the par beep alone.
+Yes, Parcall works for dry fire. Use the par beep as your time limit and raise the sensitivity so the click of a dry-fire trigger press can register, then check it with Test. Many people dry fire to the par beep alone.
 
 **Will it pick up shots from the next bay?**
-It can. Lower the sensitivity on a busy range so quieter shots from other bays stay under the line, and swipe away any false hit that still gets through. The splits close up when you do.
+Parcall can pick up shots from the next bay. Lower the sensitivity on a busy range so quieter shots from other bays stay under the line, and swipe away any false hit that still gets through. The splits close up when you do.
 
 **How accurate is it on a live range?**
 Parcall counts sharp sounds that cross the level you set. Loud ranges, echoes and other shooters all affect what it hears, so tap Test, fire a few shots and set the sensitivity before you rely on a string.
 
 **Can I hear the beep with ear protection?**
-The beep plays through AirPods or a Bluetooth speaker when one is connected, as well as from the phone.
+Parcall's beep plays through AirPods or a Bluetooth speaker when one is connected, as well as from the phone.
 
 **Is my audio recorded?**
-No. Sound is analysed on your iPhone as it comes in and is never recorded or sent anywhere.
+No, Parcall does not record audio. Sound is analysed on your iPhone as it comes in and is never recorded or sent anywhere.
 
 ## Clockfall: Chess Clock
 
@@ -494,22 +504,22 @@ Chess clock with 15 time controls, Fischer increment, Bronstein and simple delay
 ### FAQ
 
 **Is Clockfall free?**
-Yes. All 15 built-in time controls, Fischer increment, pause, reset, the flag, sounds and move counts are free, with no ads. Clockfall Pro is a one-time purchase that adds custom time controls, the board game timer and game history. Each Pro tool can be tried 3 times for free.
+Yes, Clockfall is free: all 15 built-in time controls, Fischer increment, pause, reset, the flag, sounds and move counts are free, with no ads. Clockfall Pro is a one-time $2.99 purchase that adds custom time controls, the board game timer and game history. Each Pro tool can be tried 3 times for free.
 
 **Does it support increment and delay?**
-Fischer increment is free on the built-in controls. Pro adds custom controls with Fischer increment, Bronstein delay or simple (US) delay, and an optional second time control at a move number.
+Clockfall supports increment and delay. Fischer increment is free on the built-in controls. Pro adds custom controls with Fischer increment, Bronstein delay or simple (US) delay, and an optional second time control at a move number.
 
 **Does it have the FIDE classical time control?**
-Yes: 90 minutes with a 30-second increment, plus 30 more minutes after move 40, is one of the built-in controls.
+Yes, Clockfall has the FIDE classical time control: 90 minutes with a 30-second increment, plus 30 more minutes after move 40, is one of the built-in controls.
 
 **Can I use it for board games?**
-Yes, with Pro. The board game timer gives 3 to 8 players their own clock, taking turns round the table. A player who runs out goes into overtime instead of ending the game.
+Yes, Clockfall Pro works for board games. Its board game timer gives 3 to 8 players their own clock, taking turns round the table. A player who runs out goes into overtime instead of ending the game.
 
 **What stops a double tap skipping my turn?**
-A second tap that lands right after a press is ignored, so a heavy hand or a bounce can't start your own clock again.
+In Clockfall, a second tap that lands right after a press is ignored, so a heavy hand or a bounce can't start your own clock again.
 
 **Does the screen stay on?**
-Yes. The screen stays on during a game, and the clock works sideways too.
+Yes, Clockfall keeps the screen on during a game, and the clock works sideways too.
 
 ## Ditline: Morse Code
 
@@ -538,19 +548,19 @@ Learn Morse code with the Koch method, send with a straight key or paddles, and 
 ### FAQ
 
 **Is Ditline free?**
-Yes. Every Koch lesson, the Morse chart, Send, Key and Listen are free, with no ads. Ditline Pro is a one-time purchase that adds saved phrases and sharing decoded text. Each can be tried 3 times for free.
+Yes, Ditline is free: every Koch lesson, the Morse chart, Send, Key and Listen are free, with no ads. Ditline Pro is a one-time $2.99 purchase that adds saved phrases and sharing decoded text. Each can be tried 3 times for free.
 
 **How does Ditline teach Morse code?**
-With the Koch method: you start with two characters, K and M, at full speed, and add one character each time you copy 90%. Lessons cover all 41 letters, numbers and punctuation, and you hear each new character before you're tested on it.
+Ditline teaches Morse code with the Koch method: you start with two characters, K and M, at full speed, and add one character each time you copy 90%. Lessons cover all 41 letters, numbers and punctuation, and you hear each new character before you're tested on it.
 
 **Can Ditline decode Morse code from audio?**
-Yes. Play Morse near the microphone and the Listen tab decodes it live and shows the speed it hears. Audio is analysed on the device and never recorded or sent.
+Yes, Ditline decodes Morse code from audio. Play Morse near the microphone and the Listen tab decodes it live and shows the speed it hears. Audio is analysed on the device and never recorded or sent.
 
 **Can I practise with a straight key or paddles?**
-Yes. The Key tab has an on-screen straight key and iambic paddles in mode A or B, and decodes what you send as you send it.
+Yes, Ditline supports a straight key and paddles. Its Key tab has an on-screen straight key and iambic paddles in mode A or B, and decodes what you send as you send it.
 
 **What speeds does it support?**
-Character speed from 5 to 40 WPM, with Farnsworth spacing so you can hear characters at full speed with extra space between them. Tone pitch is adjustable from 400 to 1000 Hz.
+Ditline supports character speeds from 5 to 40 WPM, with Farnsworth spacing so you can hear characters at full speed with extra space between them. Tone pitch is adjustable from 400 to 1000 Hz.
 
 **Does it work on iPad?**
-Yes. Ditline runs on iPhone and iPad.
+Yes, Ditline works on iPad as well as iPhone.
