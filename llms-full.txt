@@ -19,6 +19,7 @@ Metronome with a haptic (vibrating) beat on iPhone and Apple Watch, plus a chrom
 - [How to Tune a Guitar: String Notes and Frequencies](https://scottzhu.com/tacto-site/how-to-tune-a-guitar.html)
 - [Online Metronome: Free Click With Tap Tempo | Tacto](https://scottzhu.com/tacto-site/online-metronome.html)
 - [Online Tuner: Free Chromatic Tuner With Mic | Tacto](https://scottzhu.com/tacto-site/online-tuner.html)
+- Other languages: [Deutsch](https://scottzhu.com/tacto-site/de/) · [Español](https://scottzhu.com/tacto-site/es/) · [Français](https://scottzhu.com/tacto-site/fr/) · [日本語](https://scottzhu.com/tacto-site/ja/) · [한국어](https://scottzhu.com/tacto-site/ko/) · [简体中文](https://scottzhu.com/tacto-site/zh-hans/) · [繁體中文](https://scottzhu.com/tacto-site/zh-hant/)
 
 ### Key facts
 
@@ -62,6 +63,7 @@ Ear training for intervals, chords and scales, with sing-back and a live pitch m
 - [How to Hear Major, Minor, Diminished & Augmented Chords](https://scottzhu.com/cadenza-site/how-to-hear-major-minor-chords.html)
 - [How to Recognize Intervals by Ear (With Song Examples)](https://scottzhu.com/cadenza-site/how-to-recognize-intervals-by-ear.html)
 - [Interval Ear Training: Free Online Interval Quiz | Cadenza](https://scottzhu.com/cadenza-site/interval-ear-training.html)
+- Other languages: [Deutsch](https://scottzhu.com/cadenza-site/de/) · [Español](https://scottzhu.com/cadenza-site/es/) · [Français](https://scottzhu.com/cadenza-site/fr/) · [日本語](https://scottzhu.com/cadenza-site/ja/) · [한국어](https://scottzhu.com/cadenza-site/ko/) · [简体中文](https://scottzhu.com/cadenza-site/zh-hans/) · [繁體中文](https://scottzhu.com/cadenza-site/zh-hant/)
 
 ### Key facts
 
@@ -107,6 +109,7 @@ Real-time spectrum analyzer (FFT), 1/3-octave RTA and tone generator, 20 Hz to 2
 - [Online Tone Generator: Sine, Square & Saw Waves | Sinescope](https://scottzhu.com/sinescope-site/online-tone-generator.html)
 - [Pink Noise Generator: Free Pink & White Noise | Sinescope](https://scottzhu.com/sinescope-site/pink-noise-generator.html)
 - [How to Test Speakers with Pink Noise and an RTA](https://scottzhu.com/sinescope-site/pink-noise-speaker-test.html)
+- Other languages: [Deutsch](https://scottzhu.com/sinescope-site/de/) · [Español](https://scottzhu.com/sinescope-site/es/) · [Français](https://scottzhu.com/sinescope-site/fr/) · [日本語](https://scottzhu.com/sinescope-site/ja/) · [한국어](https://scottzhu.com/sinescope-site/ko/) · [简体中文](https://scottzhu.com/sinescope-site/zh-hans/) · [繁體中文](https://scottzhu.com/sinescope-site/zh-hant/)
 
 ### Key facts
 
@@ -150,6 +153,7 @@ Decibel meter with A, C and Z weighting and a NIOSH or OSHA daily noise dose; re
 - [How Loud Is Too Loud? Decibel Chart and Safe Times](https://scottzhu.com/earshot-site/how-loud-is-too-loud-decibel-chart.html)
 - [How to Measure and Log Neighbor Noise in Decibels](https://scottzhu.com/earshot-site/how-to-measure-neighbor-noise.html)
 - [Online Decibel Meter: Free Approximate dB Meter | Earshot](https://scottzhu.com/earshot-site/online-decibel-meter.html)
+- Other languages: [Deutsch](https://scottzhu.com/earshot-site/de/) · [Español](https://scottzhu.com/earshot-site/es/) · [Français](https://scottzhu.com/earshot-site/fr/) · [日本語](https://scottzhu.com/earshot-site/ja/) · [한국어](https://scottzhu.com/earshot-site/ko/) · [简体中文](https://scottzhu.com/earshot-site/zh-hans/) · [繁體中文](https://scottzhu.com/earshot-site/zh-hant/)
 
 ### Key facts
 
@@ -192,6 +196,7 @@ Reflected and spot light meter for film and manual cameras, with reciprocity fai
 - [Reciprocity Calculator for Ilford, Kodak and Fuji Film](https://scottzhu.com/luxmark-site/reciprocity-calculator.html)
 - [Reciprocity Failure Calculator and Charts for Film](https://scottzhu.com/luxmark-site/reciprocity-failure-calculator.html)
 - [Sunny 16 Rule: Chart and Examples for Film Photography](https://scottzhu.com/luxmark-site/sunny-16-rule.html)
+- Other languages: [Deutsch](https://scottzhu.com/luxmark-site/de/) · [Español](https://scottzhu.com/luxmark-site/es/) · [Français](https://scottzhu.com/luxmark-site/fr/) · [日本語](https://scottzhu.com/luxmark-site/ja/) · [한국어](https://scottzhu.com/luxmark-site/ko/) · [简体中文](https://scottzhu.com/luxmark-site/zh-hans/) · [繁體中文](https://scottzhu.com/luxmark-site/zh-hant/)
 
 ### Key facts
 
@@ -235,6 +240,7 @@ Wet-plate (tintype) camera with a blue-sensitive response like an 1850s collodio
 - [Tintype Photo Effect: Free Online Tintype Filter](https://scottzhu.com/collodion-site/tintype-photo-effect.html)
 - [Tintype vs Ambrotype vs Daguerreotype: How to Tell](https://scottzhu.com/collodion-site/tintype-vs-ambrotype-vs-daguerreotype.html)
 - [Why Tintype Lips Look Black (and Skies Look White)](https://scottzhu.com/collodion-site/why-tintype-lips-look-black.html)
+- Other languages: [Deutsch](https://scottzhu.com/collodion-site/de/) · [Español](https://scottzhu.com/collodion-site/es/) · [Français](https://scottzhu.com/collodion-site/fr/) · [日本語](https://scottzhu.com/collodion-site/ja/) · [한국어](https://scottzhu.com/collodion-site/ko/) · [简体中文](https://scottzhu.com/collodion-site/zh-hans/) · [繁體中文](https://scottzhu.com/collodion-site/zh-hant/)
 
 ### Key facts
 
@@ -279,6 +285,7 @@ Protractor, inclinometer and bubble level reading angles to 0.1 degree, slope pe
 - [Roof Pitch Calculator: x/12, Degrees, Percent, Rafter](https://scottzhu.com/trueangle-site/roof-pitch-calculator.html)
 - [Roof Pitch Chart: Pitch per 12 to Degrees and Percent](https://scottzhu.com/trueangle-site/roof-pitch-chart.html)
 - [Slope Percent to Degrees: Conversion Table and Formula](https://scottzhu.com/trueangle-site/slope-percent-to-degrees.html)
+- Other languages: [Deutsch](https://scottzhu.com/trueangle-site/de/) · [Español](https://scottzhu.com/trueangle-site/es/) · [Français](https://scottzhu.com/trueangle-site/fr/) · [日本語](https://scottzhu.com/trueangle-site/ja/) · [한국어](https://scottzhu.com/trueangle-site/ko/) · [简体中文](https://scottzhu.com/trueangle-site/zh-hans/) · [繁體中文](https://scottzhu.com/trueangle-site/zh-hant/)
 
 ### Key facts
 
@@ -319,6 +326,7 @@ Magnetometer metal detector for iron, steel and magnets (e.g. drywall screws in 
 - [Can Your iPhone Detect Gold? What Phone Metal Detectors Find](https://scottzhu.com/gaussmark-site/can-a-phone-detect-gold.html)
 - [How to Find a Stud With Your Phone (Magnetic Method)](https://scottzhu.com/gaussmark-site/how-to-find-a-stud-with-your-phone.html)
 - [Magnetic Field Converter: Gauss, Tesla, µT, mT](https://scottzhu.com/gaussmark-site/magnetic-field-unit-converter.html)
+- Other languages: [Deutsch](https://scottzhu.com/gaussmark-site/de/) · [Español](https://scottzhu.com/gaussmark-site/es/) · [Français](https://scottzhu.com/gaussmark-site/fr/) · [日本語](https://scottzhu.com/gaussmark-site/ja/) · [한국어](https://scottzhu.com/gaussmark-site/ko/) · [简体中文](https://scottzhu.com/gaussmark-site/zh-hans/) · [繁體中文](https://scottzhu.com/gaussmark-site/zh-hant/)
 
 ### Key facts
 
@@ -361,6 +369,7 @@ Plans seven cheap dinners for a weekly food budget and writes the grocery list b
 - [App Store](https://apps.apple.com/app/id6819533583?ct=web-llms)
 - [15 Cheap Dinner Ideas Under $1 a Plate (Costed Recipes)](https://scottzhu.com/scrimp-site/cheap-dinner-ideas.html)
 - [Meal Cost Calculator: Cost per Serving and per Week](https://scottzhu.com/scrimp-site/meal-cost-calculator.html)
+- Other languages: [Deutsch](https://scottzhu.com/scrimp-site/de/) · [Español](https://scottzhu.com/scrimp-site/es/) · [Français](https://scottzhu.com/scrimp-site/fr/) · [日本語](https://scottzhu.com/scrimp-site/ja/) · [한국어](https://scottzhu.com/scrimp-site/ko/) · [简体中文](https://scottzhu.com/scrimp-site/zh-hans/) · [繁體中文](https://scottzhu.com/scrimp-site/zh-hant/)
 
 ### Key facts
 
@@ -404,6 +413,7 @@ Basketball scoreboard with game clock, fouls, bonus, timeouts, possession and a 
 - [Basketball Shot Clock Rules: 24, 30 and 35 Seconds](https://scottzhu.com/buzzerline-site/basketball-shot-clock-rules.html)
 - [How to Keep Score at a Basketball Game](https://scottzhu.com/buzzerline-site/how-to-keep-score-basketball.html)
 - [Online Basketball Scoreboard with Shot Clock](https://scottzhu.com/buzzerline-site/online-basketball-scoreboard.html)
+- Other languages: [Deutsch](https://scottzhu.com/buzzerline-site/de/) · [Español](https://scottzhu.com/buzzerline-site/es/) · [Français](https://scottzhu.com/buzzerline-site/fr/) · [日本語](https://scottzhu.com/buzzerline-site/ja/) · [한국어](https://scottzhu.com/buzzerline-site/ko/) · [简体中文](https://scottzhu.com/buzzerline-site/zh-hans/) · [繁體中文](https://scottzhu.com/buzzerline-site/zh-hant/)
 
 ### Key facts
 
@@ -447,6 +457,7 @@ Shot timer and par timer for dry fire and range practice: random start beep, spl
 - [The Bill Drill: How to Run It and Par Times](https://scottzhu.com/parcall-site/bill-drill.html)
 - [How to Use a Shot Timer: Start Beep, Par Time and Splits](https://scottzhu.com/parcall-site/how-to-use-a-shot-timer.html)
 - [Online Par Timer for Dry Fire: Random Start Beep](https://scottzhu.com/parcall-site/online-par-timer.html)
+- Other languages: [Deutsch](https://scottzhu.com/parcall-site/de/) · [Español](https://scottzhu.com/parcall-site/es/) · [Français](https://scottzhu.com/parcall-site/fr/) · [日本語](https://scottzhu.com/parcall-site/ja/) · [한국어](https://scottzhu.com/parcall-site/ko/) · [简体中文](https://scottzhu.com/parcall-site/zh-hans/) · [繁體中文](https://scottzhu.com/parcall-site/zh-hant/)
 
 ### Key facts
 
@@ -490,6 +501,7 @@ Chess clock with 15 time controls, Fischer increment, Bronstein and simple delay
 - [Chess Time Controls Explained: Blitz, Rapid, Increment](https://scottzhu.com/clockfall-site/chess-time-controls.html)
 - [How to Use a Chess Clock: Rules and Etiquette](https://scottzhu.com/clockfall-site/how-to-use-a-chess-clock.html)
 - [Online Chess Clock: Free Timer with Increment](https://scottzhu.com/clockfall-site/online-chess-clock.html)
+- Other languages: [Deutsch](https://scottzhu.com/clockfall-site/de/) · [Español](https://scottzhu.com/clockfall-site/es/) · [Français](https://scottzhu.com/clockfall-site/fr/) · [日本語](https://scottzhu.com/clockfall-site/ja/) · [한국어](https://scottzhu.com/clockfall-site/ko/) · [简体中文](https://scottzhu.com/clockfall-site/zh-hans/) · [繁體中文](https://scottzhu.com/clockfall-site/zh-hant/)
 
 ### Key facts
 
@@ -534,6 +546,7 @@ Learn Morse code with the Koch method, send with a straight key or paddles, and 
 - [Morse Code Chart: Alphabet, Numbers and Prosigns](https://scottzhu.com/ditline-site/morse-code-chart.html)
 - [Morse Code Trainer: Free Koch Method Lessons Online](https://scottzhu.com/ditline-site/morse-code-trainer.html)
 - [Morse Code Translator: Text to Morse with Sound](https://scottzhu.com/ditline-site/morse-code-translator.html)
+- Other languages: [Deutsch](https://scottzhu.com/ditline-site/de/) · [Español](https://scottzhu.com/ditline-site/es/) · [Français](https://scottzhu.com/ditline-site/fr/) · [日本語](https://scottzhu.com/ditline-site/ja/) · [한국어](https://scottzhu.com/ditline-site/ko/) · [简体中文](https://scottzhu.com/ditline-site/zh-hans/) · [繁體中文](https://scottzhu.com/ditline-site/zh-hant/)
 
 ### Key facts
 

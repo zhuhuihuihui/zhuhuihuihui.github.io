@@ -201,3 +201,4 @@ body.sz{margin:0;background:var(--sz-bg);color:var(--sz-ink);font:17px/1.65 var(
 @media (max-width:640px){.sz-js main .sz-hero > nav{margin:18px auto 24px}.sz .sz-lede{font-size:18px!important}.sz-hero-copy > p{font-size:16.5px}}
 /* one pill row per site; on phones it scrolls sideways instead of stacking */
 @media (max-width:640px){.sz .sz-hero > nav,.sz main > nav{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin-left:0;margin-right:0;padding-bottom:4px}.sz .sz-hero > nav::-webkit-scrollbar{display:none}.sz .sz-hero > nav a{flex:none}}
+.sz .sz-langs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}.sz .sz-langs a{font:600 12px/1 var(--sz-font);padding:5px 8px;border-radius:8px;background:var(--sz-bg2);border:1px solid var(--sz-line);color:var(--sz-ink2)}.sz .sz-langs a:hover{text-decoration:none;border-color:var(--sz-accent);color:var(--sz-ink)}
