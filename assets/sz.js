@@ -8,7 +8,9 @@
   if (!b || !main || b.classList.contains('sz-blog') || main.dataset.szDone) return;
   main.dataset.szDone = '1';
   var app = b.getAttribute('data-app') || '';
-  var icon = app ? '/assets/icons/' + app + '.png' : '';
+  // sites on their own domain (e.g. www.blefinder.com) load this script from scottzhu.com: take icons from there too
+  var base = document.currentScript ? new URL(document.currentScript.src).origin : '';
+  var icon = app ? base + '/assets/icons/' + app + '.png' : '';
   var navEl = main.querySelector(':scope > nav');
   // mark the pill for the page we are on (links are ./, page.html or extensionless page)
   function norm(p) { return decodeURIComponent(p).replace(/index\.html$/, '').replace(/\.html$/, '').replace(/\/$/, '') || '/'; }
