@@ -590,6 +590,7 @@ Book club app where each member sees only the discussion up to the chapter they'
 - [Landing page](https://scottzhu.com/spoilerless-site/)
 - [App Store](https://apps.apple.com/app/id6847465031?ct=web-llms)
 - [How to Run a Book Club Without Spoilers](https://scottzhu.com/spoilerless-site/book-club-without-spoilers.html)
+- [Book Club Reading Schedule Calculator (Free)](https://scottzhu.com/spoilerless-site/reading-schedule-calculator.html)
 
 ### Key facts
 
