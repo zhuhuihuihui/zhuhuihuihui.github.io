@@ -622,3 +622,42 @@ In Spoilerless, each club has a short invite code. Share it from the club page, 
 
 **Can I delete my data?**
 Yes. In Spoilerless, Account → Delete account removes your account, your posts and your memberships, and deletes the clubs you own for every member.
+
+## Find Bluetooth: device tracker
+
+Finds lost Bluetooth earbuds, headphones, fitness bands, smartwatches and trackers with a live hot-or-cold signal-strength meter.
+
+- Price: $1.99 download; optional No Ads $1.99 one-time. No subscription. One banner ad; the No Ads purchase removes it.
+- Platforms: iPhone and iPad (iOS 15.6+)
+- Status: On the App Store
+- [Landing page](https://www.blefinder.com/)
+- [App Store](https://apps.apple.com/app/id1244008139?ct=web-llms)
+- [Bluetooth RSSI to Distance Calculator (Signal Strength)](https://www.blefinder.com/bluetooth-signal-strength-calculator.html)
+- [How to Find a Lost Bluetooth Device (Earbuds, Band, Watch)](https://www.blefinder.com/how-to-find-lost-bluetooth-device.html)
+
+### Key facts
+
+- Category: Utilities
+- Pro unlock: No Ads, $1.99 one-time (removes the banner ad; searches are already unlimited)
+- Account: No account
+- Offline: Works offline
+- Data: The Bluetooth scan stays on the phone; the banner ad (Google AdMob) and Firebase collect device and usage data as listed on the App Store privacy label; nothing is linked to you
+- Languages: English
+- Last updated: Dec 2026
+
+### FAQ
+
+**Can Find Bluetooth find my lost AirPods or earbuds?**
+Find Bluetooth can find AirPods and other Bluetooth earbuds while they are switched on, have battery left and are out of the case or with the case lid open. Earbuds in a closed case, or still connected to another phone, may stop advertising and will not show up in the list.
+
+**How does Find Bluetooth know how close I am?**
+Find Bluetooth reads the received signal strength (RSSI) of your device about every 2 seconds. Above -65 dBm it shows Hot and under 1 meter (about 3 ft); -65 to -75 dBm is Warm, under 3 m (10 ft); -75 to -85 dBm is Cold, under 5 m (16 ft); -85 to -100 dBm is So Cold, under 10 m (33 ft). Distances are approximate: walls, bodies and pockets weaken the signal.
+
+**Can Find Bluetooth find a device that is switched off or has a dead battery?**
+No. Find Bluetooth can only hear a device that is powered and broadcasting Bluetooth Low Energy. If the battery is flat, the app cannot see it; check the places you last used it instead.
+
+**Does Find Bluetooth work for Android devices or Bluetooth trackers?**
+Yes. Find Bluetooth runs on iPhone but lists any nearby Bluetooth Low Energy device, whatever phone it is paired with: fitness bands, smartwatches, headphones, key finders and beacons.
+
+**How much does Find Bluetooth cost?**
+Find Bluetooth costs $1.99 on the US App Store, with unlimited searches and no subscription. It shows a banner ad; an optional one-time No Ads purchase ($1.99) removes it.

@@ -208,3 +208,15 @@ Book club app where each member sees only the discussion up to the chapter they'
 - [How to Run a Book Club Without Spoilers](https://scottzhu.com/spoilerless-site/book-club-without-spoilers.html)
 - [Book Club Reading Schedule Calculator (Free)](https://scottzhu.com/spoilerless-site/reading-schedule-calculator.html)
 - Other languages: [Deutsch](https://scottzhu.com/spoilerless-site/de/) · [Español](https://scottzhu.com/spoilerless-site/es/) · [Français](https://scottzhu.com/spoilerless-site/fr/) · [日本語](https://scottzhu.com/spoilerless-site/ja/) · [한국어](https://scottzhu.com/spoilerless-site/ko/) · [简体中文](https://scottzhu.com/spoilerless-site/zh-hans/) · [繁體中文](https://scottzhu.com/spoilerless-site/zh-hant/)
+
+## Find Bluetooth: device tracker
+
+Finds lost Bluetooth earbuds, headphones, fitness bands, smartwatches and trackers with a live hot-or-cold signal-strength meter.
+
+- Price: $1.99 download; optional No Ads $1.99 one-time. No subscription. One banner ad; the No Ads purchase removes it.
+- Platforms: iPhone and iPad (iOS 15.6+)
+- Status: On the App Store
+- [Landing page](https://www.blefinder.com/)
+- [App Store](https://apps.apple.com/app/id1244008139?ct=web-llms)
+- [Bluetooth RSSI to Distance Calculator (Signal Strength)](https://www.blefinder.com/bluetooth-signal-strength-calculator.html)
+- [How to Find a Lost Bluetooth Device (Earbuds, Band, Watch)](https://www.blefinder.com/how-to-find-lost-bluetooth-device.html)
