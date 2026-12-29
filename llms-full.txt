@@ -368,6 +368,7 @@ Plans seven cheap dinners for a weekly food budget and writes the grocery list b
 - [Landing page](https://scottzhu.com/scrimp-site/)
 - [App Store](https://apps.apple.com/app/id6819533583?ct=web-llms)
 - [15 Cheap Dinner Ideas Under $1 a Plate (Costed Recipes)](https://scottzhu.com/scrimp-site/cheap-dinner-ideas.html)
+- [How to Meal Plan on a Budget: A 5-Step Weekly Method](https://scottzhu.com/scrimp-site/how-to-meal-plan-on-a-budget.html)
 - [Meal Cost Calculator: Cost per Serving and per Week](https://scottzhu.com/scrimp-site/meal-cost-calculator.html)
 - Other languages: [Deutsch](https://scottzhu.com/scrimp-site/de/) · [Español](https://scottzhu.com/scrimp-site/es/) · [Français](https://scottzhu.com/scrimp-site/fr/) · [日本語](https://scottzhu.com/scrimp-site/ja/) · [한국어](https://scottzhu.com/scrimp-site/ko/) · [简体中文](https://scottzhu.com/scrimp-site/zh-hans/) · [繁體中文](https://scottzhu.com/scrimp-site/zh-hant/)
 
