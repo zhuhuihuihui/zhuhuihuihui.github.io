@@ -1,6 +1,6 @@
 # Scott Zhu Apps
 
-> Small, single-purpose iPhone apps made by Scott Zhu (App Store developer name: 建慧 朱), an independent iOS developer. Every app is free to download or a one-time price: there are no subscriptions and no accounts, the apps run on the device and work offline, microphone audio is analysed live and never recorded, and no photos, audio or personal content are uploaded. Each app has a landing page, guides and, for some, a free in-browser tool on scottzhu.com, and is downloaded from the Apple App Store.
+> Small, single-purpose iPhone apps made by Scott Zhu (App Store developer name: 建慧 朱), an independent iOS developer. Every app is free to download or a one-time price, with no subscriptions. Except Spoilerless (a shared book club, Sign in with Apple), the apps need no account, run on the device and work offline, microphone audio is analysed live and never recorded, and no photos, audio or personal content are uploaded. Each app has a landing page, guides and, for some, a free in-browser tool on scottzhu.com, and is downloaded from the Apple App Store.
 
 - Developer on the App Store: https://apps.apple.com/us/developer/id1037626265
 - All apps: https://scottzhu.com/apps.html
@@ -195,3 +195,13 @@ Learn Morse code with the Koch method, send with a straight key or paddles, and 
 - [Morse Code Trainer: Free Koch Method Lessons Online](https://scottzhu.com/ditline-site/morse-code-trainer.html)
 - [Morse Code Translator: Text to Morse with Sound](https://scottzhu.com/ditline-site/morse-code-translator.html)
 - Other languages: [Deutsch](https://scottzhu.com/ditline-site/de/) · [Español](https://scottzhu.com/ditline-site/es/) · [Français](https://scottzhu.com/ditline-site/fr/) · [日本語](https://scottzhu.com/ditline-site/ja/) · [한국어](https://scottzhu.com/ditline-site/ko/) · [简体中文](https://scottzhu.com/ditline-site/zh-hans/) · [繁體中文](https://scottzhu.com/ditline-site/zh-hant/)
+
+## Spoilerless: Book Club
+
+Book club app where each member sees only the discussion up to the chapter they've finished; the spoiler gate is enforced on the server.
+
+- Price: Free (own 1 club of up to 8 members); Spoilerless Pro $3.99 one-time. No subscription. No ads.
+- Platforms: iPhone and iPad (iOS 26+)
+- Status: On the App Store
+- [Landing page](https://scottzhu.com/spoilerless-site/)
+- [App Store](https://apps.apple.com/app/id6847465031?ct=web-llms)

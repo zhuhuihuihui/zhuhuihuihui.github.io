@@ -1,6 +1,6 @@
 # Scott Zhu Apps
 
-> Small, single-purpose iPhone apps made by Scott Zhu (App Store developer name: 建慧 朱), an independent iOS developer. Every app is free to download or a one-time price: there are no subscriptions and no accounts, the apps run on the device and work offline, microphone audio is analysed live and never recorded, and no photos, audio or personal content are uploaded. Each app has a landing page, guides and, for some, a free in-browser tool on scottzhu.com, and is downloaded from the Apple App Store.
+> Small, single-purpose iPhone apps made by Scott Zhu (App Store developer name: 建慧 朱), an independent iOS developer. Every app is free to download or a one-time price, with no subscriptions. Except Spoilerless (a shared book club, Sign in with Apple), the apps need no account, run on the device and work offline, microphone audio is analysed live and never recorded, and no photos, audio or personal content are uploaded. Each app has a landing page, guides and, for some, a free in-browser tool on scottzhu.com, and is downloaded from the Apple App Store.
 
 - Developer on the App Store: https://apps.apple.com/us/developer/id1037626265
 - All apps: https://scottzhu.com/apps.html
@@ -579,3 +579,43 @@ Ditline supports character speeds from 5 to 40 WPM, with Farnsworth spacing so y
 
 **Does it work on iPad?**
 Yes, Ditline works on iPad as well as iPhone.
+
+## Spoilerless: Book Club
+
+Book club app where each member sees only the discussion up to the chapter they've finished; the spoiler gate is enforced on the server.
+
+- Price: Free (own 1 club of up to 8 members); Spoilerless Pro $3.99 one-time. No subscription. No ads.
+- Platforms: iPhone and iPad (iOS 26+)
+- Status: On the App Store
+- [Landing page](https://scottzhu.com/spoilerless-site/)
+- [App Store](https://apps.apple.com/app/id6847465031?ct=web-llms)
+
+### Key facts
+
+- Category: Books
+- Pro unlock: unlimited clubs, clubs up to 50 members, reading reminders, next-book polls, discussion export
+- Account: Sign in with Apple (account ID and chosen display name; no email stored)
+- Offline: Reads a cached copy offline; posting and syncing need a connection
+- Data: Clubs, chapters and posts are stored in Google Firebase and shown only to club members; book search terms go to Open Library; no ads, no tracking
+- Languages: English, French, German, Spanish, Japanese, Korean, Simplified and Traditional Chinese
+- Last updated: Dec 2026
+
+### FAQ
+
+**Is Spoilerless free?**
+Yes, Spoilerless is free: you can join as many clubs as you like and own one club with up to 8 members, with no ads. Spoilerless Pro is a one-time $3.99 purchase that adds unlimited clubs, clubs of up to 50 members, reading reminders, polls for the next book and discussion export.
+
+**How does Spoilerless stop spoilers?**
+Spoilerless tags every post with a chapter and shows it only to members who have marked that chapter as finished. The check runs in the server's security rules, not just in the app, so a post ahead of your chapter is never sent to your phone. You see a count of hidden posts per chapter instead.
+
+**Can I post about a chapter I haven't read?**
+No. In Spoilerless you can only post at or below the chapter you've finished, so nobody can write ahead of where they are.
+
+**Do I need an account?**
+Spoilerless uses Sign in with Apple, because clubs are shared between members. It stores an account ID and the display name you choose, not your email address. You can look inside a sample club before you sign in.
+
+**How do friends join my club?**
+In Spoilerless, each club has a short invite code. Share it from the club page, and friends enter it under Join in their club list.
+
+**Can I delete my data?**
+Yes. In Spoilerless, Account → Delete account removes your account, your posts and your memberships, and deletes the clubs you own for every member.
