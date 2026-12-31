@@ -104,6 +104,7 @@ Protractor, inclinometer and bubble level reading angles to 0.1 degree, slope pe
 - Status: On the App Store
 - [Landing page](https://scottzhu.com/trueangle-site/)
 - [App Store](https://apps.apple.com/app/id6838468040?ct=web-llms)
+- [Concrete Calculator: Slab & Column, Yards and Bags](https://scottzhu.com/trueangle-site/concrete-calculator.html)
 - [Online Protractor: Measure Angles On Screen, Free](https://scottzhu.com/trueangle-site/online-protractor.html)
 - [Roof Pitch Calculator: x/12, Degrees, Percent, Rafter](https://scottzhu.com/trueangle-site/roof-pitch-calculator.html)
 - [Roof Pitch Chart: Pitch per 12 to Degrees and Percent](https://scottzhu.com/trueangle-site/roof-pitch-chart.html)
