@@ -274,7 +274,7 @@ Collodion adds only a small optional COLLODION mark, which you can turn off for 
 
 ## Trueangle: Protractor & Level
 
-Protractor, inclinometer and bubble level reading angles to 0.1 degree, slope percent and roof pitch.
+Protractor, inclinometer and bubble level reading angles to 0.1 degree, slope percent and roof pitch, with free concrete and area calculators.
 
 - Price: Free; Trueangle Pro $3.99 one-time. No subscription. No ads.
 - Platforms: iPhone (iOS 26+)
